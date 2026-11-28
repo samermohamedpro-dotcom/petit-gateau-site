@@ -1,23 +1,4 @@
 <!doctype html>
-<!--
-  La page du lien de carte. Un fichier fixe, hors de la chaîne build*.py : elle
-  ne vit que par un lien privé envoyé après confirmation, et n'est ni indexée ni
-  au plan du site. Elle n'a aucun secret : tout passe par la fonction `payer`.
-
-  Pourquoi une page devant la fonction, et pas la fonction dans le message :
-  — la cliente lit petit-gateau.com, pas une adresse Google qu'elle ne connaît pas ;
-  — WhatsApp ouvre les liens pour en faire un aperçu. Un robot ne lance pas de
-    JavaScript : il ne peut donc pas créer un paiement à sa place.
-
-  Anglais ET arabe depuis le 05/11/2026 : l'arabe ci-dessous est celui que sa
-  femme a validé ce jour-là (Samer : « arabe validé »). Ne pas le retoucher sans
-  Doha. La langue vient de deux endroits, et la fonction l'emporte :
-  — `l=ar` dans le lien, que l'app ajoute pour une commande arabe : c'est ce
-    qui rend arabe le tout premier écran, avant SkipCash ;
-  — `langue` dans la réponse de `payer` (`etat=1`), qui lit le document du
-    paiement : un lien ancien, sans `l=`, s'affiche quand même dans la bonne
-    langue au retour, et un `l=ar` ajouté à la main ne change rien.
--->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -53,7 +34,6 @@ html[lang=ar] h1{font:700 28px/1.4 Cairo,system-ui,sans-serif;letter-spacing:0}
 <script>
 (function(){
   var FONCTION = 'https://me-central1-petit-gateau-ab7de.cloudfunctions.net/payer';
-  // L'arabe : validé par Doha le 05/11/2026, mot pour mot.
   var TEXTES = {
     en: {
       page: 'Petit Gâteau · Payment',
@@ -89,8 +69,6 @@ html[lang=ar] h1{font:700 28px/1.4 Cairo,system-ui,sans-serif;letter-spacing:0}
     }
   };
   var q = String(location.search);
-  // Une expression plutôt que URLSearchParams : SkipCash ajoute ses paramètres
-  // au retour, et on ne sait pas s'il respecte le « ? » déjà présent.
   var m = q.match(/[?&]c=([A-Za-z0-9_-]{20,40})/);
   var retour = /[?&]retour=1/.test(q);
   var erreur = /[?&]erreur=1/.test(q);
@@ -109,7 +87,6 @@ html[lang=ar] h1{font:700 28px/1.4 Cairo,system-ui,sans-serif;letter-spacing:0}
     a.hidden = !bouton;
     if(bouton){ a.textContent = bouton; a.href = cible || WHATSAPP; }
   }
-  // Seulement quand la fonction a dit « payé » : ce message affirme un paiement.
   function direPaye(){ return WHATSAPP + '?text=' + encodeURIComponent(T.direPaye); }
   langue(/[?&]l=ar(&|$)/.test(q) ? 'ar' : 'en');
   if(!m){ dire(T.invalide[0], T.invalide[1], T.whatsapp); return; }

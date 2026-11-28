@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="pg-build" content="20261128-1244">
+<meta name="pg-build" content="20261129-0036">
 <meta name="pg-features" content="carnet,depot,catalogue,jour-meme,heures-fermees,panier-haut">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -86,10 +86,8 @@
   .container{max-width:1100px;margin:0 auto;padding:0 28px;}
 
 
-  /* ---------- decorative motif divider ---------- */
   .motif{display:none;}
 
-  /* ---------- NAV ---------- */
   nav{
     position:sticky;top:0;z-index:50;
     background:rgba(250,246,236,0.92);
@@ -122,9 +120,6 @@
   }
   .nav-cta:hover{background:var(--maroon);}
 
-  /* ---------- BOUTONS ----------
-     Le premier écran (.hero) vit dans style.css depuis le 04/09/2026 :
-     une seule copie pour les deux langues, comme le tunnel. ---------- */
   .btn{
     display:inline-block;padding:14px 30px;
     font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;
@@ -136,7 +131,6 @@
   .btn-outline{border:1px solid rgba(250,246,236,0.6);color:var(--cream);}
   .btn-outline:hover{border-color:var(--gold);color:var(--gold);}
 
-  /* ---------- STORY ---------- */
   .story{
     padding:100px 0 60px;
     position:relative;
@@ -164,7 +158,6 @@
     margin-top:8px;
   }
 
-  /* ---------- SOURCING ---------- */
   .sourcing{padding:20px 0 40px;}
   .sourcing-inner{max-width:680px;margin:0 auto;text-align:center;}
   .sourcing-inner .label{display:block;margin-bottom:20px;}
@@ -173,7 +166,6 @@
   .sourcing-inner p.em{font-style:normal;font-weight:600;color:var(--deep-maroon);margin-top:22px;}
   body.lang-ar .sourcing-inner p.em{font-style:normal;}
 
-  /* ---------- hand-drawn illustration accents, scattered around the site ---------- */
   .deco{display:block;margin:0 auto 22px;pointer-events:none;user-select:none;}
   .deco-heart-story{width:44px;position:absolute;top:-22px;right:36px;transform:rotate(14deg);}
   .deco-rusk-sourcing{width:120px;filter:drop-shadow(0 6px 10px rgba(0,0,0,0.12));}
@@ -203,7 +195,6 @@
     .deco-foot-illus{width:74px;}
   }
 
-  /* ---------- MENU / SHOWCASE ---------- */
   .menu{padding:60px 0 100px;background:var(--warm-cream);border-top:1px solid rgba(94,22,34,0.12);border-bottom:1px solid rgba(94,22,34,0.12);}
   .menu-head{text-align:center;max-width:600px;margin:0 auto 64px;}
   .menu-head .label{display:block;margin-bottom:14px;}
@@ -224,7 +215,6 @@
   .menu-card h3{font-size:1.15rem;line-height:1.3;margin-bottom:4px;}
   .menu-card p.desc{font-size:0.9rem;color:var(--maroon);}
 
-  /* ---------- ORDERING: qty stepper + order bar ---------- */
   .qty-row{
     display:flex;align-items:center;gap:14px;margin-top:16px;
   }
@@ -280,8 +270,6 @@
     .order-bar-info{width:100%;justify-content:center;}
   }
 
-  /* Le coffret vit dans le premier écran depuis le 04/09/2026 (build2.py § 8, style.css). */
-  /* ---------- VISIT / CONTACT ---------- */
   .visit{padding:90px 0 110px;}
   .visit-inner{
     display:grid;grid-template-columns:1.1fr 0.9fr;gap:64px;align-items:center;
@@ -303,7 +291,6 @@
   .info-row span:last-child{font-weight:600;text-align:right;}
   [dir="rtl"] .info-row span:last-child{text-align:left;}
 
-  /* ---------- FOOTER ---------- */
   footer{
     background:var(--deep-maroon);color:var(--cream);
     padding:56px 0 36px;text-align:center;
@@ -330,7 +317,6 @@
     .motif svg{animation:none;}
   }
 
-  /* ================= CHECKOUT ================= */
   .order-bar-sub{
     display:block;width:100%;color:rgba(250,246,236,0.72);
     font-size:0.78rem;letter-spacing:0.02em;margin-top:2px;
@@ -346,11 +332,6 @@
 
   .sheet{
     position:fixed;left:0;right:0;bottom:0;z-index:95;
-    /* La hauteur en `dvh`, la hauteur VISIBLE. Sur iPhone, `vh` est l'écran
-       barres repliées : avec la barre d'adresse de Safari en haut, les barres
-       dépliées mangeaient plus que les 6 % de marge et l'en-tête — la croix
-       avec — passait au-dessus de l'écran (08/09/2026). `vh` devant, en
-       repli pour les navigateurs d'avant 2022. */
     max-height:94vh;max-height:94dvh;display:flex;flex-direction:column;
     background:var(--cream);
     border-radius:18px 18px 0 0;
@@ -369,15 +350,13 @@
     background:var(--cream);border-radius:18px 18px 0 0;
   }
   .sheet-head h3{font-size:1.15rem;color:var(--deep-maroon);}
-  /* Un mot, plus une croix (24/09/2026) : la pilule s'élargit à son texte. */
   .sheet-close{
     height:40px;padding:0 16px;border-radius:999px;border:none;flex:0 0 auto;
     background:rgba(94,22,34,0.08);color:var(--deep-maroon);
     font-family:var(--police);font-size:0.9rem;font-weight:700;line-height:1;cursor:pointer;
   }
-  /* ── Coffrets, direction B (24/09/2026) : la carte résume, l'étape choisit ── */
   .hero-box .spread-inside,.hero-box .offre-choix{display:none;}
-  .hero-box[data-famille="majlis"] .spread-price em{display:none;}   /* « Majlis for 10+ » le dit déjà */
+  .hero-box[data-famille="majlis"] .spread-price em{display:none;}    
   .box-resume{margin:10px 0 0;font-family:var(--police);font-size:0.9rem;line-height:1.45;color:var(--deep-maroon);}
   .box-resume b{display:block;font-size:0.78rem;font-weight:700;color:var(--vert);margin-bottom:2px;}
   .box-change{display:none;margin-top:8px;padding:6px 0;border:none;background:none;cursor:pointer;
@@ -402,14 +381,9 @@
   .box-fld .chip{display:inline-flex;flex-direction:column;align-items:flex-start;line-height:1.15;}
   .box-fld .chip small{font-size:0.72rem;font-weight:600;opacity:0.75;}
   .box-go:disabled{opacity:0.45;cursor:not-allowed;}
-  /* La raison d'un jour impossible, sous le mois (24/09/2026). */
   .date-chip .why{display:block;margin-top:2px;font-size:0.6rem;font-weight:700;line-height:1.15;color:var(--coral);}
-  /* La pastille d'un jour impossible pâlissait EN ENTIER (0,28–0,3) : sa raison
-     serait devenue illisible. On pâlit le jour et le mois, pas la raison. */
   .dates .date-chip:disabled,.dates .date-chip.frozen{opacity:1;}
   .dates .date-chip:disabled > :not(.why),.dates .date-chip.frozen > :not(.why){opacity:0.32;}
-  /* La ligne de livraison passe SOUS le nombre et le total, jamais à côté :
-     sans retour à la ligne, elle se tassait en colonne sur trois lignes. */
   .order-bar .order-bar-info{flex-wrap:wrap;}
   .sheet-body{flex:1 1 auto;overflow-y:auto;padding:0 20px 20px;-webkit-overflow-scrolling:touch;}
   .sheet-foot{
@@ -417,19 +391,12 @@
     border-top:1px solid rgba(94,22,34,0.12);background:var(--warm-cream);
   }
 
-  /* Le bandeau des trois règles (« Same day », « Closed Friday », « Delivery
-     only ») est parti le 04/09/2026 : trois contraintes avant la première
-     question, et sa classe `.rule` déteignait sur le filet doré de l'histoire,
-     qui s'affichait en grosse pastille. Le sélecteur de jour grise déjà le
-     vendredi et le jour passé : il dit la même chose, au bon moment. */
 
-  /* le paiement, une ligne d'information sous le total */
   .pay-info{
     margin:10px 0 0;font-family:var(--police);font-size:0.84rem;line-height:1.45;
     color:var(--maroon);
   }
 
-  /* cart recap */
   .cart-line{
     display:flex;align-items:center;gap:12px;padding:10px 0;
     border-bottom:1px solid rgba(94,22,34,0.08);
@@ -445,7 +412,6 @@
   }
   .cl-step span{min-width:20px;text-align:center;font-weight:700;color:var(--deep-maroon);}
 
-  /* fields */
   .fld{margin-top:22px;}
   .fld > label,.fld-label{
     display:block;font-family:var(--police);font-weight:600;
@@ -468,15 +434,7 @@
   .err-msg{display:none;color:#B3261E;font-size:0.78rem;margin-top:6px;}
   .fld.err .err-msg{display:block;}
 
-  /* chips */
   .chips{display:flex;flex-wrap:wrap;gap:8px;}
-  /* Une offre peut demander PLUSIEURS choix — les cookies, puis le cake
-     d'un Majlis — et autant que l'app en déclarera ensuite. Les rangées
-     s'empilent, chacune sous son étiquette ; chacune reste une rangée de
-     pastilles ordinaire. Sans cet écart, deux rangées se touchaient et se
-     lisaient comme une seule liste de six cookies parmi lesquels choisir un.
-     Par classe depuis le 06/09/2026 : il y a une rangée par carte, dans
-     quatre cartes, et un id ne désigne qu'un seul endroit. */
   .offre-choix{display:flex;flex-direction:column;gap:10px;}
   .chip{
     font-family:var(--police);font-size:0.88rem;cursor:pointer;
@@ -484,15 +442,12 @@
     border:1.5px solid rgba(94,22,34,0.25);background:#fff;color:var(--maroon);
     transition:background .15s,border-color .15s,color .15s;
   }
-  /* Une heure que le jour retenu n'offre pas (vendredi avant 15h, soirée d'avant le
-     28/10/2026) : cachée, jamais grisée — une case grise se lit « prise ». */
   .chip[hidden]{display:none !important;}
   .chip[aria-pressed="true"]{
     background:var(--deep-maroon);border-color:var(--deep-maroon);color:var(--cream);
   }
   .chip:disabled{opacity:0.32;cursor:not-allowed;}
 
-  /* date rail */
   .dates{
     display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;
     scrollbar-width:none;-webkit-overflow-scrolling:touch;
@@ -511,7 +466,6 @@
   .date-chip:disabled{opacity:0.3;cursor:not-allowed;}
   .date-chip.closed b{text-decoration:line-through;}
 
-  /* totals */
   .totals{
     margin-top:24px;padding:16px 18px;border-radius:10px;background:var(--warm-cream);
     border:1px solid rgba(94,22,34,0.12);
@@ -562,7 +516,6 @@
   }
   body.sheet-open{overflow:hidden;}
 
-  /* ---------- sélecteur de produits dans le tunnel ---------- */
   .pk-line{
     display:flex;align-items:center;gap:14px;padding:11px 0;
     border-bottom:1px solid rgba(94,22,34,0.08);
@@ -572,17 +525,10 @@
     flex:1;font-family:var(--police);font-size:0.95rem;
     line-height:1.3;color:var(--deep-maroon);
   }
-  /* Deux lignes de même allure sous le nom : le prix (`.pk-unit`, insécable
-     par style.css) et la composition (`.pk-what`, qui se replie). La seconde
-     n'est PAS dans la liste des insécables : c'est là que vit la composition
-     du coffret, trop longue pour tenir sur une ligne de téléphone. */
   .pk-unit,.pk-what{
     display:block;margin-top:3px;font-family:var(--police);font-style:italic;
     font-size:0.78rem;color:var(--dusty-rose);unicode-bidi:isolate;
   }
-  /* Exprès en LATIN sur la page arabe : l'unité et le contenu portent des
-     chiffres et des noms de produits latins. `--police-latin` et non
-     `--police`, qui vaut Cairo ici. */
   [dir="rtl"] .pk-unit,[dir="rtl"] .pk-what{font-style:normal;font-family:var(--police-latin);}
   .pk-q{min-width:22px;text-align:center;font-weight:700;color:var(--deep-maroon);}
   .pick-empty{
@@ -596,9 +542,6 @@
   }
   .sheet-send:disabled{opacity:0.4;cursor:not-allowed;}
 
-  /* ================= SUGGESTIONS DE VILLE =================
-     Remplace le <datalist> natif, que Safari iOS n'affiche pas et qui ne
-     filtrait que sur le début du mot, dans la seule langue de la page. */
   .af{position:relative;}
   .sugg{
     display:none;position:absolute;z-index:40;inset-inline:0;top:100%;margin-top:4px;
@@ -616,23 +559,15 @@
   .sugg-i:last-child{border-bottom:0;}
   .sugg-i:hover,.sugg-i:focus{background:var(--cream);outline:none;}
 
-  /* ================= PRODUIT INDISPONIBLE =================
-     Posé par la lecture du catalogue : la fiche reste visible, mais
-     elle n'est plus commandable. */
   .soldout{
     font-family:var(--police);font-size:0.85rem;color:#B3261E;
     margin:6px 0 2px;
   }
   .menu-card.is-soldout .img-wrap{opacity:0.45;}
   .menu-card.is-soldout .qty-row{opacity:0.4;pointer-events:none;}
-  /* Le coffret n'a pas de carte : son bloc porte l'état à sa place. */
   .spread-text.is-soldout .qty-row{opacity:0.4;pointer-events:none;}
   .pk-line.is-soldout{opacity:0.4;pointer-events:none;}
 
-  /* ================= LA RARETÉ, QUAND ELLE EST VRAIE =================
-     Elle ne s'affiche que si le carnet dit qu'il reste 3 places ou moins.
-     Au-dessus, rien : une rareté annoncée en permanence n'est plus une
-     information, c'est une technique — et elle s'use. */
   .date-chip i{
     display:block;font-style:normal;font-size:0.56rem;line-height:1.3;
     margin-top:3px;letter-spacing:0.02em;color:var(--gold);font-weight:600;
@@ -647,30 +582,9 @@
     background:var(--gold);margin-inline-end:8px;vertical-align:middle;
   }
 
-  /* ================= LA FEUILLE EN DEUX TEMPS (02/10/2026) =================
-     Direction B, choisie par Samer sur captures comparées à 390 px : la
-     commande, le jour, l'heure, le nom et le numéro d'abord (`.in-1`),
-     l'adresse et le total ensuite (`.in-2`). C'est `data-step`, posé sur la
-     feuille par checkout.js, qui décide — et tant qu'il n'est pas posé, rien
-     n'est masqué. `!important` exprès : plusieurs de ces blocs reçoivent un
-     `display` en ligne du script (le menu, le reste de la feuille). */
   .sheet[data-step="1"] .in-2,
   .sheet[data-step="2"] .in-1{display:none !important;}
 
-  /* Le repère : deux pastilles, celle du temps en cours est pleine.
-     L'inactive reste à 6:1 sur son fond : pas d'opacité.
-
-     RÉÉCRIT le 05/10/2026. Ce commentaire disait « elles ne se touchent pas
-     du doigt — on revient par Change ». Samer, qui avait validé la feuille le
-     02/10, a cherché le retour sur la pastille « 1 · Your order » et ne l'a
-     pas trouvé. La première est donc un BOUTON, qui ramène au premier temps
-     comme « Change » (qui reste). La seconde reste un repère : on y avance
-     par « Continue », qui vérifie le premier temps.
-
-     Le bouton garde la taille de la pastille — 44 px de haut auraient poussé
-     toute la feuille de quinze pixels — mais sa zone de toucher fait 44 px,
-     par un `::before` qui déborde en haut et en bas (mesuré dans Chromium,
-     verif-mise-en-page.mjs, et vu échouer sans lui). */
   .steps{display:flex;gap:8px;margin:14px 0 18px;padding:0;}
   .steps span, .steps button{
     flex:1;text-align:center;padding:8px 6px;border-radius:999px;
@@ -681,7 +595,6 @@
   .steps button::before{content:"";position:absolute;left:0;right:0;top:50%;height:44px;transform:translateY(-50%);}
   .steps [aria-current="step"]{background:var(--vert);color:var(--cream);}
 
-  /* Le rappel du second temps : ce qui a été choisi au premier. */
   .recap{
     display:flex;justify-content:space-between;align-items:center;gap:12px;
     padding:6px 15px;border-radius:14px;background:#fff;
@@ -693,8 +606,6 @@
     text-decoration:underline;text-underline-offset:3px;
   }
 
-  /* Les plis : le lien Google Maps sous sa propre question, et les trois
-     questions facultatives sous une seule. `.more-fields` les ouvre. */
   .loc-more{
     display:block;min-height:44px;margin-top:8px;padding:0;border:0;background:none;cursor:pointer;
     font-family:var(--police);font-size:0.9rem;font-weight:700;color:var(--deep-maroon);
@@ -705,23 +616,7 @@
   .more-toggle .opt{font-weight:400;font-size:0.78rem;color:var(--maroon);margin-inline-start:6px;}
   #extras > .gift-toggle{margin-top:14px;}
 
-  /* ================= LE GESTE D'UN CODE PRIVÉ (17/11/2026) =================
-     Vu par la seule proche dont le lien vaut quelque chose (checkout.js,
-     `peindreGeste`) : pour toutes les autres, ces deux éléments n'existent
-     pas. Le prix plein se barre sur sa propre rangée de la ligne du prix,
-     au-dessus du sien et du même côté (à droite en anglais, à gauche en
-     arabe) — à côté, il poussait le nouveau prix hors de la fiche sur un
-     téléphone. */
-  /* `align-content:flex-end` : quand la fiche étire sa ligne de prix (les
-     fiches d'une rangée finissent à la même hauteur), les deux rangées
-     restent collées en bas au lieu de s'écarter — 25 px vus sur ordinateur. */
   .qty-note.a-geste{flex-wrap:wrap;row-gap:0;align-content:flex-end;}
-  /* À 320 px, « 12 pieces » et le prix passent sur deux lignes : le prix
-     reste alors du côté du prix barré, pas sous le nombre de pièces. */
-  /* Des côtés EXPLICITES, pas `inline-start`/`end` : le prix et le prix barré
-     portent `dir="ltr"` (le montant ne se retourne pas en arabe), et une
-     marge logique se lit dans LEUR sens — sur la page arabe, le prix partait
-     à droite, contre le nombre de pièces. */
   .qty-note.a-geste .qty-note-p{margin-left:auto;}
   [dir="rtl"] .qty-note.a-geste .qty-note-p{margin-left:0;margin-right:auto;}
   [dir="rtl"] .qty-note .prix-plein{text-align:left;}
@@ -736,10 +631,6 @@
     color:var(--deep-green);margin:0 0 4px;
   }
 
-  /* ================= LE CODE TAPÉ PAR LA PROCHE (17/11/2026) =================
-     « Have a code? » est un lien du panier, du même dessin que « Delivering
-     somewhere else? » (`.loc-more`) : discret, replié pour toutes (Samer,
-     « Oui, lien discret »). Ouvert, une case et « Apply » sur une rangée. */
   .code-pli{margin-top:2px;}
   .code-pli .loc-more{margin-top:4px;}
   .code-row{display:flex;gap:8px;align-items:stretch;margin-top:2px;}
@@ -753,7 +644,6 @@
   .code-msg{margin:8px 0 0;font-size:0.85rem;line-height:1.4;color:var(--maroon);}
   .code-msg:empty{display:none;}
   .code-msg.ok{color:var(--deep-green);font-weight:700;}
-  /* Le prix plein barré d'une ligne du panier, au-dessus du sien. */
   .cart-line .cl-price .prix-plein{
     display:block;text-align:right;white-space:nowrap;
     font-size:0.78rem;font-weight:600;line-height:1.2;color:var(--dusty-rose);
@@ -761,100 +651,25 @@
   [dir="rtl"] .cart-line .cl-price .prix-plein{text-align:left;}
 
 
-  /* ================= FINS DE LIGNE ORPHELINES (ordinateur seulement) =========
-     Deux défauts de la même famille, invisibles sur téléphone :
-
-     — Le carrousel « nos choix » passait en grille de 4 au-delà de 1000 px.
-       Avec 5 cartes, la cinquième se retrouvait seule sur une deuxième ligne.
-       On garde le carrousel : c'est fluide, ça ne casse jamais, et une carte
-       qui dépasse invite à faire défiler au lieu de trouer la page.
-
-     — Le menu compte 8 produits (le lot prend toute la largeur). Sur trois
-       colonnes : 3 + 3 + 2, deux cartes seules en bas de page. Quatre colonnes
-       au-delà de 1200 px donnent deux lignes pleines.
-
-     Le seuil est à 980 px, pas plus bas : mesuré au navigateur, une fiche ne
-     peut pas descendre sous 213 px (les boutons + et − et le prix imposent ce
-     minimum), donc quatre colonnes réclament 967 px. À 861 px elles tenaient
-     sur le papier et débordaient la page sur le côté à l'écran.
-     En dessous de 980 px, deux colonnes — du plus petit téléphone à la
-     tablette. `minmax(0,1fr)` évite qu'un nom de produit très long repousse
-     à nouveau la page hors de l'écran.
-
-     TROIS colonnes depuis le 29/10/2026 (choix « B » de Samer, sur captures
-     A / B / C à 390 et 1440 px) : l'Upside-Down Banana Cake prend le bandeau
-     « New », et il reste NEUF fiches dessous — 4 + 4 + 1 en quatre colonnes,
-     3 + 3 + 3 en trois. Les photos y gagnent ; le menu s'allonge d'une ligne.
-     Le jour où le compte change (une fiche de plus, ou NOUVEAUTES vidé), ce
-     choix se refait : `verif-mise-en-page.mjs` le dira.
-
-     DIX fiches, sans bandeau « New » (05/11/2026, choix « A » de Samer, sur
-     captures A / B à 390 et 1440 px, pour le retrait de la pastille du
-     12/11/2026) : 3 + 3 + 3 + 1, et la dixième prend la dernière ligne en
-     bandeau — bloc « LA FICHE SEULE SUR ORDINATEUR », plus bas. Une seule
-     règle aux deux largeurs : une fiche seule sur sa ligne devient un bandeau.
-     Deux fiches sur la dernière ligne (11 ou 8 fiches) ne sont PAS couvertes :
-     build2.py s'arrête, et la mise en page se rechoisit.
-     ========================================================================= */
   @media(min-width:980px){
     .menu-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,28px);}
   }
 
-  /* ================= MENU SUR TÉLÉPHONE : DEUX FICHES PAR LIGNE ==============
-     Une fiche par ligne, c'est une fiche par écran : il faut faire défiler huit
-     fois pour voir le menu en entier, et on ne compare jamais deux produits.
-     Deux par ligne montrent le menu d'un coup. 8 se divise par 2 : aucune fiche
-     ne finit seule en bas.
-
-     La colonne « max-width:860px » du fichier de page donne déjà les deux
-     colonnes. Ce qui manquait, c'est le reste : la fiche perd la moitié de sa
-     largeur, et tout ce qui était calibré pour une pleine largeur déborde.
-     On redescend donc d'un cran le nom, le descriptif, la pastille de prix et
-     les boutons + et −. Mesuré à 320, 360 et 390 px, pas déduit.
-
-     Cette règle contredit volontairement la consigne « ne rien changer sur
-     téléphone » qui valait pour le carrousel : elle protégeait une mise en page
-     à une colonne qu'on vient de remplacer exprès.
-     ========================================================================== */
   @media(max-width:560px){
     .menu-grid{gap:12px;}
     .menu-card-body{padding:13px 11px 15px;}
     .menu-card h3{font-size:0.95rem;line-height:1.25;}
     .menu-card p.desc{font-size:0.78rem;line-height:1.4;}
     .menu-card .qty-note{font-size:0.7rem;letter-spacing:0.06em;margin-bottom:5px;}
-    /* Le prix écrit à côté des boutons répétait la pastille posée sur la photo,
-       à quinze centimètres au-dessus. Sur une fiche pleine largeur les deux
-       cohabitaient ; sur une demi-fiche il ne tenait plus sur la même ligne et
-       cassait la rangée de boutons en trois. Le prix reste affiché — une fois,
-       sur la photo — et les boutons gardent leur taille de doigt (34 px). */
     .menu-card .qty-row{gap:8px;margin-top:10px;}
     .menu-card .qty-price{display:none;}
-    /* « READY TOMORROW » tenait sur une ligne en pleine largeur ; sur une
-       demi-fiche il passait à deux et devenait le plus gros bloc de la fiche. */
     .menu-card .lead-badge{font-size:0.62rem;letter-spacing:0.02em;padding:3px 8px;}
   }
-  /* Sous 340 px (iPhone SE de 2016), les deux boutons et le compteur
-     réclament 110 px et n'en ont que 102 : le « + » tombait à la ligne.
-     Huit pixels manquants, repris sur la marge intérieure et l'écart. */
   @media(max-width:340px){
     .menu-card-body{padding:12px 8px 14px;}
     .menu-card .qty-row{gap:5px;}
   }
 
-  /* ================= LA BARRE DU HAUT DÉBORDAIT SUR TÉLÉPHONE ===============
-     Mesuré en passant : « Petit Gâteau » + « العربية » + « ORDER ON WHATSAPP »
-     (« ASK ON WHATSAPP » depuis le 06/09/2026 : plus court, la place mesurée
-     ici reste vraie)
-     réclament 436 px côte à côte, et les trois refusent de passer à la ligne.
-     Sur un téléphone de 360 ou 390 px, la page se décale donc de 46 à 76 px
-     vers la droite : on peut la faire glisser latéralement, la barre dépasse,
-     et c'était vrai bien avant le menu à deux colonnes.
-     On ne touche ni aux mots ni aux couleurs : juste le corps et les marges,
-     jusqu'à ce que les trois tiennent dans 320 px. Vérifié au navigateur.
-     Le 05/09/2026 au soir, sa femme trouvait le mot-marque petit : il remonte
-     (1,4 rem, puis 1,28 et 1,1 sur les plus étroits), la place restant
-     vérifiée par verif-mise-en-page.mjs — la page ne déborde à aucune largeur.
-     ========================================================================= */
   @media(max-width:560px){
     nav .container{padding:13px 16px;gap:10px;}
     .nav-mark{font-size:1.4rem;}
@@ -865,10 +680,6 @@
     nav .container{padding:12px 12px;gap:6px;}
     .nav-mark{font-size:1.28rem;}
     .lang-toggle{padding:6px 6px;font-size:0.66rem;letter-spacing:0;}
-    /* Le bouton WhatsApp : sa règle d'ici vit en fin de fichier, avec le
-       panier (« LE PANIER DE LA BARRE DU HAUT »). Écrite ici, elle perdait
-       contre « joie et air » (0,74 rem à 560 px), plus bas — la page tenait
-       quand même, jusqu'au panier. Mesuré le 07/09/2026. */
   }
   @media(max-width:340px){
     nav .container{padding-left:10px;padding-right:10px;}
@@ -878,48 +689,16 @@
     .nav-mark{font-size:0.95rem;}
   }
 
-  /* Le titre « what would you like » n'a plus d'objet quand tout est au panier. */
   #pickerWrap.vide > .fld-label,
   #pickerWrap.vide > .fld-help{display:none;}
 
-  /* ================= CHIFFRES : lisibles avant d'être élégants =================
-     Playfair Display compose ses chiffres « à l'ancienne » : le 0 et le 2 à
-     hauteur d'x, le 3, le 5, le 7 et le 9 sous la ligne de base. Vérifié dans
-     le fichier de police lui-même — « 200 » se lit alors « 2oo ».
-     Sur un titre c'est un parti pris ; sur un PRIX, c'est une erreur de lecture.
-     La police porte bien le jeu de chiffres alignés : on le demande.
-     Lora, elle, est déjà alignée par défaut et sait aligner les colonnes. */
   html{
     font-variant-numeric:lining-nums;
     font-feature-settings:'lnum' 1;
   }
 
-  /* ================= UN BOUTON NE ZOOME PAS ================================
-     Samer, le 18/09/2026, sur son iPhone : « quand je double clique sur + ou -
-     ça zoom ».
-
-     Sur iPhone, deux appuis rapprochés au même endroit sont un DOUBLE-TAP, et
-     le double-tap zoome la page. Commander trois madeleines, c'est trois appuis
-     rapprochés sur le même bouton : le geste NORMAL de la commande déclenchait
-     donc le zoom, et il fallait dézoomer à deux doigts pour continuer. C'est le
-     pire endroit possible — le + est ce qu'on touche le plus sur ce site.
-
-     `touch-action:manipulation` garde le défilement et le pincement volontaire,
-     et abandonne le double-tap. L'appui part aussi ~300 ms plus vite : le
-     navigateur n'a plus à attendre de savoir s'il y en aura un second.
-     `-webkit-tap-highlight-color` enlève au passage le rectangle gris que
-     Safari pose sur ce qu'on touche.
-
-     Posé sur TOUS les boutons, pas seulement sur `.qty-btn` : le même geste sur
-     « Ajouter », sur la barre de commande ou sur un bouton à venir aurait le
-     même défaut, et personne ne repenserait à cette ligne.
-     L'app de la maison a cette règle depuis le 04/09/2026 ; le site ne l'avait
-     pas. */
   button{-webkit-tap-highlight-color:transparent;touch-action:manipulation;}
 
-  /* ================= DÉLAI : une information, pas un refus =================
-     Ce badge ne dit pas « indisponible ». Il dit quand c'est prêt. Il est
-     doré, pas rouge : on annonce, on n'interdit pas. */
   .lead-badge{
     display:inline-block;margin:0 0 6px;padding:3px 10px;border-radius:999px;
     background:rgba(227,177,114,0.18);border:1px solid rgba(227,177,114,0.55);
@@ -927,17 +706,6 @@
     font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;
   }
 
-  /* ================= FULL SPREAD ================= */
-  /* ================= CE QU'IL Y A DANS LA BOÎTE =================
-     La composition ne vivait que dans une petite note grise sous le pas-à-pas
-     de quantité : on lisait « 590 QR » sans savoir ce qu'on achetait, et un
-     coffret qu'on ne comprend pas ne se commande pas. Elle passe AVANT le
-     prix, et chaque ligne porte son nombre en gros — c'est le nombre qui
-     donne envie, pas la phrase.
-
-     Une grille à deux colonnes plutôt qu'une puce : les nombres s'alignent,
-     et 12 / 40 / 1 se comparent d'un coup d'œil. Les filets séparent sans
-     encadrer — on garde une liste, pas un tableau de caractéristiques. */
   .spread-inside{margin-top:22px;}
   .spread-inside ul{list-style:none;margin:10px 0 0;padding:0;}
   .spread-inside li{
@@ -964,26 +732,12 @@
   }
   [dir="rtl"] .spread-price em{letter-spacing:0;text-transform:none;font-size:0.85rem;}
 
-  /* ================= PRIX : ordre stable en RTL ================= */
   .menu-card .price-badge,.cl-price,.totals .tl span:last-child,
   .order-bar-total,.date-chip b{unicode-bidi:isolate;}
   [dir="rtl"] .menu-card .price-badge{direction:ltr;}
 
-  /* Un montant et sa devise se lisent ensemble : « 200 » et « QR » ne doivent
-     jamais se retrouver sur deux lignes. La règle existait déjà pour les prix
-     cuits dans la page (`qty-note-p`, via une espace insécable dans
-     build2.py) ; les prix ÉCRITS PAR LE JAVASCRIPT ne l'avaient pas, et la
-     barre de commande se cassait en deux sur tout téléphone — 148 px de haut
-     au lieu de 80, mesuré à 320, 360 et 390 px.
-
-     Corrigé ici et non dans le texte : le même montant part aussi dans le
-     message WhatsApp, que l'app relit pour recomposer la commande. Une
-     insécable glissée dans cette chaîne-là se serait promenée jusque dans
-     `analyseCommande.js`. Le CSS règle l'affichage sans toucher à la donnée,
-     et tient quelle que soit la chaîne qu'on écrira demain. */
   .order-bar-total,.pk-unit,#tGrand,.rail-price{white-space:nowrap;}
 
-  /* ================= ADRESSE ================= */
   .zones{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;}
   .zone{
     cursor:pointer;padding:14px 8px 13px;border-radius:4px;text-align:center;
@@ -1018,14 +772,10 @@
     color:var(--dusty-rose);line-height:1.4;font-style:italic;
   }
   [dir="rtl"] .fld-help{font-style:normal;}
-  /* « One delivery for everything » (04/11/2026) : une phrase qui vend, pas une
-     aide — lisible comme le texte de la feuille, pas en petite italique. */
   .one-deliv{margin:14px 0 0;font-family:var(--police);font-size:0.85rem;line-height:1.4;color:var(--maroon);}
 
-  /* ================= REPLI ORDINATEUR ================= */
   .fallback{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(40,10,16,0.6);}
   .fallback.open{display:flex;}
-  /* `dvh` : la hauteur visible, pas l'écran barres repliées — voir `.sheet` dans checkout.css. */
   .fallback-card{background:var(--cream);border-radius:6px;padding:26px;max-width:520px;width:100%;max-height:86vh;max-height:86dvh;overflow-y:auto;}
   .fallback-card h4{font-size:1.1rem;color:var(--deep-maroon);margin-bottom:8px;}
   .fallback-card p{font-size:0.88rem;color:var(--maroon);margin-bottom:14px;line-height:1.5;}
@@ -1035,7 +785,6 @@
   .fb-copy{background:var(--deep-maroon);color:var(--cream);}
   .fb-num{background:transparent;border:1px solid var(--deep-maroon)!important;color:var(--deep-maroon);}
 
-  /* ================= PRIX À CÔTÉ DES BOUTONS + ET − ================= */
   .qty-row{justify-content:flex-start;}
   .qty-price{
     margin-inline-start:auto;
@@ -1044,7 +793,6 @@
   }
   .spread .qty-row .qty-price{display:none;}
 
-  /* ================= NOMBRE DE PIÈCES ================= */
   .qty-note{
     font-family:var(--police);font-size:0.76rem;letter-spacing:0.1em;text-transform:uppercase;
     color:var(--dusty-rose);margin:0 0 8px;
@@ -1056,7 +804,6 @@
   }
   [dir="rtl"] .cl-qty{letter-spacing:0;text-transform:none;font-size:0.84rem;}
 
-  /* ================= ADRESSE AU FORMAT QATARI ================= */
   .addr-grid{
     display:grid;grid-template-columns:1fr 1.6fr 1fr;gap:9px;
   }
@@ -1074,13 +821,6 @@
   .af input:focus{border-color:var(--deep-maroon);}
   .af.err input{border-color:#B3261E;background:#FFF6F5;}
 
-  /* Le bloc adresse loge trois cases ET le lien Google Maps dans un seul
-     `.fld`. Le rouge général (`.fld.err input`, checkout.css) les accusait
-     toutes en même temps : celle qu'on venait justement de remplir, et le
-     lien de localisation, qui n'est jamais obligatoire. Ici, chaque case
-     porte sa propre faute ; le `.fld` ne garde que le message.
-     Les deux sélecteurs sont plus spécifiques que le rouge général : ils
-     gagnent quel que soit l'ordre d'assemblage des feuilles. */
   .fld.err .addr-grid .af:not(.err) input,
   .fld.err .loc-else:not(.err) input{
     border-color:rgba(94,22,34,0.22);background:#fff;
@@ -1088,7 +828,6 @@
   .fld.err .addr-grid .af:not(.err) input:focus,
   .fld.err .loc-else:not(.err) input:focus{border-color:var(--deep-maroon);}
 
-  /* ================= POINT DE LOCALISATION ================= */
   .loc-btn{
     display:flex;align-items:center;justify-content:center;gap:9px;
     width:100%;margin-top:14px;padding:13px;cursor:pointer;
@@ -1101,7 +840,6 @@
   .loc-btn[aria-pressed="true"]{background:var(--deep-green);border-color:var(--deep-green);color:var(--cream);}
   .loc-btn:disabled{opacity:0.6;cursor:progress;}
 
-  /* ================= JOUR MÊME ================= */
   .date-chip.is-today b{position:relative;}
   .date-chip.is-today small{color:var(--deep-green);font-weight:700;}
   .date-chip[aria-pressed="true"].is-today small{color:var(--gold);}
@@ -1112,7 +850,6 @@
     font-family:var(--police);font-size:0.84rem;line-height:1.45;color:var(--cocoa);
   }
 
-  /* ================= LIVRAISON : bloc à part, hors du total ================= */
   .driver-note{
     display:flex;gap:11px;align-items:flex-start;
     margin-top:16px;padding:13px 15px;border-radius:4px;
@@ -1132,7 +869,6 @@
     font-family:var(--police);font-size:0.82rem;line-height:1.5;color:var(--dusty-rose);
   }
 
-  /* ---------- localisation d'un autre lieu ---------- */
   .loc-else{margin-top:14px;padding-top:14px;border-top:1px dashed rgba(94,22,34,0.18);}
   .loc-else input{
     width:100%;font-family:var(--police);font-size:0.92rem;color:var(--deep-maroon);
@@ -1144,18 +880,6 @@
   .loc-else .err-msg{display:none;}
   .loc-else.err .err-msg{display:block;}
 
-  /* ================= LE PRIX À DROITE DU NOMBRE DE PIÈCES =================
-     Le prix était écrit une seconde fois dans la rangée de boutons. Sur une
-     demi-fiche il n'y tenait pas et cassait la rangée en trois lignes ; il
-     avait donc fallu le masquer sur téléphone, et le prix ne se lisait plus
-     qu'une fois, sur la photo.
-
-     Il est maintenant posé sur la ligne du nombre de pièces, qui était
-     presque vide. Les deux tiennent côte à côte à toutes les largeurs, et
-     les boutons gardent leurs 34 px de cible tactile.
-
-     « 200 » et « QR » sont liés par une espace insécable, et « 12 pieces »
-     ne se coupe pas : ce qui se lit ensemble reste ensemble. */
   .menu-card .qty-note{
     display:flex;align-items:baseline;justify-content:space-between;gap:10px;
   }
@@ -1166,49 +890,24 @@
     letter-spacing:0.01em;text-transform:none;
     color:var(--maroon);unicode-bidi:isolate;
   }
-  /* Le prix de la rangée de boutons disparaît partout : avec celui-ci et la
-     pastille sur la photo, il aurait été écrit trois fois sur la même fiche. */
   .qty-price{display:none;}
 
-  /* ================= LES FICHES SE TERMINENT À LA MÊME HAUTEUR =============
-     Deux fiches côte à côte n'ont ni la même longueur de description ni le
-     même nombre de lignes — « Ready tomorrow » n'apparaît que sur deux
-     produits. Les compteurs se retrouvaient donc décalés d'une fiche à
-     l'autre, ce qui se voit immédiatement sur un menu à deux colonnes.
-
-     Le bloc « nombre de pièces + prix + boutons » est plaqué en bas de la
-     fiche : quelle que soit la hauteur du texte au-dessus, il tombe à la même
-     ligne partout. Même procédé que le carrousel, où `.pick-f` utilise déjà
-     `margin-top:auto`. */
   .menu-card{display:flex;flex-direction:column;}
   .menu-card .img-wrap{flex:0 0 auto;}
   .menu-card-body{display:flex;flex-direction:column;flex:1 1 auto;}
   .menu-card .qty-note{margin-top:auto;}
 
   @media(max-width:560px){
-    /* Sur une demi-fiche, le prix descend d'un cran pour rester en dessous du
-       nom du produit dans la hiérarchie. */
     .qty-note-p{font-size:0.8rem;}
     .menu-card .qty-note{gap:8px;}
   }
 
-  /* ================= LE PREMIER ÉCRAN — 04/09/2026 =================
-     Texte à gauche ; à droite, toute l'offre du coffret dans une carte : photo
-     en colonne, titre, prix et « serves », « Add the box », puis composition
-     et choix du cookie. Sur téléphone, la carte se couche : photo à gauche,
-     titre + prix + « Add » à droite, le détail en dessous — un produit et son
-     prix tiennent dans le premier écran. Fond crème uni, aucune animation. */
   .hero{background:var(--cream);position:static;min-height:0;overflow:visible;}
   .hero-grid{
     display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto;
     column-gap:clamp(28px,4vw,52px);row-gap:14px;align-items:center;
     padding-top:clamp(28px,5vw,60px);padding-bottom:clamp(28px,5vw,60px);
   }
-  /* Depuis le 05/09/2026 au soir, la phrase de livraison n'est plus DANS le
-     bloc de texte : elle le suit, sous les boutons, pour que le bloc puisse
-     devenir un panneau sur téléphone. Sur ordinateur, le bloc en bas de la
-     première rangée et la phrase en haut de la seconde restent collés, la
-     carte du coffret couvrant les deux rangées. */
   .hero-content{position:static;z-index:auto;color:var(--deep-maroon);padding:0;max-width:none;margin:0;text-align:start;display:block;grid-column:1;grid-row:1;align-self:end;}
   .hero-aside{grid-column:1;grid-row:2;align-self:start;min-width:0;}
   .hero .delivery-line{margin:0;}
@@ -1236,26 +935,11 @@
   .hero .btn-outline{border:1px solid rgba(94,22,34,0.42);color:var(--deep-maroon);background:transparent;}
   .hero .btn-outline:hover{border-color:var(--deep-maroon);color:var(--deep-maroon);}
 
-  /* la carte du coffret */
   .hero-box{
     display:grid;grid-template-columns:40% minmax(0,1fr);
     background:#fff;border:1px solid rgba(94,22,34,0.14);border-radius:4px;overflow:hidden;
     box-shadow:0 1px 2px rgba(94,22,34,0.06), 0 14px 34px -18px rgba(94,22,34,0.35);
   }
-  /* Recadrée le 05/09/2026 au soir depuis la photo de table (cup de petit
-     madeleines, cookies, boîte) : « on ne voyait que la boîte ». Sur téléphone
-     la photo se voit entière ; la colonne étroite de l'ordinateur garde
-     l'étiquette de la boîte, à droite. */
-  /* La photo remplit son cadre EN ABSOLU, jamais par une hauteur en pourcentage.
-     `height:100%` et `min-height:100%` sur une image posée directement dans la
-     grille de la carte se résolvent contre la RANGÉE dans Chrome, mais contre
-     la CARTE ENTIÈRE dans Safari dès que la carte reçoit une hauteur imposée —
-     ce que fait la piste des quatre boîtes, qui les met toutes à la hauteur de
-     la plus haute. Sur l'iPhone de Samer, le 06/09/2026 au soir, la photo du
-     Majlis couvrait donc tout le texte de sa carte, pendant que les mesures au
-     navigateur (Chromium) la disaient bien rangée. Un cadre positionné et une
-     image en absolu ne dépendent d'aucun pourcentage : la photo occupe
-     exactement sa case, dans les deux moteurs. */
   .hero-box-photo{position:relative;overflow:hidden;min-width:0;}
   .hero-box-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:100% 50%;display:block;}
   .hero-box .spread-text{
@@ -1292,8 +976,6 @@
     .hero-box{grid-template-columns:38% minmax(0,1fr);}
     .hero-box-photo{grid-column:1;grid-row:1;}
     .hero-box-img{object-position:50% 50%;}
-    /* La carte se couche : le corps se dissout dans la grille, sa tête à
-       droite de la photo, son détail sur toute la largeur en dessous. */
     .hero-box .spread-text{display:contents;}
     .hero-box-head{grid-column:2;grid-row:1;padding:12px 14px;justify-content:center;min-width:0;}
     .hero-box-head h2{font-size:1.1rem;}
@@ -1308,19 +990,12 @@
     .hero-actions .btn{padding:13px 22px;}
   }
 
-  /* ================= « ADD », PUIS LE COMPTEUR — 04/09/2026 =================
-     Neuf compteurs « − 0 + » à zéro alignés donnaient au menu l'allure d'une
-     caisse. Au repos, un bouton « Add » ; dès que le produit est au panier
-     (classe has-qty, posée par checkout.js), le compteur le remplace. */
   .qty-row{align-items:center;}
   .qty-row .qty-btn,.qty-row .qty-val{display:none;}
   .qty-row.has-qty .qty-btn{display:flex;}
   .qty-row.has-qty .qty-val{display:inline-block;}
   .qty-row.has-qty .qty-add{display:none;}
-  /* 44 px : la cible d'un doigt (Apple, NN/g). Ils faisaient 40 (24/09/2026). */
   .qty-btn{width:44px;height:44px;flex:none;}
-  /* Un vrai avis sous le nom (build2.py § 10 bis). Un filet corail à
-     l'amorce plutôt qu'un guillemet : il marche dans les deux sens d'écriture. */
   .avis-fiche{margin:4px 0 10px;padding-inline-start:9px;border-inline-start:3px solid var(--coral);
     font-family:var(--police);font-size:0.8rem;line-height:1.4;font-weight:500;color:var(--maroon);}
   .avis-fiche .avis-qui{display:block;margin-top:2px;font-size:0.72rem;font-weight:700;letter-spacing:0.04em;color:rgba(94,22,34,0.6);}
@@ -1338,14 +1013,8 @@
   .menu-card .qty-add{width:100%;}
   .hero-box .qty-add{min-height:44px;padding:0 22px;}
 
-  /* ================= LA NOTE DU JOUR MÊME, SOUS LE TITRE DU MENU ================= */
   .menu-note{font-family:var(--police);font-size:0.95rem;line-height:1.5;color:var(--maroon);margin:12px auto 0;max-width:34em;}
 
-  /* ================= LES RAYURES, EN SIGNATURE — 04/09/2026 =================
-     Elles étaient le fond de toute la page, visibles là où une section restait
-     transparente : du texte sur des bandes vertes. Elles restent la marque :
-     un ruban rayé sous le premier écran et avant le pied de page, et l'histoire
-     entourée de rayures sur un panneau crème uni. */
   .ribbon{height:12px;background:repeating-linear-gradient(90deg, var(--sage) 0 22px, var(--cream) 22px 44px);}
   .story{
     background:repeating-linear-gradient(90deg, var(--cream) 0 14.2857%, var(--sage) 14.2857% 28.5714%);
@@ -1355,11 +1024,6 @@
   .story-frame::before{display:none;}
   .sourcing{padding:56px 0 48px;}
 
-  /* ================= PALETTE ET TYPOGRAPHIE — 04/09/2026 =================
-     Bordeaux, crème, doré pour un seul accent, sauge pour les rayures. Le rose
-     poudré, le cacao et le vert profond quittent les textes ; l'italique ne
-     sert plus qu'à l'histoire. Deux polices : Playfair pour les titres, Lora
-     pour tout le reste. */
   .qty-note,.cl-qty,.scarce,.tl-note,.date-chip.is-today small,.hero-eyebrow{color:var(--maroon);}
   .fld-help,.pk-unit,.pk-what,.cart-line .cl-sub,.sheet-reassure,.driver-note div,.date-chip small,.pick-empty{color:var(--maroon);font-style:normal;}
   [dir="rtl"] .pk-unit,[dir="rtl"] .pk-what{font-family:var(--police);}
@@ -1371,7 +1035,6 @@
   .sourcing-inner p.em{font-weight:600;}
   .label{font-weight:600;}
 
-  /* ================= APRÈS L'ENVOI : « ORDER SENT » — 04/09/2026 ================= */
   .sheet-sent{display:none;padding:28px 22px 30px;text-align:center;}
   .sheet.sent .sheet-body,.sheet.sent .sheet-foot{display:none;}
   .sheet.sent .sheet-sent{display:block;}
@@ -1390,14 +1053,6 @@
     text-decoration:underline;text-underline-offset:3px;
   }
 
-  /* ================= LE MOUVEMENT QUI RESTE — 04/09/2026 =================
-     Samer voulait un site qui bouge, mais pas des blocs qui apparaissent en
-     retard. Ce qui bouge est donc court, et soit n'arrive qu'une fois, à
-     l'ouverture — le premier écran qui se pose, la photo qui se cale —,
-     soit répond à un geste : le compteur qui surgit à la place de « Add »,
-     le nombre de la barre qui rebondit, la fiche qui se soulève au survol.
-     La photo ne change que d'échelle, jamais d'opacité : le LCP ne bouge pas.
-     Rien de tout cela ne dépend du défilement. */
   @keyframes hero-in{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
   @keyframes photo-settle{from{transform:scale(1.06);}to{transform:scale(1);}}
   @keyframes pop{from{transform:scale(0.85);opacity:0.5;}to{transform:scale(1);opacity:1;}}
@@ -1419,71 +1074,30 @@
     .hero-content > *,.hero-box,.hero-box-img,.qty-row.has-qty .qty-btn,.qty-row.has-qty .qty-val,.order-bar-count.bump,.nav-cart-n.bump{animation:none;}
   }
 
-  /* ================= JOIE ET AIR — 05/09/2026 =================
-     Samer trouvait le site « triste, trop sérieux », et le téléphone « entassé,
-     beaucoup d'écrit qui ne donne pas envie » — 96 % des clientes y sont. Sa
-     référence : maison-kayser.com. Ce qui change : une seule police, Figtree,
-     ronde et très grasse pour les titres (Cairo en arabe), Playfair gardée pour
-     la seule marque « Petit Gâteau » ; plus de capitales espacées ; boutons et
-     pastilles ronds ; cartes arrondies sans bordure sur fond pêche ; des blancs
-     généreux et moins de texte sur téléphone. Bordeaux, crème et rayures
-     restent : c'est l'ADN. */
-  /* ═══ LES POLICES VIVENT ICI, ET NULLE PART AILLEURS (11/09/2026) ═══
-
-     Avant ce jour, le nom « Figtree » était écrit EN DUR à 43 endroits de ce
-     fichier et à 16 dans checkout.css. Changer de police voulait dire les
-     retrouver tous, et en oublier un ne se voyait pas : la page s'affichait,
-     simplement pas dans la bonne fonte. Depuis, tout le fichier dit
-     `var(--police)`, et le nom de la fonte n'est écrit qu'ici.
-
-     `--police` et `--police-titre` sont RÉÉCRITES sous `body.lang-ar` : c'est
-     comme ça que la page arabe passe en Cairo d'un seul geste, sans qu'aucune
-     règle n'ait à répéter « Cairo ». `--police-marque`, elle, ne l'est jamais —
-     le mot-marque « Petit Gâteau » reste latin, même sur /ar/.
-
-     Pourquoi Fraunces et plus Playfair : c'est écrit en tête de build2.py,
-     avec la décision et sa date. Ici on ne porte que le branchement. */
   :root{
     --coral:#E4634A;--r:18px;
     --police-latin:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
     --police-arabe:'Cairo','Figtree',system-ui,sans-serif;
     --police-serif:'Fraunces',Georgia,serif;
-    --police:var(--police-latin);      /* le texte courant de la page */
-    --police-titre:var(--police-serif);/* les titres h1 à h4 */
-    --police-marque:var(--police-serif);/* « Petit Gâteau », latin partout */
+    --police:var(--police-latin);       
+    --police-titre:var(--police-serif); 
+    --police-marque:var(--police-serif); 
   }
   body.lang-ar{--police:var(--police-arabe);--police-titre:var(--police-arabe);}
   body,button,input,textarea,select{font-family:var(--police);}
   body{line-height:1.55;}
-  /* Fraunces est plus large et descend sous la ligne : l'interligne de 1,1 et
-     le serrage de -0,015em étaient réglés pour Figtree, où rien ne dépasse.
-     Mesuré à 390 px le 11/09/2026 : à 1,1 les jambages du « y » de « today »
-     touchaient la ligne suivante. */
   h1,h2,h3,h4{font-family:var(--police-titre);font-weight:700;letter-spacing:-0.005em;line-height:1.18;}
-  /* L'arabe garde EXACTEMENT ses réglages d'avant : Cairo n'a pas changé, et
-     ses voyelles passent déjà sous la ligne (voir plus bas, `body.lang-ar
-     .hero h1`). Sans ces trois valeurs, la page arabe héritait du réglage
-     fabriqué pour Fraunces, qu'elle n'utilise pas. */
   body.lang-ar h1,body.lang-ar h2,body.lang-ar h3,body.lang-ar h4{
     font-weight:800;letter-spacing:-0.015em;line-height:1.1;
   }
   .nav-mark,footer .wordmark{font-family:var(--police-marque);font-weight:700;letter-spacing:-0.01em;}
-  /* Les prix et les grands chiffres suivent les titres : c'est ce qui fait
-     lire « 490 QR » comme un prix de carte et non comme une donnée. Réservé à
-     la page latine — sur /ar/ les prix restent dans la fonte de la page,
-     comme avant, et la comparaison montrée à Samer le 11/09/2026 le montrait
-     déjà ainsi. */
   body:not(.lang-ar) .spread-price b,body:not(.lang-ar) .hero-box .spread-price b,
   body:not(.lang-ar) .order-bar-total,
   body:not(.lang-ar) #tGrand,body:not(.lang-ar) .rail-price,
   body:not(.lang-ar) .price-badge,body:not(.lang-ar) .qty-note-p{
     font-family:var(--police-serif);font-weight:700;letter-spacing:0;
   }
-  /* `.pk-unit` est un prix, lui aussi, mais petit, italique et rose passé —
-     et Fraunces n'a pas d'italique ici : le navigateur en fabriquerait un
-     faux, penché et cassé. Il reste donc dans la police du texte. */
 
-  /* les étiquettes : en minuscules, en gras, en corail */
   .label,.hero-eyebrow,.fld-label,.af-l,.qty-note-t,.cl-qty,.driver-note b,.date-chip small,
   .menu-head .label,.hero-box-head .label,.footer-tag,footer .tag{
     text-transform:none;letter-spacing:0;font-weight:700;
@@ -1495,7 +1109,6 @@
   footer .tag{color:var(--gold);font-size:0.95rem;}
   .menu-note{font-size:1.02rem;}
 
-  /* les boutons : ronds et amicaux, en minuscules */
   .btn,.qty-add,.order-bar-btn,.sheet-send,.nav-cta,.loc-btn,.more-toggle,.fb-copy,.fb-num,.sent-close{
     border-radius:999px;text-transform:none;letter-spacing:0;font-weight:700;
   }
@@ -1511,7 +1124,6 @@
   .fld input[type=text],.fld input[type=tel],.fld textarea,.fld select,.af input,.loc-else input{border-radius:12px;}
   .lang-toggle{border-radius:999px;}
 
-  /* les surfaces : cartes arrondies sans bordure, fond pêche pour le menu */
   .menu-card{border:none;border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 2px 14px -8px rgba(94,22,34,0.3);}
   .menu-card .img-wrap{border-radius:0;}
   .hero-box{border:none;border-radius:var(--r);}
@@ -1522,7 +1134,6 @@
   .lead-badge{border:none;border-radius:999px;font-weight:700;text-transform:none;letter-spacing:0;}
   .soldout{font-weight:600;}
 
-  /* les prix et les titres des fiches */
   .qty-note-p{font-family:var(--police);font-weight:800;font-size:1.08rem;letter-spacing:0;}
   .menu-card h3{font-weight:800;letter-spacing:-0.01em;}
   .spread-price b{font-weight:900;letter-spacing:-0.02em;}
@@ -1530,21 +1141,18 @@
   .hero-box-head h2{font-weight:800;}
   .spread-inside li b{font-weight:800;}
 
-  /* le premier écran */
   .hero h1{font-weight:900;font-size:clamp(2.3rem,4.6vw,3.7rem);line-height:1.02;letter-spacing:-0.02em;}
   .hero-sub{font-size:clamp(1.06rem,1.5vw,1.22rem);line-height:1.5;}
   .delivery-line{font-size:0.94rem;}
   .menu-head h2,.visit h2,.sourcing h2{font-weight:900;letter-spacing:-0.02em;}
   .menu-head h2{font-size:clamp(2.2rem,4vw,3rem);}
 
-  /* l'histoire : plus d'italique sérieux */
   .story-frame p{font-size:1.1rem;line-height:1.6;}
   .story-frame p.em{font-style:normal;font-weight:600;}
   .sourcing-inner p{font-size:1.08rem;line-height:1.6;}
   .visit p{font-size:1.05rem;}
   .sheet-reassure{font-size:0.82rem;}
 
-  /* le téléphone : de l'air, de grandes lettres, moins de texte */
   @media(max-width:560px){
     .container{padding-left:20px;padding-right:20px;}
     .nav-cta{padding:8px 13px;font-size:0.74rem;}
@@ -1555,7 +1163,6 @@
     .hero-actions{margin-top:22px;gap:6px;}
     .hero-actions .btn{padding:15px 22px;}
     .hero .btn-primary{flex:1 1 100%;text-align:center;}
-    /* le second bouton devient un simple lien : un seul bouton, comme sur un billet */
     .hero .btn-outline{flex:1 1 100%;text-align:center;border:none;background:none;text-decoration:underline;text-underline-offset:5px;padding:10px 0;font-weight:600;}
     .hero-box-head{gap:8px;padding:14px 14px;}
     .hero-box-head h2{font-size:1.25rem;}
@@ -1566,7 +1173,7 @@
     .menu-head h2{font-size:2.4rem;}
     .menu-note{font-size:1rem;}
     .menu-grid{gap:20px 14px;}
-    .menu-card p.desc{display:none;}   /* la description reste dans la feuille ; ici, le nom et le prix suffisent */
+    .menu-card p.desc{display:none;}    
     .menu-card-body{padding:12px 12px 14px;}
     .menu-card h3{font-size:1.05rem;line-height:1.2;margin-bottom:8px;}
     .qty-note-p{font-size:1.02rem;}
@@ -1579,9 +1186,6 @@
     .info-card{padding:22px;}
     .ribbon{height:10px;}
   }
-  /* Très petit téléphone (320 px) : la ligne « 30 pieces · 200 QR », plus
-     grasse depuis le 05/09, ne tient plus sur une demi-fiche de 109 px. Elle
-     se replie sur deux lignes au lieu de déborder — mesuré au navigateur. */
   @media(max-width:360px){
     .container{padding-left:14px;padding-right:14px;}
     .menu-grid{gap:16px 10px;}
@@ -1591,24 +1195,10 @@
     .menu-card h3{font-size:0.98rem;}
   }
 
-  /* Le mot-marque, écrit avec la spécificité des règles d'origine
-     (`nav .nav-mark`, `footer .wordmark`), sinon elles l'emportent.
-     Il est passé de Playfair à Fraunces le 11/09/2026, en même temps que les
-     titres — la valeur est dans `--police-marque`, plus haut. ATTENTION :
-     l'ICÔNE « PG » de l'onglet, elle, est restée en Playfair et c'est voulu ;
-     elle est déjà sur des écrans d'accueil et se change par `icones.py`, avec
-     un renommage daté. Les deux ne sont plus dans la même fonte. */
   nav .nav-mark,.nav-mark,footer .wordmark,.wordmark,.story-frame .signature,.signature{
     font-family:var(--police-marque)!important;font-weight:700;letter-spacing:-0.01em;
   }
 
-  /* Téléphone — le premier écran, en panneau (05/09/2026 au soir). Sa femme :
-     « on dirait un forum, pas un site ». Le bloc du premier écran devient un
-     PANNEAU vert clair, détaché de la barre et de la carte du coffret — la
-     zone d'action, comme le menu et la commande. La phrase de livraison suit
-     la carte, avant le menu, comme depuis le 05/09 au matin. Pour un panneau
-     crème chaud à la place : `background:var(--warm-cream)` et l'ombre des
-     cartes (`0 2px 14px -8px rgba(94,22,34,0.3)`). */
   @media(max-width:899px){
     .hero-grid{gap:16px;padding-top:18px;}
     .hero-content,.hero-boxes,.hero-aside{grid-column:auto;grid-row:auto;align-self:auto;}
@@ -1621,9 +1211,6 @@
     .hero-eyebrow{margin-bottom:0;}
   }
 
-  /* ================= STICKERS — 05/09/2026 =================
-     Dessins vectoriels en ligne (stickers.py) : un liseré crème dans le dessin,
-     ici l'ombre douce, la rotation et la place. Aucune image, aucune requête. */
   .stk-sheet{position:absolute;width:0;height:0;overflow:hidden;}
   .stk{width:44px;height:44px;display:inline-block;vertical-align:middle;overflow:visible;color:var(--deep-maroon);
        filter:drop-shadow(0 3px 5px rgba(94,22,34,0.22));transition:transform .3s cubic-bezier(.34,1.56,.64,1);}
@@ -1634,7 +1221,6 @@
   .stk-corner{position:absolute;top:-20px;inset-inline-start:-12px;width:56px;height:56px;transform:rotate(-14deg);z-index:2;}
   .ribbon{position:relative;overflow:visible;}
   .stk-ribbon{position:absolute;left:50%;top:50%;width:48px;height:48px;transform:translate(-50%,-50%) rotate(-8deg);z-index:2;}
-  /* les pastilles-stickers : la note du jour même, les badges, le pied de page, « serves » */
   .stk-pill{
     display:inline-block;padding:8px 16px;border-radius:999px;background:#fff;color:var(--coral);font-weight:700;
     box-shadow:0 0 0 3px #fff,0 8px 16px -10px rgba(94,22,34,0.45);transform:rotate(-2deg);
@@ -1652,13 +1238,6 @@
   }
   @media(prefers-reduced-motion:reduce){.stk{transition:none;}}
 
-  /* ================= LES ACTIONS EN VERT — 05/09/2026 =================
-     Choix de Samer entre trois essais montrés en captures. Les textes et les
-     titres restent bordeaux — la marque, le sceau « PG », les stickers — ;
-     les boutons, la barre de commande et le pied de page passent au vert
-     profond ; son vert clair, celui des rayures, remplace le pêche en fond du
-     menu et de la commande et sur les petites pastilles. Un seul bloc pour la
-     couleur des actions : pour en changer, c'est ici et nulle part ailleurs. */
   :root{--vert:#2E5A3E;--vert-hover:#3B6E4E;--vert-clair:#DDEAD6;}
   .btn-primary,.hero .btn-primary,.qty-add,.nav-cta,.sheet-send,.btn-dark,.sent-actions .btn-dark,
   .chip[aria-pressed="true"],.date-chip[aria-pressed="true"]{background:var(--vert);color:var(--cream);border-color:var(--vert);}
@@ -1677,10 +1256,6 @@
   .menu,.visit{background:var(--vert-clair);}
   .lead-badge,.hero-box .spread-price em{background:var(--sage);color:var(--vert);}
 
-  /* ================= LA BANDE DE PREUVES — 04/09/2026 =================
-     Entre le menu et l'histoire : trois faits en pastilles, quatre voix de
-     clientes dans des cartes crème, signées de deux initiales — on ne donne
-     jamais un nom. Figtree comme le reste ; Cairo sur la page arabe. */
   .proof{padding:44px 0 8px;}
   .proof .label{display:block;margin-bottom:12px;}
   .proof-facts{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:8px 10px;}
@@ -1691,22 +1266,10 @@
   .quote figcaption{margin-top:10px;font-family:var(--police);font-weight:800;font-size:0.76rem;letter-spacing:0.1em;color:var(--vert);}
   body.lang-ar .quote figcaption{letter-spacing:0;}
 
-  /* Les allergènes, descendus de l'app sous chaque fiche : une ligne discrète,
-     cachée tant que le catalogue n'a rien dit — on n'affirme pas « sans
-     allergène ». */
   .allergens{margin:2px 0 6px;font-family:var(--police);font-size:0.74rem;line-height:1.35;color:rgba(94,22,34,0.72);}
   .hero-box .allergens{font-size:0.8rem;margin:6px 0 0;}
   body.lang-ar .allergens{font-size:0.82rem;}
 
-  /* ================= MADE IN QATAR — 05/09/2026 au soir =================
-     Samer : « qu'on voie TRÈS bien que ça se passe au Qatar, par une
-     Qatarie » — discret partout, voyant une fois. Le murmure : « Doha ·
-     Qatar » sous le mot-marque, le rond « made in Qatar » au sur-titre et
-     dans le pied, la pastille or dans la bande de preuves. Le cri : la bande
-     sous le coffret, à la place du premier ruban (build3.py § 10), avec le
-     tampon et « Made in Qatar, by Qatari hands. ». Le dosage discret est
-     gardé dans 4-BRANDING/qatar/LISEZ-MOI.md pour le jour où on baisse le
-     ton : ces règles-ci ne bougent pas, seuls les textes et la bande. */
   .nav-place{display:block;font-family:var(--police);font-size:0.68rem;font-weight:600;color:var(--maroon);letter-spacing:0;line-height:1;margin-top:3px;}
   body.lang-ar .nav-place{font-size:0.72rem;}
   .stk-inline-sceau{width:40px;height:40px;vertical-align:-14px;transform:rotate(-8deg);margin-inline-start:8px;}
@@ -1724,11 +1287,6 @@
     .qatar-s{font-size:1rem;}
   }
 
-  /* ================= LA BARRE VERTE — 05/09/2026 au soir =================
-     Sa femme : le nom ne se détache pas. La barre du haut prend le vert
-     profond des actions, comme la barre de commande et le pied de page : le
-     mot-marque en crème, « Doha · Qatar » en sauge, la langue en crème
-     cerclé, le bouton en or sur vert — le couple de la barre de commande. */
   nav{background:rgba(46,90,62,0.97);border-bottom:none;}
   nav .nav-mark,.nav-mark{color:var(--cream);}
   .nav-place{color:var(--sage);}
@@ -1739,19 +1297,10 @@
   .nav-cta{background:var(--gold);color:var(--vert);}
   .nav-cta:hover{background:var(--cream);color:var(--vert);}
 
-  /* ================= LES QUATRE BOÎTES — 06/09/2026 =================
-     Le coffret et les trois Majlis, dans le premier écran, sur une piste qui
-     défile à l'horizontale : une carte par écran, la même pour les quatre
-     (demande de Samer : « exactement la même carte, même taille, même
-     bouton »). La piste est une grille en colonnes — toutes les cartes
-     prennent la hauteur de la plus haute, et rien ne saute d'une carte à
-     l'autre. Elle avance seule toutes les trois secondes (extra.js) et
-     s'arrête dès qu'un doigt se pose. */
   .hero-track{
     display:grid;grid-auto-flow:column;grid-auto-columns:100%;
     overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;
     scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
-    /* la place de l'ombre des cartes, que le défilement couperait sinon */
     padding-bottom:20px;margin-bottom:-20px;
   }
   .hero-track::-webkit-scrollbar{display:none;}
@@ -1762,38 +1311,15 @@
     background:rgba(94,22,34,0.18);transition:width .25s ease,background .25s ease;
   }
   .hero-dot[aria-current="true"]{width:26px;background:var(--vert);}
-  /* Les rangées de choix : une pastille qui compte (« ×2 ») sur une rangée
-     à plusieurs emplacements — deux cookies parmi trois tiennent sur une
-     ligne, au lieu de deux rangées empilées. */
   .offre-choix .chip{display:inline-flex;align-items:center;gap:6px;}
   .chip-n{font-size:0.72rem;font-weight:800;line-height:1;padding:3px 6px;border-radius:999px;background:rgba(94,22,34,0.08);}
   .chip[aria-pressed="true"] .chip-n{background:rgba(250,246,236,0.22);}
   .chip-n:empty{display:none;}
-  /* Le coffret et les Majlis ne se ressemblent pas : la carte du coffret
-     reste blanche, celles des Majlis prennent le vert clair du panneau du
-     premier écran — la même carte, une autre couleur (Samer, 06/09/2026 au
-     soir). Sur le vert, la pastille « Serves » passe en blanc et les filets
-     de la liste virent au vert, pour rester lisibles. */
-  /* Les Majlis reviennent au BEIGE le 07/09/2026 — la variante montrée la
-     veille à côté du vert clair. Sur beige, les filets de la carte restent
-     ceux du blanc (du bordeaux très clair), et la pastille « Serves » passe
-     en blanc pour se détacher. */
   .hero-box[data-famille="majlis"]{background:var(--warm-cream);}
   .hero-box[data-famille="majlis"] .spread-price em{background:#fff;}
   .hero-box[data-famille="majlis"] .chip{background:#fff;}
   .hero-box[data-famille="majlis"] .chip[aria-pressed="true"]{background:var(--vert);}
 
-  /* ================= LES TITRES DES BOÎTES, ET LE PANNEAU — 07/09/2026 =======
-     Samer : « les titres sont trop petits et on n'y voit aucune différence
-     entre Discovery Box et Majlis ; fais en sorte que ce soit plus visible,
-     écrits d'un style tape-à-l'œil ».
-
-     Trois signaux disent la famille, du plus voyant au plus discret :
-     l'étiquette au-dessus du titre devient une PASTILLE pleine — corail pour
-     le coffret, or pour les Majlis, collée un peu de travers comme les
-     stickers —, le fond de la carte est blanc ou beige, et la pastille
-     « Serves » suit. Le titre, lui, gagne un tiers de corps et passe en 900 :
-     c'est lui qu'on doit lire en premier sur la carte, avant le prix. */
   .hero-box-head .label{
     align-self:start;display:inline-block;width:fit-content;margin:0 0 2px;
     padding:5px 13px;border-radius:999px;font-size:0.78rem;font-weight:800;letter-spacing:0;
@@ -1810,13 +1336,6 @@
   }
   .hero-box .spread-price b{font-size:clamp(1.35rem,4.6vw,1.65rem);}
 
-  /* Le panneau du premier écran, en carte posée (07/09/2026). Samer le
-     trouvait « moche, pas à l'image d'une entreprise de home baking, qui
-     devrait être joyeux » : un aplat vert uni, beaucoup de texte serré, rien
-     de fait maison. Il reçoit un liseré sauge et une ombre douce — le cadre
-     d'une carte qu'on aurait posée là —, un cookie collé de travers qui
-     déborde du coin, et de l'air entre ses blocs. Le vert clair reste : c'est
-     la couleur des zones où l'on agit, celle du menu et de la commande. */
   @media(max-width:899px){
     .hero-content{
       position:relative;border:4px solid var(--sage);
@@ -1827,9 +1346,6 @@
       position:absolute;top:-18px;inset-inline-end:-12px;
       width:66px;height:66px;transform:rotate(14deg);z-index:2;
     }
-    /* Le sur-titre en pastille blanche : posé sur le vert, il se lit comme un
-       badge cousu plutôt que comme une ligne de texte de plus. Le rond « made
-       in Qatar » reste dedans. */
     .hero-eyebrow{
       display:inline-block;background:#fff;padding:6px 14px;border-radius:999px;
       transform:rotate(-1.5deg);box-shadow:0 0 0 3px #fff,0 8px 18px -12px rgba(94,22,34,0.5);
@@ -1838,38 +1354,8 @@
     .hero-sub{margin-top:15px;}
     .hero-actions{margin-top:24px;}
   }
-  /* Sur ordinateur il n'y a pas de panneau : le cookie n'aurait pas de coin
-     où se coller, il flotterait à côté du titre. */
   @media(min-width:900px){ .hero-content .stk-hero{display:none;} }
 
-  /* ================= LES QUATRE PHOTOS À LA MÊME TAILLE — 07/09/2026 =========
-     Samer : « pourquoi les photos dans les cartes ne sont pas toutes de la
-     même taille que la 10 ? Arrange-moi ce problème une bonne fois pour
-     toutes. » Mesuré à 430 px avant correction : 337, 301, 265 et 196 px.
-
-     La cause n'était pas la photo, c'était la RANGÉE. Sur téléphone chaque
-     carte est une grille à deux rangées — la photo et la tête en haut, le
-     détail en bas — et les quatre cartes sont mises à la hauteur de la plus
-     haute par la piste. Le détail prend ce qu'il lui faut, la rangée du haut
-     reçoit le reste : plus une offre a de lignes et de choix, plus sa photo
-     rétrécit. Le Majlis 10, le plus fourni, avait donc la plus petite.
-
-     La rangée du haut n'appartient plus à chaque carte : elle appartient à la
-     PISTE, et les quatre cartes la partagent (`subgrid`). Elle prend la
-     hauteur de la plus grande tête, et les quatre photos la remplissent — à
-     l'identique, quelle que soit la longueur du détail. Aucun calcul, aucun
-     nombre écrit à la main : c'est la grille qui l'impose, et ça vaudra encore
-     quand une offre gagnera trois lignes.
-
-     Sur ordinateur le problème n'existe pas : la carte n'a qu'une rangée et la
-     photo occupe toute sa hauteur, déjà égale d'une carte à l'autre. Sur un
-     navigateur sans `subgrid` (avant Safari 16), rien ne s'applique et on
-     retrouve exactement le comportement d'avant — jamais une mise en page
-     cassée. */
-  /* Le sticker du pied de carte : il tombe en bas (`margin-top:auto`) et se
-     range du côté fin de ligne — à droite en anglais, à gauche en arabe. Il
-     comble le vide des cartes les moins fournies, et sur la plus fournie il
-     se pose simplement après les pastilles : jamais par-dessus. */
   .hero-box-details .stk-pied{
     margin-top:auto;align-self:flex-end;width:50px;height:50px;
     transform:rotate(-9deg);flex:0 0 auto;
@@ -1883,35 +1369,10 @@
     }
   }
 
-  /* L'arabe a besoin d'air entre ses lignes. Les titres sont serrés à 1,02 —
-     réglage fait pour Figtree, où les lettres ne descendent presque pas. En
-     Cairo, les voyelles et les points passent SOUS la ligne : sur la page
-     arabe, le grand titre du premier écran se chevauchait ligne à ligne
-     (« من مطبخ بيتٍ » mordait sur « قطري إلى »). Vu le 07/09/2026 en
-     regardant les captures, pas demandé — mais c'était illisible. */
   body.lang-ar .hero h1{line-height:1.28;}
   body.lang-ar .hero-box-head h2{line-height:1.24;}
   body.lang-ar .menu-head h2,body.lang-ar .visit h2,body.lang-ar .sourcing h2{line-height:1.25;}
 
-  /* ================= LE PREMIER ÉCRAN, AU PLUS COURT — 07/09/2026 ===========
-     Samer, capture du bloc entourée en rouge : « rends-moi le bloc du haut
-     plus petit, par la taille de la police, par l'agencement des positions,
-     par le changement des mots ; au maximum le plus petit possible. »
-
-     Mesuré avant : 474 px de haut à 430 px de large, et la première carte ne
-     commençait qu'à 63 % de l'écran — 97 % sur un petit téléphone, où elle
-     n'apparaissait pas du tout. Les trois leviers ensemble :
-     — LES MOTS : titre et sous-titre raccourcis (strings.py), deux lignes
-       chacun au lieu de trois à cinq ;
-     — LA POLICE : le titre passe de 40 à 30 px sur téléphone, le sous-titre
-       de 17,6 à 16 ;
-     — LES POSITIONS : les deux actions passent CÔTE À CÔTE au lieu de l'une
-       sous l'autre, le badge, les marges et le cadre se resserrent.
-
-     Le bouton reste seul de son espèce : « See the menu » est un lien
-     souligné, pas un second bouton (décision du 05/09). Ils se remettent l'un
-     sous l'autre tout seuls si la largeur ne suffit plus — `flex:0 1 auto` et
-     le retour à la ligne, jamais une largeur imposée. */
   @media(max-width:899px){
     .hero-content{padding:16px 16px 18px;border-width:3px;}
     .hero-eyebrow{padding:4px 11px;font-size:0.82rem;}
@@ -1924,16 +1385,6 @@
     .hero-content .stk-hero{width:54px;height:54px;top:-14px;inset-inline-end:-8px;}
   }
 
-  /* ================= LE PANIER DE LA BARRE DU HAUT — 07/09/2026 =============
-     Samer, capture à l'appui : « un panier pour avoir order en un clic, si
-     quelqu'un veut aller directement dans order au lieu de se balader sur le
-     site ». Un rond cerclé de crème, comme le bouton de langue à côté, un
-     panier dessiné au trait ; le nombre de produits en pastille or sur vert —
-     le couple de la barre de commande — qui disparaît à zéro (`hidden`, posé
-     par checkout.js). La barre tenait juste dans 320 px (« LA BARRE DU HAUT
-     DÉBORDAIT ») : l'écart entre ses boutons se resserre sur téléphone pour
-     lui faire place, et verif-mise-en-page mesure à chaque largeur qu'il est
-     là, sur la ligne du mot-marque, sans rien faire déborder. */
   .nav-cart{position:relative;display:inline-flex;align-items:center;justify-content:center;flex:none;
     width:40px;height:40px;padding:0;border-radius:999px;border:1px solid rgba(250,246,236,0.6);
     background:transparent;color:var(--cream);cursor:pointer;-webkit-appearance:none;appearance:none;
@@ -1950,11 +1401,6 @@
     .nav-cart{width:36px;height:36px;}
     .nav-cart svg{width:19px;height:19px;}
   }
-  /* Mesuré à 320, 340, 360 et 390 px dans les deux langues : le mot-marque,
-     le panier, la langue et le bouton WhatsApp tiennent avec 7 px de marge au
-     plus serré (l'arabe à 320 px). Le bouton WhatsApp reprend la taille que
-     « LA BARRE DU HAUT DÉBORDAIT » lui donnait déjà à 390 px — écrite là-haut,
-     elle perdait contre « joie et air » et ne s'appliquait pas. */
   @media(max-width:390px){
     .nav-right{gap:4px;}
     .nav-cart{width:34px;height:34px;}
@@ -1962,32 +1408,6 @@
     .nav-cta{padding:8px 9px;font-size:0.62rem;letter-spacing:0.01em;}
   }
 
-  /* ================= LA CARTE, SUR ORDINATEUR — 08/09/2026 ==================
-     Samer, capture à l'appui : « sur ordinateur la carte est trop longue,
-     alors que tu peux la rendre plus large pour gagner de la hauteur ; et
-     arrange-la pour que l'image apparaisse correctement ».
-
-     Mesuré avant, à 1440 px : la carte faisait 496 px de large pour 952 de
-     haut — près de deux fois le bloc de texte posé à côté —, et sa photo
-     n'était qu'une bande de 198 px de large sur ces 952 px : d'un portrait
-     3:4 on ne voyait qu'une tranche du bord de la boîte.
-
-     Deux leviers :
-     — LA LARGEUR : le premier écran donne 7/12 à la carte et 5/12 au texte,
-       au lieu de moitié-moitié ;
-     — L'AGENCEMENT : la carte se couche comme sur téléphone — photo à
-       gauche, titre + prix + « Add » à droite — et son détail passe SOUS les
-       deux, en deux colonnes : la composition à gauche, les choix à droite.
-       La photo occupe une case presque carrée, plus une colonne étroite :
-       on y voit la boîte, le cup et les cookies, comme sur téléphone.
-     Les quatre cartes partagent les rangées de la piste (subgrid), comme sur
-     téléphone : la même hauteur de photo pour les quatre, quelle que soit la
-     longueur du détail, et la rangée du haut ne descend jamais sous 250 px
-     pour que la photo garde de son portrait. Sans subgrid, chaque carte fait
-     ses rangées seule — la même mise en page, des photos un peu inégales.
-     Le sticker du pied tombe sous la composition, en bas à gauche du
-     détail : c'est là qu'il reste de la place sur la carte la plus fournie,
-     et il ne coûte pas un pixel de hauteur aux trois autres. */
   @media(min-width:900px){
     .hero-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);}
     .hero-box{grid-template-columns:38% minmax(0,1fr);grid-template-rows:auto auto;}
@@ -2011,13 +1431,6 @@
     }
   }
 
-  /* ================= LES NOUVEAUTÉS — 14/09/2026 =================
-     Le Petit Cookies entre au menu et Samer veut « attirer l'œil dessus ».
-     La pastille reprend celle des familles du premier écran (corail plein,
-     texte crème, collée un peu de travers, liseré blanc) : la cliente la
-     connaît déjà, elle se lit comme une étiquette de la maison et non comme
-     une promo. Posée sur la photo, en haut, là où l'œil entre dans la fiche.
-     La classe et la pastille sont posées par build2.py § 13 bis. */
   .menu-card .new-badge{
     position:absolute;top:10px;inset-inline-start:10px;z-index:2;margin:0;
     padding:4px 12px;border-radius:999px;font-family:var(--police);
@@ -2027,23 +1440,6 @@
     pointer-events:none;
   }
 
-  /* La fiche nouvelle en BANDEAU, en tête du menu — choix « B » de Samer,
-     14/09/2026, sur trois variantes comparées à 390 et 1440 px :
-     A, la neuvième fiche à la suite, restait SEULE sur la dernière ligne à
-     toutes les largeurs (verif-mise-en-page.mjs la refusait déjà) ; C, une
-     grande photo sur toute la largeur, attirait l'œil mais repoussait le reste
-     du menu d'un demi-écran. Le bandeau prend une ligne entière, photo d'un
-     côté, texte et bouton de l'autre : les huit autres fiches restent par
-     lignes pleines, deux sur téléphone et quatre sur ordinateur.
-
-     `order:-1` la met en tête À L'ÉCRAN quel que soit l'ordre du DOM, que
-     `rangerLeMenu` (checkout.js) réécrit à l'arrivée du catalogue : ni l'app
-     ni le repli ne peuvent la renvoyer en bas. `flex-direction:row` suit la
-     langue — la photo passe à droite sur la page arabe.
-
-     La photo : 46 % en 4:5 sur téléphone (165 × 206 px à 390) ; au-delà de
-     600 px, la ligne s'élargit et une photo 4:5 à 46 % dépassait 500 px de
-     haut — elle passe en 5:4 sur 40 %, puis 32 % sur ordinateur. */
   .menu-card.is-new{
     grid-column:1 / -1;order:-1;flex-direction:row;
     box-shadow:0 0 0 2px var(--coral),0 10px 26px -14px rgba(94,22,34,0.45);
@@ -2051,9 +1447,6 @@
   .menu-card.is-new .img-wrap{flex:0 0 46%;aspect-ratio:4/5;}
   .menu-card.is-new .menu-card-body{justify-content:center;padding:16px;min-width:0;}
   .menu-card.is-new h3{font-size:1.35rem;}
-  /* Une fiche ordinaire pousse le nombre de pièces en bas (`margin-top:auto`)
-     pour aligner les prix d'une ligne à l'autre. Seul sur sa ligne, le bandeau
-     n'a rien à aligner : à 979 px ça creusait 90 px de vide sous le titre. */
   .menu-card.is-new .qty-note{margin-top:14px;}
   @media(min-width:600px){
     .menu-card.is-new .img-wrap{flex-basis:40%;aspect-ratio:5/4;}
@@ -2066,19 +1459,6 @@
     .menu-card.is-new h3{font-size:1.9rem;}
   }
 
-  /* ================= LA FICHE SEULE — 29/10/2026 =================
-     Sous 980 px le menu a deux colonnes, et neuf fiches sous le bandeau « New »
-     en laissaient une seule sur la dernière ligne. Choix « B » de Samer : elle
-     prend toute la ligne, photo à côté du texte — le bandeau du haut, sans
-     pastille ni liseré corail, pour ne pas se lire comme une seconde nouveauté.
-     Sur ordinateur (trois colonnes, 3 + 3 + 3) elle redevient une fiche comme
-     les autres : d'où le `max-width`, qu'aucune règle du bandeau « New » n'a.
-
-     Qui est seule, c'est la page qui le dit : build2.py § 13 bis la marque
-     dans la page écrite, checkout.js (`marquerLaSeule`) la remarque chaque
-     fois que le catalogue de l'app réordonne le menu. Les tailles sont
-     celles du bandeau « New », reprises ici parce qu'elles n'y valent que
-     sous 980 px. */
   @media(max-width:979px){
     .menu-card.is-seule{grid-column:1 / -1;flex-direction:row;}
     .menu-card.is-seule .img-wrap{flex:0 0 46%;aspect-ratio:4/5;}
@@ -2092,19 +1472,6 @@
     .menu-card.is-seule h3{font-size:1.6rem;}
   }
 
-  /* ================= LA FICHE SEULE SUR ORDINATEUR — 05/11/2026 =================
-     Au-delà de 980 px le menu a trois colonnes. Dix fiches sans bandeau « New »
-     (le retrait de la pastille, 12/11/2026) font 3 + 3 + 3 + 1 : la dernière
-     finirait seule à gauche, deux trous à côté d'elle. Choix « A » de Samer,
-     sur captures côte à côte : elle prend toute la ligne, photo à côté du
-     texte — la même règle que « LA FICHE SEULE » sous 980 px, à trois colonnes.
-     Les tailles sont celles du bandeau « New » sur ordinateur (32 %, 5:4, texte
-     limité à 560 px) : une photo 4:5 sur toute la ligne ferait 800 px de haut.
-
-     Qui est seule, c'est la page qui le dit, comme pour `is-seule` : build2.py
-     § 13 bis dans la page écrite, `marquerLaSeule` (checkout.js) après chaque
-     rangement par le catalogue. Une fiche peut porter les deux classes (7 ou
-     13 fiches) : chacune ne vaut qu'à sa largeur. */
   @media(min-width:980px){
     .menu-card.is-seule-ordi{grid-column:1 / -1;flex-direction:row;}
     .menu-card.is-seule-ordi .img-wrap{flex:0 0 32%;aspect-ratio:5/4;}
@@ -2113,17 +1480,6 @@
     .menu-card.is-seule-ordi .qty-note{margin-top:14px;}
   }
 
-  /* ================= L'ARRIVÉE D'UNE VISITE FROIDE — 24/10/2026 =================
-     Samer, « on veut faire de 1 à 5 », après la mesure à 390 px : le coffret à
-     490 QR d'abord, le premier produit à 190 QR après deux écrans, la livraison
-     sous le pli. Trois blocs neufs dans le premier écran, aucune couleur neuve :
-     — `.hero-proof` : deux pastilles blanches sous le sous-titre ;
-     — `.hero-start` : un produit du menu en une ligne, avec son « Add » (copie
-       vivante : checkout.js, `peindreApercu`) ; la ligne « Prices from … » qui
-       l'accompagnait est retirée depuis le 25/10/2026 (Samer) ;
-     — `.hero-aside` : ce produit et la phrase de livraison, AVANT la carte du
-       coffret. Sur ordinateur il reprend la place de la phrase (colonne de
-       gauche, seconde rangée). */
   .hero-proof{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
   .hero-proof li{background:#fff;color:var(--deep-maroon);font-weight:700;font-size:0.82rem;line-height:1.2;
     padding:5px 11px;border-radius:999px;box-shadow:0 1px 3px -1px rgba(94,22,34,0.25);}
@@ -2456,9 +1812,6 @@
   </div>
 </nav>
 
-<!-- Le premier écran est fabriqué par build2.py (§ 8) à partir de strings.py :
-     un seul texte pour les deux langues, et le prix du coffret vient du même
-     endroit que celui de sa carte. Refait le 04/09/2026 après l'audit UX. -->
 <section class="hero" id="hero">
   <div class="container hero-grid">
     <div class="hero-content">
@@ -2949,11 +2302,7 @@
 
 
 <section class="proof" id="proof">
-  <!-- La bande de preuves — 04/09/2026. Trois faits, quatre voix de clientes
-     signées de deux initiales : on ne donne jamais un nom. Les citations sont
-     celles que Samer a rapportées, reformulées. Le numéro de licence viendra
-     ici le jour où il l'aura retrouvé. -->
-  <div class="container">
+    <div class="container">
     <span class="label" data-i18n="proof_label">Why they come back</span>
     <ul class="proof-facts">
       <li data-i18n="proof_fact1">Baked to order</li>
@@ -3081,19 +2430,7 @@
 
   <div class="sheet-body">
 
-    <!-- DEUX TEMPS depuis le 02/10/2026 (direction B, choisie par Samer sur
-         captures comparées à 390 px). La feuille faisait six écrans d'un seul
-         tenant ; elle demande maintenant la commande, le jour, l'heure, le nom
-         et le numéro (`.in-1`), PUIS l'adresse et le total (`.in-2`). Aucune
-         question n'a disparu. C'est `data-step`, posé sur la feuille par
-         checkout.js, qui montre un temps et masque l'autre (checkout.css) :
-         sans JavaScript, rien n'est masqué et tout reste lisible. -->
-    <!-- La pastille du PREMIER temps est un bouton depuis le 05/10/2026 : au
-         second temps, c'est là que Samer a posé le doigt pour revenir, et rien
-         ne répondait (« Change », juste dessous, faisait pourtant ce retour).
-         Celle du second temps reste un simple repère : on y avance par
-         « Continue », qui vérifie d'abord le premier. -->
-    <p class="steps" id="steps"><button type="button" data-step="1" id="stepBack">1 · Your order</button><span data-step="2">2 · Delivery</span></p>
+            <p class="steps" id="steps"><button type="button" data-step="1" id="stepBack">1 · Your order</button><span data-step="2">2 · Delivery</span></p>
     <div class="recap in-2" id="recap">
       <span id="recapTxt" dir="ltr"></span>
       <button type="button" class="recap-back" id="recapBack">Change</button>
@@ -3103,12 +2440,7 @@
       <span class="fld-label">Your basket</span>
       <div id="cartLines"></div>
       <p class="pick-empty" id="cartEmpty">Your basket is empty.</p>
-      <!-- Le code privé, tapé par la proche (17/11/2026). Un lien discret,
-           replié pour toutes : une case ouverte annoncerait à chaque cliente
-           que d'autres paient moins (règle « Un geste privé n'est pas une
-           remise », 4-BRANDING/CHARTE.md). checkout.js le cache tant que le
-           panier est vide, et l'ouvre seul quand un lien privé est valable. -->
-      <div class="code-pli" id="codeWrap" style="display:none">
+            <div class="code-pli" id="codeWrap" style="display:none">
         <button type="button" class="loc-more" id="codeMore" aria-expanded="false" aria-controls="codeElse">Have a code?</button>
         <div class="more-fields code-else" id="codeElse">
           <div class="code-row">
@@ -3171,10 +2503,7 @@
       <div class="err-msg">Please add a Qatar mobile number.</div>
     </div>
 
-    <!-- « Keep me posted » était tout en bas de la feuille, sous la note : 3
-         clientes sur 48 l'avaient cochée le 01/10/2026. Il suit le numéro
-         qu'il concerne. -->
-    <button type="button" class="gift-toggle in-1" id="optinBtn" aria-pressed="false" style="margin-top:16px;">
+        <button type="button" class="gift-toggle in-1" id="optinBtn" aria-pressed="false" style="margin-top:16px;">
       <span class="gift-box"><svg viewBox="0 0 24 24"><path d="M4 12l6 6L20 6"/></svg></span>
       <span>Keep me posted about new batches</span>
     </button>
@@ -3206,9 +2535,7 @@
       </button>
       <span class="fld-help">Use this only if you are standing at the delivery address.</span>
 
-      <!-- Le lien Google Maps n'est jamais obligatoire : il se déplie sous sa
-           propre question au lieu d'étaler son mode d'emploi pour toutes. -->
-      <button type="button" class="loc-more" id="locMore" aria-expanded="false" aria-controls="locElse">Delivering somewhere else?</button>
+            <button type="button" class="loc-more" id="locMore" aria-expanded="false" aria-controls="locElse">Delivering somewhere else?</button>
       <div class="loc-else more-fields" id="locElse">
         <input type="url" id="locLink" inputmode="url" placeholder="Paste a Google Maps link" aria-label="Paste a Google Maps link">
         <span class="fld-help">Open Google Maps, hold your finger on the spot, then Share → Copy link. Addresses in Doha are rarely precise — a pin saves the driver a call.</span>
@@ -3216,12 +2543,7 @@
       </div>
     </div>
 
-    <!-- UNE seule ligne depuis le 17/09/2026. Il y en avait trois — produits,
-         livraison, total — et la livraison est partie avec l'annonce du tarif
-         (strings.py, « La livraison : une estimation privée »). Sans elle,
-         « Subtotal » et « Total » porteraient le même nombre : on garde le
-         total, et la note dit ce qui s'ajoutera à la confirmation. -->
-    <div class="totals in-2">
+        <div class="totals in-2">
       <div class="tl grand"><span>Total</span><span id="tGrand">0 QR</span></div>
       <p class="tl-note">Plus delivery, 15–90 QR depending on your area. One total on WhatsApp, and you pay once.</p>
       <p class="pay-info">Pay by card once we confirm your order on WhatsApp.</p>
@@ -3264,9 +2586,9 @@
       <textarea id="fNote"></textarea>
     </div>
 
-    </div><!-- /extras -->
+    </div>
 
-    </div><!-- /sheetRest -->
+    </div>
 
   </div>
 
@@ -3293,12 +2615,6 @@
   </div>
 </div>
 
-<!-- L'étape « choisir » d'un coffret (24/09/2026, direction B retenue par
-     Samer après comparaison à 390 px) : la carte ne porte plus les choix,
-     on les fait ici au moment d'ajouter. Elle ÉCRIT dans les rangées
-     masquées de la carte, qui restent l'état lu par le panier, le message et
-     l'app. Mêmes classes que la feuille de commande : mêmes pièges déjà
-     réglés (dvh, barre de Safari). -->
 <div class="sheet-veil" id="boxVeil"></div>
 <div class="sheet box-sheet" id="boxSheet" role="dialog" aria-modal="true" aria-labelledby="boxTitle">
   <div class="sheet-head">
@@ -3647,67 +2963,31 @@
   };
 
 
-  // ============ CHECKOUT ============
   var CFG = {
     wa: '97450040617',
-    tz: 3,                   // le Qatar est à UTC+3 toute l'année, sans changement d'heure
-    // Les heures d'ouverture : `horaires` vient de strings.py (HORAIRES), seule
-    // copie. Voir `regles(iso)` plus bas.
-    // L'heure limite du jour même n'est plus un nombre ici : elle SUIT la
-    // fermeture (`limiteDuJour`). Refuser toute commande du jour dès 15 h alors
-    // qu'on livrait jusqu'à 18 h fermait la boutique trois heures avant l'heure.
+    tz: 3,
     horaires: {"premiere": 12, "derniere": 20, "vendredi": 15, "limite": 20, "battement_min": 15, "dernier_creneau_libre": true, "tard": 22, "jours": {"2026-12-18": {"debut": 10}}},
-    // Le battement minimum entre la commande et l'heure choisie ne vit pas ici :
-    // c'est `battement_min`, dans HORAIRES (strings.py). Voir `battementDe(iso)`.
-    closedWeekday: 5,        // 5 = vendredi
+    closedWeekday: 5,
     railDays: 16,
-    slots: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],        // heures pleines, injectées depuis strings.py
-    lead: { item3: 18, item6: 18 },  // heures minimum entre la commande et la livraison
-    cities: [["Doha", "الدوحة", 33], ["Al Rayyan", "الريان", 53], ["Al Wakrah", "الوكرة", 15], ["Al Wukair", "الوكير", 23], ["Lusail", "لوسيل", 60], ["Al Daayen", "الظعاين", 62], ["Umm Salal", "أم صلال", 62], ["Al Khor", "الخور", 64], ["Al Thakhira", "الذخيرة", 65], ["Simaisma", "سميسمة", 62], ["Al Shahaniya", "الشحانية", 63], ["Mesaieed", "مسيعيد", 60], ["Dukhan", "دخان", 68], ["Al Shamal", "الشمال", 70], ["Ras Laffan", "راس لفان", 67]],      // [nom anglais, nom arabe, tarif de livraison de secours]
-    livraison: {"zones": {"90": 15, "91": 23, "49": 24, "46": 26, "47": 27, "48": 27, "50": 28, "45": 29, "40": 30, "41": 30, "42": 30, "43": 30, "44": 30, "56": 31, "26": 31, "27": 31, "28": 31, "15": 32, "25": 32, "14": 33, "17": 33, "18": 33, "24": 33, "38": 33, "39": 33, "5": 35, "6": 35, "7": 35, "16": 35, "19": 35, "22": 35, "23": 35, "1": 38, "2": 38, "3": 38, "4": 38, "12": 38, "13": 38, "37": 38, "57": 38, "58": 38, "10": 40, "11": 40, "20": 40, "21": 40, "35": 40, "36": 42, "55": 42, "34": 44, "32": 46, "54": 46, "61": 46, "31": 51, "33": 51, "63": 51, "64": 51, "30": 53, "52": 53, "53": 53, "65": 53, "67": 56, "51": 60, "66": 60, "68": 60, "92": 60, "69": 60, "93": 61, "81": 61, "71": 62, "70": 62, "82": 62, "80": 63, "95": 63, "74": 64, "83": 64, "94": 64, "72": 64, "73": 65, "98": 65, "75": 66, "97": 66, "76": 67, "85": 68, "86": 68, "84": 69, "96": 69, "77": 70, "78": 70, "79": 70}, "defaut": 33, "fourchette": [15, 90]} // { zones: { "90": 15, … }, defaut: 33 } — la table de strings.py
+    slots: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22],
+    lead: { item3: 18, item6: 18 },
+    cities: [["Doha", "الدوحة", 33], ["Al Rayyan", "الريان", 53], ["Al Wakrah", "الوكرة", 15], ["Al Wukair", "الوكير", 23], ["Lusail", "لوسيل", 60], ["Al Daayen", "الظعاين", 62], ["Umm Salal", "أم صلال", 62], ["Al Khor", "الخور", 64], ["Al Thakhira", "الذخيرة", 65], ["Simaisma", "سميسمة", 62], ["Al Shahaniya", "الشحانية", 63], ["Mesaieed", "مسيعيد", 60], ["Dukhan", "دخان", 68], ["Al Shamal", "الشمال", 70], ["Ras Laffan", "راس لفان", 67]],
+    livraison: {"zones": {"90": 15, "91": 23, "49": 24, "46": 26, "47": 27, "48": 27, "50": 28, "45": 29, "40": 30, "41": 30, "42": 30, "43": 30, "44": 30, "56": 31, "26": 31, "27": 31, "28": 31, "15": 32, "25": 32, "14": 33, "17": 33, "18": 33, "24": 33, "38": 33, "39": 33, "5": 35, "6": 35, "7": 35, "16": 35, "19": 35, "22": 35, "23": 35, "1": 38, "2": 38, "3": 38, "4": 38, "12": 38, "13": 38, "37": 38, "57": 38, "58": 38, "10": 40, "11": 40, "20": 40, "21": 40, "35": 40, "36": 42, "55": 42, "34": 44, "32": 46, "54": 46, "61": 46, "31": 51, "33": 51, "63": 51, "64": 51, "30": 53, "52": 53, "53": 53, "65": 53, "67": 56, "51": 60, "66": 60, "68": 60, "92": 60, "69": 60, "93": 61, "81": 61, "71": 62, "70": 62, "82": 62, "80": 63, "95": 63, "74": 64, "83": 64, "94": 64, "72": 64, "73": 65, "98": 65, "75": 66, "97": 66, "76": 67, "85": 68, "86": 68, "84": 69, "96": 69, "77": 70, "78": 70, "79": 70}, "defaut": 33, "fourchette": [15, 90]}
   };
 
   var ORDER = {}, PRICES = {}, NAMES = {};
-  // Produits déclarés en pause par le catalogue. Désactiver les boutons ne
-  // suffit pas : le panier doit refuser le produit quel que soit le chemin
-  // emprunté pour l'y mettre.
   var INDISPONIBLES = {};
-  // Ce que le carnet de commandes interdit, jour par jour. Rempli par la
-  // lecture du document public ; vide tant que rien n'a été lu — et vide
-  // veut dire ouvert. Une panne de réseau ne ferme pas la boutique.
   var QUOTAS = {};
-  // `pay` et `src` sont partis le 04/09/2026 : le paiement se règle après
-  // confirmation, et l'origine de la visite voyage déjà dans l'adresse.
   var S = { date:null, slot:null, gift:false, occ:null,
             optin:false, loc:null, locFromDevice:null };
-  // Le choix du cookie n'est plus dans `S` : il vit dans les pastilles, comme
-  // celui de l'heure ou du moyen de paiement. Il y en avait UN, on pouvait le
-  // ranger dans une variable ; il y en a autant que l'offre en déclare, et
-  // c'est l'app qui le dit. Le DOM porte donc l'état, une copie de moins.
-  var PIECES = {};   // le nombre de pièces par produit, lu au catalogue
-  /* Le geste d'un code privé, VU par la proche (17/11/2026). Zéro pour tout
-     le monde, et la page reste au pixel près celle d'avant ; il ne devient
-     visible que si les TROIS sont vrais : la visite porte un lien privé, la
-     porte du code a répondu « valide » (functions/codes.js), et le catalogue
-     a été lu — c'est lui qui dit quels produits sont des coffrets, et un
-     coffret ne reçoit jamais de geste (règle de l'app « Un code privé est un
-     geste, jamais une remise »). Sans catalogue, on ne montre rien plutôt
-     qu'un geste que l'app retirerait. */
+  var PIECES = {};
   var GESTE = { montant: 0, code: false, catalogue: false };
-  var COMPOSES = {};   // les produits que l'app compose d'autres produits (catalogue)
+  var COMPOSES = {};
 
   var $ = function(id){ return document.getElementById(id); };
   var orderBar=$('orderBar'), sheet=$('sheet'), veil=$('sheetVeil');
 
-  // Un nom peut être renommé depuis l'app : le catalogue le remplace ici, et
-  // tout ce qui affiche un nom passe par cette fonction — carte, sélecteur,
-  // rail, panier, message. Une seule source, donc pas de moitié renommée.
   var NOMS = {};
-  // Ce qui vient du catalogue est du TEXTE. Il n'est écrit que par un compte
-  // connecté, mais une page publique n'a pas à faire confiance à sa propre
-  // base : le jour où un compte est compromis, un nom qui contiendrait une
-  // balise s'exécuterait dans le navigateur de chaque cliente. Partout où un
-  // nom entre dans une chaîne HTML, il passe ici. Audit du 03/09/2026.
   function html(s){
     return String(s == null ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
@@ -3715,40 +2995,18 @@
   }
   function NAME(id){
     if(NOMS[id]) return NOMS[id];
-    // Le coffret avait droit à un test à lui — qui rendait exactement la même
-    // chose : « spread » + « _name » vaut déjà « spread_name ». Un cas
-    // particulier qui n'en était pas un, et qu'on relisait à chaque passage.
     return T(id + '_name');
   }
-  /* ---------- les offres du premier écran : le coffret et les trois Majlis ----------
-     Une carte par offre (`.hero-box[data-offre]`), et la carte porte tout :
-     sa liste « What's in the box » (`.offre-contenu`, une ligne par
-     emplacement) et ses rangées de choix (`.offre-choix .chips`). Le DOM
-     porte l'état, une copie de moins. Il y avait UNE rangée, dans UN
-     coffret, désignée par un id ; il y en a autant que l'app en déclare,
-     dans quatre cartes (06/09/2026). */
   function carteDe(cle){ return document.querySelector('.hero-box[data-offre="' + cle + '"]'); }
   function cartes(){ return [].slice.call(document.querySelectorAll('.hero-box[data-offre]')); }
-  // Les rangées de choix d'une carte, dans l'ordre où l'app les a écrites.
-  // Cet ordre n'est pas décoratif : l'app répartit les choix un par
-  // emplacement, dans le même ordre, pour décompter le bon stock
-  // (`assignerVariantes`, lots.js). Les inverser ferait sortir le mauvais
-  // cookie de la cuisine.
   function rangeesDeChoix(carte){
     return carte ? [].slice.call(carte.querySelectorAll('.offre-choix .chips')) : [];
   }
-  // Une rangée vaut pour un ou plusieurs emplacements (`data-slots`) : « deux
-  // cookies parmi trois » est UNE rangée à compter, pas deux rangées. C'est
-  // ce qui garde aux Majlis la hauteur du coffret.
   function nbSlots(rangee){ return Math.max(1, parseInt(rangee.getAttribute('data-slots'), 10) || 1); }
   function clesLibres(rangee){
     return [].slice.call(rangee.querySelectorAll('.chip:not([disabled])'))
       .map(function(c){ return c.getAttribute('data-val'); });
   }
-  // Les clés retenues sur une rangée : une par emplacement, dans l'ordre des
-  // appuis (`data-picks`). Un choix jamais fait, ou tombé en rupture, devient
-  // le PREMIER encore disponible : c'est exactement ce que l'app retiendra
-  // de son côté, et le message dit donc ce qui sortira vraiment de la cuisine.
   function clesDeRangee(rangee){
     var libres = clesLibres(rangee);
     if(!libres.length) return [];
@@ -3759,13 +3017,9 @@
     }
     return out;
   }
-  // Toutes les clés choisies d'une carte, emplacement par emplacement.
   function clesChoisies(carte){
     return rangeesDeChoix(carte).reduce(function(acc, r){ return acc.concat(clesDeRangee(r)); }, []);
   }
-  // Repeint une rangée d'après ses choix : la pastille cochée, et sur une
-  // rangée à compter, « ×2 » sur celle prise deux fois. C'est aussi ce qui
-  // normalise `data-picks` — un choix gelé en sort ici.
   function peindreRangee(rangee){
     var cles = clesDeRangee(rangee), k = nbSlots(rangee), n = {};
     cles.forEach(function(c){ n[c] = (n[c] || 0) + 1; });
@@ -3778,32 +3032,15 @@
       if(badge) badge.textContent = (k > 1 && q > 0) ? '×' + q : '';
     });
   }
-  // Un appui sur une pastille. Une rangée à un emplacement retient ce choix
-  // et lui seul. Une rangée à compter l'AJOUTE, et quand elle est pleine le
-  // plus ancien s'efface : la cliente appuie sur ce qu'elle veut, sans moins
-  // ni case à décocher, et la liste juste au-dessus dit ce que la boîte
-  // contient.
   function choisir(rangee, val){
     var k = nbSlots(rangee), cles = k === 1 ? [val] : clesDeRangee(rangee).concat([val]);
     while(cles.length > k) cles.shift();
     rangee.setAttribute('data-picks', cles.join(','));
     peindreRangee(rangee);
   }
-  // Le choix retenu dans une offre. La cliente doit le voir dans son panier,
-  // pas seulement dans le message qu'elle envoie — sinon rien ne lui confirme
-  // que son choix a été pris. Plusieurs choix se joignent par ' · ', la forme
-  // que l'app sait redécouper : un par emplacement, dans l'ordre.
   function cookieChoisi(cle){
     return clesChoisies(carteDe(cle)).map(function(c){ return NAME(c); }).join(' · ');
   }
-  /**
-   * Remet la liste « ce qu'il y a dans la boîte » d'accord avec les choix.
-   *
-   * Chaque ligne de l'offre porte sa clé de site. Celles qui viennent d'un
-   * emplacement au choix portent en plus le rang de cet emplacement : quand
-   * la cliente change de cookie, c'est CETTE ligne-là qui doit suivre. Sans
-   * ça, la page annonçait un cookie et le message en envoyait un autre.
-   */
   function syncContenu(carte){
     var ul = carte && carte.querySelector('.offre-contenu');
     if(!ul) return;
@@ -3817,29 +3054,14 @@
       if(b && PIECES[cle]) b.textContent = String(n * PIECES[cle]);
       if(nom) nom.textContent = NAME(cle);
     });
-    // Le sélecteur porte la MÊME composition, dans son coin de page. Elle n'y
-    // était écrite qu'à l'arrivée du catalogue : la carte suivait la cliente,
-    // et lui restait sur le premier cookie. Deux compositions sur le même
-    // écran, dont une périmée dès le premier clic — ce que cette page passe
-    // justement son temps à faire disparaître.
     var id = carte.getAttribute('data-offre');
     var quoi = document.querySelector('#picker .pk-line[data-pk="' + id + '"] .pk-what');
     if(quoi) quoi.textContent = QTY(id);
-    // Et le résumé de la carte (24/09/2026), qui remplace la liste à l'écran.
     var resume = carte.querySelector('[data-resume]');
     if(resume) resume.textContent = QTY(id);
   }
   function syncContenuPartout(){ cartes().forEach(syncContenu); }
 
-  /**
-   * Branche le choix des cookies, une fois pour toutes, sur chaque carte.
-   *
-   * La liaison est posée sur le CONTENEUR, pas sur les boutons : `appliquer`
-   * réécrit les rangées quand le catalogue arrive, et des écouteurs posés
-   * bouton par bouton seraient partis avec les anciens. Le choix aurait alors
-   * cessé de répondre exactement chez les clientes dont le réseau est lent —
-   * celles qu'on ne voit jamais échouer.
-   */
   function brancherChoix(){
     document.querySelectorAll('.offre-choix').forEach(function(host){
       if(host.dataset.branche) return;
@@ -3849,44 +3071,15 @@
         if(!c || c.disabled || !host.contains(c)) return;
         var rangee = c.closest('.chips');
         if(!rangee) return;
-        // Ce clic-là est celui de la cliente. `ecrireComposition` ne garde un
-        // choix précédent que si ce drapeau est posé : au chargement, ce qui
-        // est coché n'est le choix de personne, c'est le défaut cuit dans la
-        // page — et c'est l'app qui doit décider du cookie proposé en premier.
         host.dataset.choisi = '1';
         choisir(rangee, c.getAttribute('data-val'));
-        syncContenu(host.closest('.hero-box'));   // la liste doit dire ce qui sortira vraiment de la boîte
-        refresh();                                // le panier doit confirmer le choix, pas seulement l'enregistrer
+        syncContenu(host.closest('.hero-box'));
+        refresh();
       });
     });
   }
 
-  /**
-   * Aucune rangée ne reste sans choix visible.
-   *
-   * Quand le cookie retenu tombe en rupture, le geler ne suffit pas : la
-   * cliente ne voyait plus aucun cookie coché, pendant que le message, lui,
-   * repartait sur le premier disponible. L'écran disait « rien » et la boîte
-   * serait arrivée avec quelque chose. Repeindre normalise aussi les rangées
-   * à compter, dont les choix vivent dans `data-picks`.
-   */
-  /* ---------- l'étape « choisir » d'un coffret (24/09/2026) ----------
-     Direction B, retenue par Samer après comparaison à 390 px : la carte ne
-     porte plus les choix ; « Choose & add » ouvre cette étape, et c'est elle
-     qui ajoute la boîte. Trois défauts qu'elle règle, relevés sur son téléphone :
-     le bouton d'ajout était AU-DESSUS des choix ; la boîte était décrite deux
-     fois (la liste, puis les pastilles) ; et « Choose 3 » avait une règle
-     invisible — un appui ajoutait, et le plus ancien choix s'effaçait sans
-     prévenir. Ici, une rangée à compter a ses −/+ et son compteur « 2 of 3 »,
-     et le bouton ne s'active que quand tout est choisi.
-
-     L'étape n'a PAS d'état à elle qui survivrait : elle lit les rangées de la
-     carte en s'ouvrant, travaille sur une copie, et ne les réécrit qu'à la
-     validation. Les rangées restent donc la seule vérité — et leur ORDRE
-     d'emplacements, celui dont l'app se sert pour décompter le stock, ne
-     bouge pas : on réécrit `data-picks`, puis `peindreRangee` et
-     `syncContenu`, exactement comme un appui sur une pastille. */
-  var BOX = null;   // { id, carte, ajout, etat: [{ rangee, k, compte: {cle: n} }] }
+  var BOX = null;
   function totalBox(e){ return Object.keys(e.compte).reduce(function(a, c){ return a + e.compte[c]; }, 0); }
   function resteBox(){ return BOX.etat.reduce(function(a, e){ return a + (e.k - totalBox(e)); }, 0); }
   function peindreBox(){
@@ -3934,7 +3127,6 @@
   }
   function ouvrirBox(id, ajout){
     var carte = carteDe(id), rangees = rangeesDeChoix(carte);
-    // Une offre sans rien à choisir s'ajoute tout de suite : l'étape n'aurait rien à montrer.
     if(!rangees.length){ if(ajout) bump(id, 1); return; }
     BOX = { id: id, carte: carte, ajout: ajout, etat: rangees.map(function(r){
       var c = {}; clesDeRangee(r).forEach(function(k){ c[k] = (c[k] || 0) + 1; });
@@ -3943,7 +3135,6 @@
     var serves = carte.querySelector('.spread-price em');
     $('boxTitle').textContent = carte.querySelector('h2').textContent;
     $('boxSub').textContent = PRICES[id] + ' ' + T('qr') + (serves && serves.textContent ? ' · ' + serves.textContent : '');
-    // Ce qui ne se choisit pas : lu dans la liste de la carte, qui suit le catalogue.
     var fixes = [].map.call(carte.querySelectorAll('.offre-contenu li[data-cle]:not([data-slot])'), function(li){
       return li.querySelector('b').textContent.trim() + ' ' + li.querySelector('span').textContent.trim();
     }).join(' · ');
@@ -3961,8 +3152,6 @@
   function validerBox(){
     if(!BOX || resteBox() > 0) return;
     BOX.etat.forEach(function(e){
-      // Les emplacements dans l'ordre des pastilles : le compte seul compte
-      // pour la boîte, et l'app répartit un emplacement par clé.
       var picks = [];
       [].forEach.call(e.rangee.querySelectorAll('.chip'), function(chip){
         var cle = chip.getAttribute('data-val');
@@ -3971,8 +3160,6 @@
       e.rangee.setAttribute('data-picks', picks.join(','));
       peindreRangee(e.rangee);
     });
-    // Le drapeau qu'un appui sur une pastille posait : ce choix est celui de la
-    // cliente, `ecrireComposition` doit le garder quand le catalogue arrive.
     var host = BOX.carte.querySelector('.offre-choix'); if(host) host.dataset.choisi = '1';
     syncContenu(BOX.carte);
     var id = BOX.id, ajout = BOX.ajout;
@@ -3991,15 +3178,6 @@
     cartes().forEach(function(carte){ rangeesDeChoix(carte).forEach(peindreRangee); });
   }
 
-  /**
-   * Ce que contient un produit, en une ligne — pour le panier et le sélecteur.
-   *
-   * Pour une offre, elle se lit dans la liste DÉJÀ affichée, qui suit l'app.
-   * `spread_qty`, écrit dans la page, disait « 12 cookies · 40 petit
-   * madeleines · 1 upside-down peach cake » pendant que la carte, elle, avait
-   * suivi le catalogue : deux compositions sur le même écran, dont une fausse.
-   * Ce n'est plus que le repli, comme la liste elle-même.
-   */
   function QTY(id){
     var carte = carteDe(id);
     if(carte){
@@ -4015,14 +3193,11 @@
 
   function L(){ return document.documentElement.lang === 'ar' ? 'ar' : 'en'; }
   function T(k){ var d=translations[L()]; return (d && d[k]) || (translations.en[k]||k); }
-  // Remplace les %s dans l'ordre. Les nombres et les dates restent en
-  // chiffres et en mois anglais dans les deux langues, comme partout ici.
   function TF(k){
     var a = Array.prototype.slice.call(arguments, 1), i = 0;
     return T(k).replace(/%s/g, function(){ return a[i++]; });
   }
 
-  /* ---------- panier ---------- */
   document.querySelectorAll('.qty-row').forEach(function(row){
     var id = row.getAttribute('data-item');
     PRICES[id] = parseInt(row.getAttribute('data-price'), 10);
@@ -4036,7 +3211,6 @@
 
   function bump(id, delta){
     if(delta > 0 && INDISPONIBLES[id]) return;
-    // Le premier article ajouté : c'est là que l'intention devient visible.
     if(delta > 0) mesurer(['paniers']);
     ORDER[id] = Math.max(0, ORDER[id] + delta);
     var row = document.querySelector('.qty-row[data-item="'+id+'"]');
@@ -4050,13 +3224,7 @@
   function count(){
     var c=0; Object.keys(ORDER).forEach(function(id){ c += ORDER[id]; }); return c;
   }
-  // Un coffret, pour le site : une offre du premier écran (`carteDe`), ou un
-  // produit dont le catalogue publie la composition. C'est la même règle que
-  // l'app (`estCoffret`, codes.js : tout produit composé d'autres produits).
   function estCoffretSite(id){ return Boolean(carteDe(id) || COMPOSES[id]); }
-  // Ce qu'un code retire à UNE unité de ce produit — zéro pour tout le monde
-  // tant que les trois conditions ne sont pas réunies. Jamais plus que le prix,
-  // comme `gesteBorne` dans l'app.
   function gesteUnite(id){
     if(!GESTE.code || !GESTE.catalogue || !(GESTE.montant > 0)) return 0;
     if(estCoffretSite(id)) return 0;
@@ -4065,21 +3233,11 @@
   function gesteTotal(){
     var t = 0; Object.keys(ORDER).forEach(function(id){ t += ORDER[id] * gesteUnite(id); }); return t;
   }
-  // « −30 QR », isolé comme les numéros : dans une phrase arabe, le signe et
-  // le nombre se réordonneraient autour de la devise.
   function moinsQR(n){ return '\u2066\u2212' + n + ' ' + T('qr') + '\u2069'; }
-  // La phrase de la confirmation de l'app, avec son montant. Vide si la langue
-  // n'a pas de phrase : `T()` rendrait le NOM de la clé.
   function phraseGeste(n){
     var g = translations.en.co_m_geste || '';
     return g ? g.replace('{geste}', moinsQR(n)) : '';
   }
-  /* Le prix VU, sur la fiche et dans le sélecteur. Pour qui n'a pas de geste,
-     rien n'est touché : ni le texte, ni un élément de plus — c'est ce qui
-     garde la page de tout le monde identique à celle d'avant. Pour la proche,
-     le prix plein barré, puis le sien. Le prix plein reste dans `PRICES` : le
-     panier, le message et le dépôt comptent en prix plein, et la ligne du
-     geste dit ce qui est retiré — comme la confirmation de l'app. */
   function peindreGeste(){
     document.querySelectorAll('.qty-row[data-item]').forEach(function(row){
       var id = row.getAttribute('data-item'), g = gesteUnite(id), plein = PRICES[id];
@@ -4089,10 +3247,6 @@
         var barre = carte.querySelector('.prix-plein');
         if(g > 0){
           if(!barre){
-            // DANS la ligne du prix, mais sur sa propre rangée au-dessus
-            // (`.a-geste`, checkout.css) : à côté, les deux prix et « 12
-            // pieces » ne tenaient pas dans une fiche de téléphone ; hors de
-            // la ligne, il remontait sous le titre des fiches courtes.
             barre = document.createElement('s');
             barre.className = 'prix-plein';
             barre.setAttribute('dir', 'ltr');
@@ -4120,37 +3274,15 @@
     });
   }
 
-  /* ---------- la livraison : une ESTIMATION, jamais annoncée (17/09/2026) ----
-     Du 07/09 au 17/09/2026 ce calcul décidait ce que la cliente VOYAIT : son
-     tarif de zone, dans son total, et dans son message. Tranché par Samer le
-     17/09/2026 : il ne sort plus vers elle. Snoonu change constamment de prix,
-     la course réelle ne tombait pas sur l'estimation, et la cliente voyait un
-     montant au panier puis un autre à la confirmation — deux envois d'argent
-     pour une commande, alors que le paiement se fait déjà APRÈS confirmation
-     (`co_pay_info`).
-
-     Ce qui reste, et pourquoi : le tarif se calcule toujours, et il part avec
-     le dépôt (`deposer`, champ `livraison`) pour PRÉ-REMPLIR le champ de
-     chiffrage de l'app. Sa femme le corrige d'après ce que Snoonu lui affiche,
-     et c'est son chiffre qui fait le total du message de confirmation.
-     Ce montant ne doit donc JAMAIS être peint dans la page ni écrit dans le
-     message WhatsApp — c'est ce que `tests.mjs` vérifie.
-
-     La table vient de strings.py (CFG.livraison, CFG.cities) : aucun nombre
-     n'est écrit ici. Le numéro de zone décide ; la ville tapée sert de secours
-     quand il n'est pas reconnu (chaque ville porte son tarif) ; sans rien de
-     reconnu, c'est le tarif de Doha. */
   function normVille(s){
     return (s || '').toString().toLowerCase()
-      .replace(/[ً-ْـ]/g, '')      // voyelles brèves et tatweel
-      .replace(/[أإآ]/g, 'ا') // alif sous toutes ses formes
-      .replace(/ى/g, 'ي')               // alif maqsura -> ya
-      .replace(/ة/g, 'ه')               // ta marbuta -> ha
+      .replace(/[ً-ْـ]/g, '')
+      .replace(/[أإآ]/g, 'ا')
+      .replace(/ى/g, 'ي')
+      .replace(/ة/g, 'ه')
       .replace(/[^a-z0-9؀-ۿ]+/g, ' ')
       .trim();
   }
-  // La ville reconnue dans le champ, ou null : le nom entier, ou un morceau
-  // d'au moins quatre lettres qui ne désigne qu'une ville (« wakra », « lusail »).
   function villeTapee(){
     var n = normVille($('fCity') ? $('fCity').value : '');
     if(!n) return null;
@@ -4161,8 +3293,6 @@
     if(hits.length === 1) return hits[0];
     return hits.filter(function(c){ return cles(c).some(function(k){ return k === n; }); })[0] || null;
   }
-  // L'ESTIMATION de la course, pour le dépôt seulement. Le nom dit son statut :
-  // ce n'est pas « la livraison », c'est ce que le site croit qu'elle coûtera.
   function livraisonEstimee(){
     var z = parseInt(($('fZone') ? $('fZone').value : '').replace(/\D/g, ''), 10);
     if(!isNaN(z) && CFG.livraison.zones[String(z)] != null) return CFG.livraison.zones[String(z)];
@@ -4170,15 +3300,9 @@
     if(c && c[2] != null) return c[2];
     return CFG.livraison.defaut;
   }
-  // Une seule ligne, le prix des produits. Il n'y a plus ni « Subtotal » ni
-  // « Delivery » (17/09/2026) : sans la course, « sous-total » et « total »
-  // porteraient le même nombre — deux lignes identiques, c'est du bruit. La
-  // ligne sous le montant (`co_deliv_h`) dit ce qui manque encore.
   function peindreTotaux(){
     var g = gesteTotal();
     $('tGrand').textContent = (subtotal() - g) + ' ' + T('qr');
-    // La ligne du geste, au-dessus du total, et seulement s'il y en a un :
-    // pour tout le monde, l'élément n'existe même pas.
     var ligne = $('tGeste');
     if(g > 0 && phraseGeste(g)){
       if(!ligne){
@@ -4199,30 +3323,19 @@
     $('orderTotal').textContent = (sub - gesteTotal()) + ' ' + T('qr');
     peindreGeste();
     peindreCode();
-    // La règle de livraison, dite dès la barre — avant la feuille, pas au fond
-    // de celle-ci (24/09/2026, option B de la recherche : aucun montant, la
-    // règle du 17/09/2026 intacte). La phrase est celle, déjà validée, du total.
     $('orderBarSub').textContent = T('co_deliv_h');
-    // « 1 items » : le mot suit le nombre.
     var produits = T(c === 1 ? 'order_item' : 'order_items');
     var mot = $('orderItems');
     if(mot) mot.textContent = produits;
-    // Le nombre, à deux endroits : la barre du bas et le panier de la barre
-    // du haut (07/09/2026). Il rebondit quand il change : la réponse au
-    // geste, rien de plus. (Il était écrit AVANT d'être comparé à lui-même,
-    // et ne rebondissait donc jamais — vu en branchant le second.)
     ['orderCount', 'navCartN'].forEach(function(id){
       var compteur = $(id);
       if(!compteur || compteur.textContent === String(c)) return;
       compteur.textContent = c;
       compteur.classList.remove('bump'); void compteur.offsetWidth; compteur.classList.add('bump');
     });
-    // Le panier du haut se tait à zéro, et dit son compte au lecteur d'écran.
     var badge = $('navCartN'), panier = $('navCart');
     if(badge) badge.hidden = !active;
     if(panier) panier.setAttribute('aria-label', T('co_title') + (active ? ', ' + c + ' ' + produits : ''));
-    // « Add », puis le compteur : la rangée porte la classe tant que le
-    // produit est au panier, et le CSS échange le bouton contre le − 1 +.
     document.querySelectorAll('.qty-row[data-item]').forEach(function(row){
       row.classList.toggle('has-qty', (ORDER[row.getAttribute('data-item')] || 0) > 0);
     });
@@ -4231,27 +3344,11 @@
     if(sheet.classList.contains('open')) paint();
   }
 
-  /* ---------- le produit d'appel du premier écran (24/10/2026) ----------
-     Samer, « de 1 à 5 » : un produit dès le premier écran (la ligne « Prices
-     from », qui l'accompagnait, est retirée depuis le 25/10/2026). Ce n'est PAS une seconde rangée de panier — `.qty-row[data-item]`
-     doit rester unique par produit, `bump()` la cherche par `querySelector` — :
-     c'est une COPIE VIVANTE de la première fiche du menu en vente, repeinte à
-     chaque `refresh()`. L'app change un prix, renomme un produit, en retire un
-     de la vente ou change l'ordre des fiches : le premier écran suit, jamais
-     l'inverse. Son bouton ajoute par `bump()`, donc compte un panier comme le
-     bouton de la fiche. */
   function peindreApercu(){
     var dep = document.querySelector('.hero-start');
     if(!dep) return;
     var cartes = [].slice.call(document.querySelectorAll('.menu-grid .menu-card'))
-      // Une fiche « Order now for tomorrow » (`.lead-badge`) ne sert JAMAIS de produit d'appel :
-      // le premier écran dit « Order before 8 PM for today », et le Rusk « Shabora »,
-      // en tête du menu dans l'app, est un produit pour le lendemain (24/10/2026).
       .filter(function(c){ return !c.classList.contains('is-soldout') && !c.querySelector('.lead-badge') && c.querySelector('.qty-row[data-item]'); });
-    // Le produit TIRÉ pour cette visite (script posé sous le produit, build2.py §
-    // « 13 ter » ; `data-voulu` n'est jamais réécrit) ; à défaut — épuisé ou pour
-    // demain — la première fiche qui reste. Jamais « la première du menu » d'office :
-    // l'ordre de l'app arrive après le premier dessin et repeignait le produit.
     var voulu = dep.getAttribute('data-voulu');
     var carte = cartes.filter(function(c){
       return c.querySelector('.qty-row[data-item]').getAttribute('data-item') === voulu;
@@ -4267,7 +3364,7 @@
     mot('.hero-start-price', prix ? prix.textContent.trim() : '');
     var photo = carte.querySelector('.img-wrap img'), mienne = dep.querySelector('img');
     if(photo && mienne){
-      var src = (photo.getAttribute('src') || '').replace(/\.webp$/, '') + '-192.webp';   // la vignette (4-BRANDING/photos/vignettes.py), pas la 480 : 12 Ko au lieu de 55
+      var src = (photo.getAttribute('src') || '').replace(/\.webp$/, '') + '-192.webp';
       if(src.length > 12 && mienne.getAttribute('src') !== src) mienne.setAttribute('src', src);
     }
     var n = ORDER[id] || 0, puce = dep.querySelector('.hero-start-n');
@@ -4282,10 +3379,6 @@
     });
   })();
 
-  /* ---------- dates et créneaux ---------- */
-  // Toutes les règles de date se lisent à l'heure du Qatar, jamais à celle de
-  // l'appareil : sinon une cliente en voyage — ou un essai depuis la France —
-  // verrait des créneaux qui n'existent pas.
   function qatarNow(){
     var d = new Date();
     return new Date(d.getTime() + (d.getTimezoneOffset() + CFG.tz * 60) * 60000);
@@ -4294,28 +3387,14 @@
     return d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2);
   }
 
-  /* ---------- les horaires (28/10/2026) ----------
-     12h-20h, et 15h-20h le vendredi. Du 20/10 au 05/11/2026, il y avait DEUX
-     règles et le site basculait seul à minuit le 28/10 ; celle d'avant est
-     retirée le 05/11/2026 (Samer) — elle ne servait plus qu'aux dates passées.
-     `regles(iso)` garde son argument : le jour reste la question qu'on pose.
-     Depuis le 05/11/2026, un jour PEUT avoir sa propre première heure
-     (`horaires.jours`, strings.py) : le vendredi 18/12/2026, fête nationale,
-     ouvre à 10 h (Samer, de la part de sa femme). */
   function regles(iso){ return CFG.horaires; }
   function exceptionDu(iso){ var j = CFG.horaires.jours; return (j && j[iso]) || null; }
-  /* Un soir OUVERT TARD (20/11/2026, Samer, de la part de sa femme) : elle l'allume
-     depuis l'app, le carnet le publie (`jusqua` sur le jour), et ce jour-là le
-     dernier créneau passe de `derniere` à `tard` (22h), la dernière commande aussi.
-     Rien d'autre ne bouge : ni les heures affichées, ni les textes. Sans carnet
-     lisible, aucun soir n'est tardif — on n'ouvre rien qu'on n'a pas lu. */
   function soirTardif(iso){ var q = QUOTAS[iso]; return Boolean(q && q.jusqua); }
   function derniereDu(iso){ var r = regles(iso); return soirTardif(iso) ? r.tard : r.derniere; }
   function jourDeSemaine(iso){ return new Date(iso + 'T12:00:00').getDay(); }
-  // Les heures qu'un jour offre, du matin au soir ; vide = jour fermé.
   function heuresDuJour(iso){
     var r = regles(iso), debut = r.premiere, ex = exceptionDu(iso);
-    if(ex && ex.debut != null) debut = ex.debut;            // le jour a sa première heure à lui
+    if(ex && ex.debut != null) debut = ex.debut;
     else if(jourDeSemaine(iso) === CFG.closedWeekday){
       if(r.vendredi == null) return [];
       debut = r.vendredi;
@@ -4324,18 +3403,9 @@
     return CFG.slots.filter(function(h){ return h >= debut && h <= fin; });
   }
   function heureDuJour(iso, hour){ return heuresDuJour(iso).indexOf(hour) !== -1; }
-  // Au-delà de cette heure, le jour même n'est plus proposé : `limite`, la
-  // dernière commande du jour (la pâtissière, 20/10/2026).
-  // Un soir ouvert tard, la dernière commande suit son dernier créneau (22h).
   function limiteDuJour(iso){ var r = regles(iso); return soirTardif(iso) ? Math.max(r.limite, r.tard) : r.limite; }
-  // Le battement entre la commande et l'heure choisie, en heures.
   function battementDe(iso){ return regles(iso).battement_min / 60; }
 
-  // Ce que le panier contient VRAIMENT, produit par produit : les articles,
-  // et ce que chaque offre au panier renferme — ses lignes fixes comme ses
-  // choix (la liste de la carte, que `syncContenu` tient à jour). Un Majlis
-  // qui contient un Shabora demande autant de temps que le Shabora, et se
-  // heurte au même plafond du carnet (06/09/2026).
   function clesAuPanier(){
     var au = {};
     Object.keys(ORDER).forEach(function(id){
@@ -4349,7 +3419,6 @@
     });
     return au;
   }
-  // délai de préparation exigé par le panier courant, en heures
   function leadNeeded(){
     var h = 0, au = clesAuPanier();
     Object.keys(CFG.lead).forEach(function(id){
@@ -4357,55 +3426,27 @@
     });
     return h;
   }
-  // Bloqué, c'est-à-dire : le panier porte un produit « de la veille », qui ne
-  // se fait pas le jour même. L'avertissement (`sameday_block`) et l'étiquette
-  // du jour parlent du Shabora et du Banana Bread, « prêts demain » : ils ne
-  // valent que pour eux.
-  // RÉPARÉ le 05/11/2026. Le test était « le délai dépasse le battement » : vrai
-  // seulement des produits longs tant que le battement était d'UNE heure. Depuis
-  // le 28/10 il est de 15 min, et un cookie à 1 h 30 faisait dire à la cliente que
-  // le Shabora et le banana bread « sont prêts demain » — alors qu'il n'y en avait
-  // pas dans son panier. Vu en retirant la règle d'avant le 28/10 : le seul test
-  // qui le surveillait tournait encore sur une horloge de septembre.
-  // 12 h : le seuil de l'app pour « À lancer ce soir » (DELAI_VEILLE_HEURES,
-  // cuisson.js) ; un test du site compare les deux.
   var DELAI_VEILLE = 12;
   function blocked(){ return leadNeeded() >= DELAI_VEILLE; }
 
-  // Une heure FERMÉE À LA MAIN depuis l'app — « pas disponible à 15 h et
-  // 16 h samedi » (05/09/2026). Le carnet la publie sur son jour, sans dire
-  // pourquoi ; ici on ne sait qu'une chose : cette heure-là ne se propose pas.
   function slotFerme(iso, hour){
     var q = QUOTAS[iso];
     return Boolean(q && q.heures && q.heures[hour]);
   }
-  // un créneau tient s'il est à venir, hors jour même passé l'heure limite,
-  // et assez loin pour le délai de préparation du panier — les règles de
-  // TEMPS seules, sans les fermetures : c'est ce qui permet de dire à la
-  // cliente qu'une heure est prise plutôt que passée
   function slotLibre(iso, hour){
     var now = qatarNow();
-    if(!heureDuJour(iso, hour)) return false;     // ce jour-là n'offre pas cette heure
+    if(!heureDuJour(iso, hour)) return false;
     if(iso === isoOf(now) && now.getHours() >= limiteDuJour(iso)) return false;
     var d = new Date(iso + 'T00:00:00');
     d.setHours(hour, 0, 0, 0);
     var gap = (d - now) / 3600000;
-    // le battement de la règle du jour pour tout le monde (1 h, puis 15 min depuis
-    // le 28/10/2026), davantage si un produit du panier demande plus de préparation.
-    // SAUF le dernier créneau quand la règle le dit (depuis le 27/10/2026) : la cliente
-    // commande jusqu'à 20h pile et ne voit rien après 20h, donc 20h reste proposé à 19h59.
     var r = regles(iso);
     var bat = (r.dernier_creneau_libre && hour === derniereDu(iso)) ? 0 : battementDe(iso);
     return gap >= Math.max(bat, leadNeeded());
   }
-  // et un créneau se propose s'il est libre ET pas fermé depuis l'app
   function slotOk(iso, hour){
     return !slotFerme(iso, hour) && slotLibre(iso, hour);
   }
-  // Un jour que seules des heures fermées depuis l'app ont vidé : les règles
-  // de temps y laissaient au moins une heure, et il n'en reste aucune. Il se
-  // grise comme un jour plein — et se DIT comme un jour plein, plutôt que de
-  // passer pour une panne.
   function jourFermeParHeures(iso){
     if(jourPlein(iso)) return false;
     var libre = false, ouvert = false;
@@ -4416,8 +3457,6 @@
     }
     return libre && !ouvert;
   }
-  // Une heure du jour retenu qui serait proposée sans la fermeture : c'est
-  // ce qui justifie d'expliquer à la cliente qu'un créneau est pris.
   function heureFermeeVisible(iso){
     if(!iso) return false;
     for(var i = 0; i < CFG.slots.length; i++){
@@ -4425,12 +3464,6 @@
     }
     return false;
   }
-  // Une journée pleine, ou pleine POUR CE PANIER.
-  //
-  // Un Banana Bread épuisé le 28 ne regarde que les paniers qui en
-  // contiennent un. Celle qui ne commande que des cookies ne doit pas voir
-  // sa date se griser à cause d'un produit qu'elle n'a pas pris — c'est la
-  // même règle que le délai de préparation, qui ne s'applique qu'au panier.
   function jourPlein(iso){
     var q = QUOTAS[iso];
     if(!q) return false;
@@ -4452,7 +3485,6 @@
     var now = qatarNow();
     var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
     var start = new Date(today);
-    // après l'heure limite, le jour même n'est plus proposé du tout
     if(now.getHours() >= limiteDuJour(isoOf(today))) start.setDate(start.getDate() + 1);
 
     for(var i = 0; i < CFG.railDays; i++){
@@ -4467,7 +3499,6 @@
       b.setAttribute('aria-pressed', S.date === iso ? 'true' : 'false');
       b.setAttribute('data-iso', iso);
       if(isToday) b.setAttribute('data-today', '1');
-      // jours et mois en anglais dans les deux langues, comme les heures
       b.innerHTML = '<small>' + (isToday ? T('today')
                       : d.toLocaleDateString('en-GB',{weekday:'short'})) + '</small>'
                   + '<b>' + d.getDate() + '</b>'
@@ -4487,8 +3518,6 @@
     syncDates();
   }
 
-  // reste-t-il, quelque part dans le carrousel, une heure refusée ?
-  // C'est ce qui justifie d'expliquer à la cliente pourquoi tout n'est pas ouvert.
   function anyShut(){
     var chips = $('dateRail').querySelectorAll('.date-chip');
     for(var i = 0; i < chips.length; i++){
@@ -4502,8 +3531,6 @@
     return false;
   }
 
-  // reste-t-il un jour fermé par le carnet ? Une case grise sans explication
-  // se lit comme une panne du site ; on dit donc qu'elle est prise.
   function anyFull(){
     var chips = $('dateRail').querySelectorAll('.date-chip');
     for(var i = 0; i < chips.length; i++){
@@ -4514,17 +3541,6 @@
     return false;
   }
 
-  // gèle les jours qu'aucune heure ne peut plus servir, selon le panier
-  /* ---------- la ligne « il reste N places », sous le titre du menu ----------
-     Elle doit s'afficher SANS que le tunnel soit ouvert : le carrousel de
-     dates n'est construit qu'à l'ouverture, on ne peut donc pas s'appuyer
-     dessus. On refait ici la même énumération des journées proposées —
-     heure limite, jour de fermeture — et on réutilise dayOk(), qui porte
-     déjà toutes les autres règles (journée pleine, produit au plafond,
-     délai de préparation).
-
-     Si rien n'est tendu, la ligne reste masquée. Une rareté annoncée en
-     permanence cesse d'être une information et devient une technique. */
   function peindreRarete(){
     var ligne = $('scarce');
     if(!ligne) return;
@@ -4552,16 +3568,12 @@
       var shut = !dayOk(iso);
       chip.disabled = shut;
       chip.classList.toggle('frozen', shut);
-      // Sa raison, écrite dessus (24/09/2026). Plein ou heures fermées : « pris »,
-      // jamais pourquoi (`hours_block`). Sinon, si le panier porte un article
-      // à un jour, c'est lui. Sinon — l'heure est simplement passée — rien.
       var why = chip.querySelector('.why'), dit = '';
       if(shut) dit = (jourPlein(iso) || jourFermeParHeures(iso)) ? T('day_full') : (blocked() ? T('day_lead') : '');
       if(dit){ if(!why){ why = document.createElement('span'); why.className = 'why'; chip.appendChild(why); } why.textContent = dit; }
       else if(why){ why.remove(); }
       if(shut && S.date === iso){ S.date = null; chip.setAttribute('aria-pressed','false'); }
 
-      // La pastille de rareté, au moment même du choix.
       var q = QUOTAS[iso], reste = (!shut && q && q.restantes) || 0;
       var mark = chip.querySelector('i');
       if(reste){
@@ -4577,14 +3589,9 @@
     syncSlots();
   }
 
-  // gèle les heures trop proches — ou fermées depuis l'app — pour le jour retenu
   function syncSlots(){
     var host = $('slotChips');
     if(!host) return;
-    // Sans jour retenu, on montre les heures d'AUJOURD'HUI ; avec un jour, celles
-    // de ce jour-là. Une heure que le jour n'offre pas se CACHE : la griser la
-    // ferait passer pour « prise », et l'avertissement des heures prises
-    // (`hoursWarn`) s'y tromperait.
     var jourRef = S.date || isoOf(qatarNow());
     host.querySelectorAll('.chip').forEach(function(c){
       var h = parseInt(c.getAttribute('data-val'), 10);
@@ -4599,14 +3606,11 @@
         c.setAttribute('aria-pressed','false');
       }
     });
-    // Une heure grisée au milieu d'heures ouvertes se lit comme une panne :
-    // on dit qu'elle est prise. Seulement quand le jour retenu en a une.
     var hw = $('hoursWarn');
     if(hw) hw.style.display = heureFermeeVisible(S.date) ? 'block' : 'none';
   }
 
 
-  /* ---------- sélecteur de produits ---------- */
   var CATALOG = [];
   (function(){
     document.querySelectorAll('.qty-row').forEach(function(row){
@@ -4617,12 +3621,6 @@
       var el = document.createElement('div');
       el.className = 'pk-line';
       el.setAttribute('data-pk', it.id);
-      // Le prix garde sa ligne — `.pk-unit` est insécable, pour que « 590 »
-      // et « QR » ne se séparent jamais — et CE QUE CONTIENT le produit part
-      // à la ligne suivante, qui a le droit de se replier. Collés ensemble,
-      // les trois éléments du coffret formaient une ligne insécable de 130 px
-      // trop large : elle poussait le − 0 + hors de l'écran et faisait
-      // défiler tout le panneau vers la droite sur téléphone.
       el.innerHTML =
         '<div class="pk-name">' + html(NAME(it.id))
         + '<span class="pk-unit">' + it.price + ' ' + T('qr') + ' ' + T('each') + '</span>'
@@ -4647,11 +3645,7 @@
     showPicker(this.getAttribute('aria-pressed') !== 'true');
   });
 
-  /* ---------- rendu de la feuille ---------- */
   function paint(){
-    // Un produit déjà au panier disparaît de la liste du dessous : il y était
-    // affiché deux fois, avec deux fois les mêmes boutons. On l'ajuste
-    // là où il est ; à zéro, il revient se proposer.
     var restants = 0;
     CATALOG.forEach(function(it){
       var ligne = $('picker').querySelector('.pk-line[data-pk="' + it.id + '"]');
@@ -4663,7 +3657,6 @@
         if(!pris && !INDISPONIBLES[it.id]) restants++;
       }
     });
-    // Plus rien à proposer : le titre et le conseil n'ont plus d'objet.
     var titrePicker = $('pickerWrap');
     if(titrePicker) titrePicker.classList.toggle('vide', restants === 0);
 
@@ -4671,9 +3664,7 @@
     $('cartEmpty').style.display = empty ? 'block' : 'none';
     $('sheetRest').style.display = empty ? 'none' : 'block';
     $('pickerBtn').style.display = empty ? 'none' : 'block';
-    // « One delivery for everything » parle d'une deuxième boîte : rien à dire sur un panier vide.
     if($('oneDeliv')) $('oneDeliv').style.display = empty ? 'none' : 'block';
-    // « Have a code? » n'a rien à baisser dans un panier vide.
     if($('codeWrap')) $('codeWrap').style.display = empty ? 'none' : 'block';
     if(empty) showPicker(true);
     $('sheetSend').disabled = empty;
@@ -4685,13 +3676,7 @@
     Object.keys(ORDER).forEach(function(id){
       if(ORDER[id] <= 0) return;
       var line = document.createElement('div'); line.className='cart-line';
-      // Le choix n'est plus répété ici : depuis que la ligne de composition
-      // nomme les produits retenus AVEC leurs quantités, l'écrire aussi
-      // derrière le titre le disait deux fois sur la même ligne.
       var choix = '';
-      // Le geste d'un code (17/11/2026) se lit aussi dans le panier : c'est là
-      // que la proche tape son code, et là qu'elle doit voir ce qu'il change.
-      // Zéro pour tout le monde : la ligne reste alors celle d'avant.
       var g = gesteUnite(id), unite = PRICES[id] - g;
       line.innerHTML =
         '<div class="cl-name">'+ html(NAME(id)) + choix
@@ -4699,8 +3684,6 @@
       + '<span class="cl-sub">'+ ORDER[id] + ' \u00d7 ' + unite +' '+T('qr')+'</span></div>'
       + '<div class="cl-step"><button type="button" data-a="dec">−</button><span>'+ORDER[id]+'</span><button type="button" data-a="inc">+</button></div>'
       + '<div class="cl-price">'
-      // Sans `dir` : écrit comme le prix d'à côté (« QR 160 » en arabe), sinon
-      // les deux montants se lisaient dans deux ordres différents (capture AR).
       + (g > 0 ? '<s class="prix-plein">' + (ORDER[id]*PRICES[id]) + ' ' + T('qr') + '</s>' : '')
       + (ORDER[id]*unite) +' '+T('qr')+'</div>';
       line.querySelectorAll('.cl-step button').forEach(function(b){
@@ -4712,7 +3695,6 @@
     peindreTotaux();
   }
 
-  /* ---------- chips ---------- */
   function chipGroup(hostId, key, multi){
     var host = $(hostId);
     host.querySelectorAll('.chip').forEach(function(c){
@@ -4732,10 +3714,9 @@
     S.gift = !S.gift;
     this.setAttribute('aria-pressed', S.gift ? 'true' : 'false');
     $('giftFields').classList.toggle('on', S.gift);
-    repeindre();   // décoché, le second numéro n'est plus exigé
+    repeindre();
   });
 
-  /* ---------- mémoire locale ---------- */
   function remember(){
     try{
       localStorage.setItem('pg_c', JSON.stringify({
@@ -4755,8 +3736,6 @@
     }catch(e){}
   }
 
-  /* ---------- point de localisation ---------- */
-  // accepte un lien Google Maps, un lien court, ou un simple couple de coordonnées
   function readMapLink(v){
     v = (v || '').trim();
     if(!v) return null;
@@ -4807,17 +3786,6 @@
     });
   })();
 
-  /* ---------- la feuille en deux temps (02/10/2026) ----------
-     Direction B, choisie par Samer sur captures comparées à 390 px. La
-     feuille faisait 3 066 px pour 517 visibles, et de 95 feuilles ouvertes en
-     26 jours il n'est parti que 23 commandes.
-
-     Le premier temps (`.in-1`) demande la commande, le jour, l'heure, le nom
-     et le numéro ; le second (`.in-2`), l'adresse, et montre le total. Les
-     sept questions obligatoires sont les mêmes qu'avant, et le message aussi.
-
-     `data-step` sur la feuille est le SEUL état : le CSS masque l'autre temps
-     d'après lui. Sans JavaScript l'attribut n'existe pas, rien n'est masqué. */
   function jourLisible(iso){
     return new Date(iso + 'T00:00:00')
       .toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' });
@@ -4829,24 +3797,17 @@
       if(p.getAttribute('data-step') === String(n)) p.setAttribute('aria-current', 'step');
       else p.removeAttribute('aria-current');
     });
-    // Le rappel du second temps : ce qu'elle a choisi, pour ne pas avoir à
-    // revenir en arrière vérifier. Heures, dates et prix restent en chiffres
-    // latins dans les deux langues, comme partout dans la feuille.
     if(n === 2){
       var dit = [$('tGrand').textContent.trim()];
       if(S.date) dit.push(jourLisible(S.date));
       if(S.slot) dit.push(T('co_slot_' + S.slot));
       $('recapTxt').textContent = dit.join(' \u00b7 ');
     }
-    // On ne remonte en haut que si le temps CHANGE : rester sur place quand
-    // un envoi est refusé, pour que la faute signalée soit celle qu'on voit.
     var corps = sheet.querySelector('.sheet-body');
     if(change && corps) corps.scrollTop = 0;
   }
   function dansPremierTemps(el){ return Boolean(el.closest('.in-1')); }
 
-  // Un pli : le lien Google Maps, et « cadeau, occasion, note ». Le bouton
-  // qui le commande le désigne par `aria-controls`.
   function deplier(pli, on){
     pli.classList.toggle('on', on);
     var b = sheet.querySelector('[aria-controls="' + pli.id + '"]');
@@ -4859,26 +3820,16 @@
     });
   });
   $('recapBack').addEventListener('click', function(){ etape(1); });
-  // La pastille « 1 · Your order » fait le même retour (05/10/2026) : au
-  // second temps, c'est elle que le doigt cherche. Au premier, elle ne fait
-  // rien — on y est déjà.
   $('stepBack').addEventListener('click', function(){ etape(1); });
 
-  /* ---------- ouverture / fermeture ---------- */
   function open(){
-    sheet.classList.remove('sent');   // une nouvelle commande repart de la feuille
+    sheet.classList.remove('sent');
     buildDates(); paint(); recall(); paint();
-    repeindre();   // l'adresse retenue peut avoir réparé un rouge d'avant
-    // Le menu ne s'ouvre seul que sur un panier VIDE, là où la feuille sert à
-    // composer. Depuis le premier jour rien ne le repliait : un panier déjà
-    // rempli retrouvait mille pixels de produits entre lui et la première
-    // question, sous un bouton qui disait pourtant « + Add another item ».
+    repeindre();
     showPicker(count() === 0);
     etape(1);
     sheet.classList.add('open'); veil.classList.add('open');
     document.body.classList.add('sheet-open');
-    // La feuille ouverte : l'étape entre « panier » et « commande » que
-    // personne ne voyait. Une fois par visite, comme les autres compteurs.
     mesurer(['feuilles']);
   }
   function close(){
@@ -4886,27 +3837,11 @@
     document.body.classList.remove('sheet-open');
   }
   $('orderSendBtn').addEventListener('click', function(){ open(); });
-  // Le panier de la barre du haut (07/09/2026) : le même geste, d'où qu'on
-  // soit dans la page — la barre est collée à l'écran — et panier vide
-  // compris, puisque la feuille sait composer. Voir build.py, NAV_CART.
   $('navCart').addEventListener('click', function(){ open(); });
 
-  /* ---------- deux sorties : la conversation, ou le tunnel ----------
-     Jusqu'au 06/09/2026, tout lien wa.me de la page ouvrait le tunnel : on ne
-     laissait personne partir vers WhatsApp à vide. Samer a tranché autrement :
-     les boutons qui DISENT WhatsApp — « Ask on WhatsApp » en haut, « Message
-     on WhatsApp » dans Ordering, le lien du pied — sont de vrais liens vers la
-     conversation, à vide, exprès : venir parler, poser ses questions avant de
-     commander. Seul « Order now », au premier écran, ouvre le tunnel ; il
-     garde son lien wa.me pour que, sans JavaScript, la cliente arrive quand
-     même quelque part. La feuille et le repli ont leurs propres envois. */
   document.querySelectorAll('.hero a[href^="https://wa.me/"]').forEach(function(a){
     a.addEventListener('click', function(e){ e.preventDefault(); open(); });
   });
-  // Celles qui partent parler se comptent aussi, une fois par visite comme
-  // les autres étapes (`conversations`, à autoriser dans les règles). Le
-  // clic n'est pas retenu : le lien fait son travail, et l'écriture, avec
-  // keepalive, survit au passage vers WhatsApp.
   document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){
     if(a.closest('.hero') || a.closest('.sheet') || a.closest('.fallback')) return;
     a.addEventListener('click', function(){ mesurer(['conversations']); });
@@ -4914,11 +3849,6 @@
   $('sheetClose').addEventListener('click', close);
   $('sentClose').addEventListener('click', close);
 
-  /* ---------- après l'envoi : « Order sent » ----------
-     La commande est partie sur WhatsApp ; la page ne le disait pas. Elle le
-     dit, rappelle le jour et l'heure choisis, propose de suivre le compte et
-     d'enregistrer le numéro — c'est là que se joue « ne pas nous oublier ».
-     Le panier se vide : un second envoi doublerait la commande. */
   function montrerEnvoye(){
     var quand = $('sentWhen');
     if(quand && S.date && S.slot){
@@ -4932,11 +3862,6 @@
   veil.addEventListener('click', close);
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
 
-  /* ---------- validation + envoi ---------- */
-  // Ce qui manque, à cet instant précis. Écrit ICI et nulle part ailleurs :
-  // le bouton d'envoi s'en sert pour peindre les fautes, et la saisie s'en
-  // ressert pour les effacer. Deux listes de règles auraient fini par se
-  // contredire, et c'est la cliente qui aurait vu un rouge sans raison.
   function manque(){
     var chiffres = function(el){ return el.value.replace(/\D/g, '').length; };
     var ko = [];
@@ -4944,20 +3869,12 @@
     if(!S.slot)                            ko.push($('slotChips'));
     if(!$('fName').value.trim())           ko.push($('fName'));
     if(chiffres($('fPhone')) < 8)          ko.push($('fPhone'));
-    // La zone n'est plus obligatoire (Samer, 05/11/2026 : « ne pas obliger
-    // zone, mais oui pour le numéro de maison »). Quinze « Send » sur trente-
-    // huit n'aboutissaient pas (relevé du 02/10/2026), sans qu'on sache quel
-    // champ arrêtait : on retire celui dont la course peut se passer. La zone,
-    // quand elle est donnée, affine encore l'estimation (`livraisonEstimee`).
     if(!$('fCity').value.trim())           ko.push($('fCity'));
     if(!$('fHouse').value.trim())          ko.push($('fHouse'));
     if(S.gift && chiffres($('fPhone2')) < 8) ko.push($('fPhone2'));
     return ko;
   }
 
-  // Une faute se pose sur la CASE quand elle en a une (`.af`, dans l'adresse),
-  // et sur le bloc, qui porte le message. Sans la case, remplir sa zone
-  // laissait le champ rouge parce que la ville d'à côté manquait encore.
   function bad(el){
     var af = el.closest('.af');
     if(af) af.classList.add('err');
@@ -4965,11 +3882,6 @@
     return el.closest('.fld');
   }
 
-  // Le bloc adresse tient trois cases et UN seul message. Il nomme la
-  // première qui manque, dans l'ordre où elles se lisent, et il suit à mesure
-  // qu'elle les remplit. Avant, il disait « zone » quoi qu'il arrive — et
-  // depuis que la case remplie redevient normale, on le lisait sous une zone
-  // correctement saisie, ce qui ne veut plus rien dire.
   var DIT_ADRESSE = [['fCity','co_err_city'], ['fHouse','co_err_house']];
   function direCeQuiManque(ko){
     for(var i = 0; i < DIT_ADRESSE.length; i++){
@@ -4978,8 +3890,6 @@
         return;
       }
     }
-    // Plus rien ne manque : on laisse le dernier message en place. Il est
-    // déjà masqué, et le vider ferait clignoter le bloc en se refermant.
   }
 
   function netToutRouge(){
@@ -4988,12 +3898,7 @@
     });
   }
 
-  // Le rouge n'apparaît qu'après un refus ; il doit repartir dès que la faute
-  // est réparée, sans attendre un second appui sur le bouton. On ne repeint
-  // rien tant que rien n'est rouge : tant qu'elle n'a rien vu, elle n'est
-  // accusée de rien pendant qu'elle tape.
   function repeindre(){
-    // Les totaux suivent la ville, rouge ou pas : c'est elle qui fixe la course.
     peindreTotaux();
     if(!document.querySelector('.sheet .fld.err,.sheet .af.err')) return;
     var ko = manque();
@@ -5011,9 +3916,6 @@
     $(id).addEventListener('input', repeindre);
   });
 
-  // Toutes les fautes d'une liste sont signalées d'un coup, pas une par une,
-  // et la première vient à l'écran. Une faute rangée dans un pli fermé
-  // l'ouvre : sinon elle serait rouge là où personne ne regarde.
   function signaler(ko){
     var errs = [];
     ko.forEach(function(el){
@@ -5026,31 +3928,18 @@
     return errs.length > 0;
   }
 
-  // « Continue » : le premier temps seul est jugé. L'adresse, qu'elle n'a
-  // pas encore vue, n'est accusée de rien. Ce n'est PAS un envoi : `envois`
-  // ne compte que l'appui sur « Send », pour que son écart avec `commandes`
-  // continue de dire combien butent au moment d'envoyer.
   $('sheetNext').addEventListener('click', function(){
     netToutRouge();
-    // Elle composait dans la feuille : le menu se range avant de répondre,
-    // sinon ce qui manque est signalé sous mille pixels de produits.
     if(count() > 0) showPicker(false);
     if(signaler(manque().filter(dansPremierTemps))) return;
     etape(2);
-    // Le second temps ATTEINT : l'étape entre la feuille ouverte et l'appui
-    // sur « Send ». Sans elle, on ne saurait pas si une cliente renonce avant
-    // l'adresse ou devant elle. Une fois par visite, comme les autres.
     mesurer(['adresses']);
   });
 
   $('sheetSend').addEventListener('click', function(){
-    // L'envoi tenté, refusé ou non : l'écart avec « commandes » dit combien
-    // de clientes butent sur le formulaire. Une fois par visite.
     mesurer(['envois']);
     netToutRouge();
 
-    // Rien ne part s'il manque quoi que ce soit, dans l'un ou l'autre temps :
-    // la faute la plus haute décide de celui qu'on montre.
     var ko = manque();
     if(ko.length){
       etape(ko.some(dansPremierTemps) ? 1 : 2);
@@ -5065,7 +3954,6 @@
     Object.keys(ORDER).forEach(function(id){
       if(ORDER[id] > 0){
         var lbl = NAME(id);
-        // une offre annonce ses choix, pas son inventaire complet
         if(carteDe(id)){
           var choix = cookieChoisi(id);
           if(choix) lbl += ' (' + choix + ')';
@@ -5081,42 +3969,18 @@
     m.push('');
     m.push(lines.join('\n'));
     m.push('');
-    /* UN SEUL montant, celui des produits (17/09/2026). Les lignes
-       « Subtotal » et « Delivery » sont parties avec l'annonce du tarif : le
-       message ne doit rien dire que la cliente aurait à payer avant que la
-       course soit chiffrée à Doha — sinon c'est le double paiement que cette
-       décision supprime. L'app relit encore les deux libellés pour une
-       commande d'AVANT ce jour-là (`ETIQUETTES`, analyseCommande.js). */
     m.push(T('co_m_total') + ': ' + sub + ' ' + T('qr'));
-    /* Le geste VU sur la page, dit dans le message (17/11/2026). Le total
-       au-dessus RESTE celui des produits : c'est lui que l'app relit, et elle
-       retire le geste elle-même à l'acceptation (`gestePour`) — un total déjà
-       baissé ici serait baissé deux fois. Cette ligne-ci, l'app ne la lit pas :
-       elle sert à la proche, qui retrouve dans son message ce qu'elle a vu. */
     var gesteVu = gesteTotal();
     if(gesteVu > 0 && phraseGeste(gesteVu)) m.push(phraseGeste(gesteVu));
     m.push('');
     m.push(T('co_m_when') + ': ' + S.date + ' — ' + T('co_slot_' + S.slot));
-    // Sans zone, son morceau disparaît : jamais « Zone number · » vide. L'app
-    // relit la ville par son libellé, pas par sa place (analyseCommande.js).
     var zone = $('fZone').value.trim();
     m.push(T('co_m_where') + ': ' + (zone ? T('co_zoneno') + ' ' + zone + ' \u00b7 ' : '')
            + T('co_city') + ' ' + $('fCity').value.trim()
            + ' \u00b7 ' + T('co_house') + ' ' + $('fHouse').value.trim());
-    // Sans point, la cliente lit dans son propre message qu'elle doit l'envoyer
-    // (05/11/2026) : c'est le point qui permet de chiffrer la course sur Snoonu.
-    // Pas `T()` pour le rappel : sur une phrase VIDE (« Doha n'a pas encore
-    // relu »), T rend le NOM de la clé, et la cliente enverrait
-    // « co_m_loc_later ». Le dictionnaire `en` porte les textes de LA LANGUE DE
-    // LA PAGE — la page arabe y met l'arabe ; `ar` ne porte que les quantités
-    // (build2.py) —, c'est donc lui qu'on lit, et une phrase vide reste vide.
     var rappelPoint = translations.en.co_m_loc_later || '';
     if(S.loc) m.push(T('co_m_loc') + ': ' + S.loc);
     else if(rappelPoint) m.push(rappelPoint);
-    // Le numéro saisi en premier est celui de la cliente. Le message garde
-    // les libellés que l'app relit : « Receiver's number » est celui de la
-    // personne qui reçoit — la cliente elle-même, sauf cadeau — et « My
-    // number » n'apparaît que pour un cadeau, avec le numéro de qui offre.
     var mien = $('fPhone').value.trim();
     var recoit = S.gift ? $('fPhone2').value.trim() : mien;
     m.push(T('co_m_who') + ': ' + $('fName').value.trim());
@@ -5125,67 +3989,23 @@
       m.push(T('co_m_mine') + ': \u2066' + mien + '\u2069');
       if($('fCard').value.trim()) m.push(T('co_m_card') + ': ' + $('fCard').value.trim());
     }
-    // Plus de ligne « Payment » : le moyen se règle sur WhatsApp, après
-    // confirmation. L'app lit un message sans cette ligne comme avant.
     if(S.occ) m.push(T('co_m_occ') + ': ' + T('co_occ' + ({birthday:'1',majlis:'2',gift:'3',us:'4'}[S.occ])));
     if($('fNote').value.trim()) m.push(T('co_m_note') + ': ' + $('fNote').value.trim());
     if(S.optin) m.push('\u2713 ' + T('co_m_optin'));
-    // L'invitation, sur sa ligne : c'est ce que l'app relit si le dépôt a
-    // échoué, et ce qui dit à la proche que son lien a bien suivi. L'app
-    // relit le libellé anglais comme l'arabe (« الدعوة », validé le 05/10/2026).
-    // Isolée comme les numéros : dans une phrase arabe, un code qui commence
-    // par un chiffre se réordonnerait autour de son tiret.
     if(INVITATION) m.push(T('co_m_inv') + ': \u2066' + invitationLisible() + '\u2069');
 
-    // La commande est déposée dans la boîte de l'app AVANT d'ouvrir WhatsApp.
-    // Elle n'attend rien : si le dépôt échoue, la cliente ne s'en aperçoit
-    // même pas et la commande part par WhatsApp comme avant. Le dépôt fait
-    // gagner une saisie, il ne porte jamais la vente.
     deposer(m.join('\n'), sub, recoit, liv);
     mesurer(['commandes']);
     sendTo(m.join('\n'));
     montrerEnvoye();
   });
 
-  /* ---------- d'où vient la visite : les paramètres UTM ----------
-     Trois paramètres posés par les publicités : utm_source, utm_medium,
-     utm_campaign. Ils ne disent RIEN de la personne — ils disent quelle
-     ANNONCE a été cliquée. Aucun identifiant, aucun cookie, rien qui
-     permette de reconnaître quelqu'un ni de le suivre d'un site à l'autre :
-     c'est pour cette raison qu'ils ne relèvent pas du bandeau de
-     consentement, au même titre que les compteurs.
-
-     Ils sont lus à l'arrivée et gardés le temps de l'onglet. C'est
-     indispensable : la cliente lit la page, passe à l'arabe — le sélecteur
-     de langue pointe vers « /ar/ » et perd donc les paramètres de l'URL —,
-     revient, puis commande. Sans cette mémoire, l'attribution serait perdue
-     au premier clic, et on ne saurait toujours pas quelle publicité paie.
-
-     Le dernier vu l'emporte, et EN BLOC. Deux raisons :
-       — les tableaux de bord Snap et Instagram comptent eux aussi le
-         dernier clic ; garder le premier ferait diverger deux chiffres
-         censés parler de la même chose ;
-       — remplacer champ par champ mélangerait la source d'une annonce avec
-         la campagne d'une autre, et fabriquerait une ligne qui n'a jamais
-         existé. Une visite vient d'UNE annonce, ou d'aucune.
-
-     Une URL sans UTM ne remplace rien : la navigation interne ne doit pas
-     effacer l'origine de la visite. */
   var UTM_CLE = 'pg-utm';
 
-  // Tout ce qui arrive par l'URL vient de n'importe qui. On retire les
-  // caractères de contrôle (un retour à la ligne suffirait à disloquer un
-  // texte qui les afficherait un jour) et on borne la longueur — 80, la
-  // même valeur que dans les règles Firestore, qui refusent au-delà. On ne
-  // filtre PAS sur un alphabet : une campagne peut être nommée en arabe, et
-  // la réduire à l'ASCII la viderait en silence.
   function utmPropre(v){
     return String(v == null ? '' : v).replace(/[\u0000-\u001f\u007f]/g, '').trim().slice(0, 80);
   }
 
-  // Lecture à la main plutôt que URLSearchParams : quatre lignes, et aucune
-  // question de compatibilité. Une valeur mal encodée (« %zz ») fait lever
-  // decodeURIComponent — elle ne doit pas emporter le reste de la page.
   function parametre(nom){
     var m = String(location.search || '').match(new RegExp('[?&]' + nom + '=([^&]*)'));
     if(!m) return '';
@@ -5209,40 +4029,10 @@
         utmCampaign: utmPropre(garde.utmCampaign),
       };
     }catch(e){
-      // Navigation privée, ou stockage refusé : la visite garde son origine
-      // tant qu'elle reste sur cette page, et la commande part quand même.
       return porteQuelqueChose ? lu : vide;
     }
   })();
 
-  /* ---------- l'invitation : un lien privé, vu de la seule proche ----------
-     Tranché par Samer et sa femme le 05/10/2026. Un proche reçoit, de la main
-     à la main, un lien `…/?i=CODE`. Le site TRANSMET le code — dans le dépôt
-     et dans le message — et c'est l'app qui décide, à l'acceptation.
-
-     Jusqu'au 17/11/2026, la proche ne voyait RIEN avant la confirmation
-     WhatsApp : le site ne pouvait pas savoir ce que valait le code. Sa femme
-     a demandé qu'elle le voie avant de commander. Depuis, le site demande à
-     la porte du code (functions/codes.js) et, sur un « valide », montre le
-     prix barré, la ligne du geste et le total baissé — à elle seule.
-
-     Depuis le 17/11/2026 aussi, la proche peut TAPER son code (Samer : « je
-     préfère que le code soit donné à la cliente et la cliente le tape dans le
-     site »). Derrière un lien discret du panier, « Have a code? », replié pour
-     toutes (« Oui, lien discret ») : jamais une case ouverte, qui annoncerait à
-     chaque visiteuse que des prix plus bas existent pour d'autres.
-
-     Ce que cette page ne fait JAMAIS, et qui tient à la marque :
-       — aucun mot de remise : ni « promo », ni « discount », ni « coupon » ;
-       — rien de changé pour qui n'a pas de lien valable : ni une demande de
-         plus, ni un élément, ni un mot — la page est celle d'avant ;
-       — rien dans une adresse qu'on partage : le lien de langue pointe vers
-         « /ar/ » sans paramètre, et l'invitation suit par la mémoire de
-         l'onglet, comme les UTM.
-
-     Ramenée à des lettres et des chiffres, 24 au plus — la même borne que les
-     règles Firestore, qui refuseraient le dépôt ENTIER au-delà. Le dernier
-     lien vu l'emporte ; une adresse sans `i` ne l'efface pas. */
   var INV_CLE = 'pg-invitation';
   function invitationPropre(v){
     return String(v == null ? '' : v).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 24);
@@ -5256,19 +4046,10 @@
       return lue;
     }
   })();
-  /* La porte du code (17/11/2026, functions/codes.js). Appelée SEULEMENT si
-     la visite porte un lien privé : les autres clientes ne font aucune demande
-     de plus, et leur page ne change pas. Elle répond oui/non et un montant,
-     jamais un nom ; en panne, on ne montre rien et la commande part comme
-     avant — l'app applique le geste à l'acceptation quoi qu'il arrive. */
   var URL_PORTE_CODE = "https://me-central1-petit-gateau-ab7de.cloudfunctions.net/code";
-  /* Ce que dit la ligne sous le champ du code : '' (rien), 'bad' (la porte a
-     dit non à un code TAPÉ) ou 'later' (la porte n'a pas répondu : le code
-     part quand même avec la commande, et l'app décidera). Un code valable
-     n'a pas besoin d'état à lui : c'est GESTE qui le porte. */
   var CODE_MSG = '';
-  var CODE_TAPE = false;     // la proche a tapé un code (pas seulement suivi un lien)
-  var CODE_OUVERT = false;   // le pli s'ouvre seul UNE fois, puis il est à elle
+  var CODE_TAPE = false;
+  var CODE_OUVERT = false;
   function demanderPorte(code, tape){
     if(!URL_PORTE_CODE || typeof fetch !== 'function'){
       if(tape){ retenirCode(code); CODE_MSG = 'later'; peindreCode(); }
@@ -5284,9 +4065,6 @@
           fini();
           var montant = j && j.valide === true ? Math.round(Number(j.montant)) : 0;
           if(!(montant > 0)){
-            // Un lien qui ne vaut rien : la page reste celle de tout le monde.
-            // Un code TAPÉ qui ne vaut rien : on le dit, et on ne le garde pas
-            // — l'invitation d'avant, s'il y en avait une, reste la bonne.
             if(tape){ CODE_MSG = 'bad'; peindreCode(); }
             return;
           }
@@ -5298,19 +4076,14 @@
         })
         .catch(function(){
           fini();
-          // En panne, on ne promet rien. Un code tapé part quand même avec la
-          // commande : l'app l'appliquera à l'acceptation s'il vaut quelque chose.
           if(tape){ retenirCode(code); CODE_MSG = 'later'; peindreCode(); }
         });
     }catch(e){ fini(); }
   }
-  // Le dernier code retenu l'emporte, pour le dépôt comme pour le message.
   function retenirCode(code){
     INVITATION = code;
     try{ sessionStorage.setItem(INV_CLE, code); }catch(e){}
   }
-  // Le pli ouvert, le code lisible dedans : la proche arrivée par un lien
-  // voit QUEL code a baissé ses prix.
   function ouvrirCode(){
     var pli = $('codeElse'), champ = $('codeIn');
     if(pli) deplier(pli, true);
@@ -5321,14 +4094,10 @@
     if(!msg) return;
     var cle = '', ok = false;
     if(GESTE.code && GESTE.catalogue){
-      // Le pli s'ouvre seul quand le geste se VOIT — jamais avant : sans
-      // catalogue, la page d'une invitée reste celle de tout le monde.
       if(!CODE_OUVERT){ CODE_OUVERT = true; ouvrirCode(); }
       ok = true;
       cle = gesteTotal() > 0 ? 'co_code_ok' : (count() > 0 ? 'co_code_boxes' : '');
     } else if(CODE_TAPE && (GESTE.code || CODE_MSG === 'later')){
-      // Tapé, mais rien à montrer (catalogue illisible, porte muette) : on
-      // dit qu'il part avec la commande. Un simple lien, lui, ne dit rien.
       cle = 'co_code_later';
     } else if(CODE_MSG === 'bad'){
       cle = 'co_code_bad';
@@ -5347,24 +4116,14 @@
     $('codeIn').addEventListener('keydown', function(e){
       if(e.key === 'Enter'){ e.preventDefault(); appliquer(); }
     });
-    // Le message d'un code refusé s'efface dès qu'on le corrige.
     $('codeIn').addEventListener('input', function(){
       if(CODE_MSG === 'bad'){ CODE_MSG = ''; peindreCode(); }
     });
   }
-  // « K7M2-9QXP » : en deux groupes, comme l'app l'affiche.
   function invitationLisible(){
     return INVITATION.length > 4 ? INVITATION.slice(0, 4) + '-' + INVITATION.slice(4) : INVITATION;
   }
 
-  /* ---------- dépôt de la commande dans la boîte de l'app ----------
-     Le site écrit dans une collection qu'il ne peut pas relire : il dépose,
-     il ne consulte rien. Ce qui est déposé est ce que la cliente vient
-     d'écrire elle-même — rien de plus, et champ par champ, jamais en bloc.
-
-     Ce n'est PAS une commande : c'est une proposition. Elle n'existe dans
-     l'agenda que lorsqu'une personne l'accepte dans l'app. Le pire cas d'un
-     dépôt malveillant est donc une ligne de plus à ignorer dans une boîte. */
   var URL_ENTRANTES = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents/entrantes";
   function txt(v){ return { stringValue: String(v == null ? '' : v) }; }
   function num(v){ return { integerValue: String(Math.round(Number(v) || 0)) }; }
@@ -5390,29 +4149,16 @@
         recuLe: txt(new Date().toISOString()),
         source: txt('site'),
         langue: txt(L()),
-        // D'où vient la visite. Vides quand personne n'a cliqué de publicité :
-        // le champ existe toujours, sa valeur dit « on ne sait pas ».
         utmSource: txt(UTM.utmSource),
         utmMedium: txt(UTM.utmMedium),
         utmCampaign: txt(UTM.utmCampaign),
         etat: txt('nouvelle'),
         total: num(total),
-        /* La course ESTIMÉE par la table des zones — le seul endroit où elle
-           sort encore, et il n'est pas public : l'app s'en sert pour
-           pré-remplir le champ que Doha corrige (17/09/2026). Le champ garde
-           son nom `livraison` parce que le renommer demanderait de republier
-           les règles Firestore, donc une fenêtre pendant laquelle tout dépôt
-           repart en 403 — c'est exactement ce qui est arrivé le 07/09/2026.
-           Côté app, `lireEntrante` le nomme `livraisonEstimee`, pour que
-           personne ne le prenne pour ce que la cliente doit payer. */
         livraison: num(course),
         jour: txt(S.date || ''),
         heure: txt(S.slot || ''),
         message: txt(message),
         lignes: { arrayValue: { values: lignes } },
-        // `prenom` et `paiement` restent dans la fiche, vides : l'app les lit
-        // et les règles les attendent. Le prénom n'est plus demandé à part
-        // (un seul champ « Name »), le paiement se règle après confirmation.
         client: { mapValue: { fields: {
           prenom: txt(''),
           nom: txt($('fName').value.trim()),
@@ -5426,73 +4172,24 @@
           optin: { booleanValue: Boolean(S.optin) },
         } } },
       } };
-      /* L'invitation, SEULEMENT s'il y en a une. Une commande sans invitation
-         part donc exactement comme avant ce champ, que les règles Firestore
-         qui l'autorisent soient publiées ou non : un champ neuf collé à
-         toutes les commandes les aurait toutes fait refuser d'un coup le jour
-         d'un oubli. Avec invitation et règles pas encore publiées, le dépôt
-         est refusé, compté (`depotsRates`), et la commande part par WhatsApp
-         avec sa ligne — l'app sait la relire. */
       if(INVITATION) corps.fields.invitation = txt(INVITATION);
 
       fetch(URL_ENTRANTES, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        // La cliente bascule vers WhatsApp dans la foulée. Sur iPhone, ce
-        // basculement gèle la page, et une requête en vol peut être
-        // abandonnée sans que personne ne l'apprenne. `keepalive` engage le
-        // navigateur à l'envoyer quand même. `mesurer` l'avait déjà ; le
-        // dépôt, qui porte la commande, ne l'avait pas.
         keepalive: true,
         body: JSON.stringify(corps),
       }).then(function(r){
-        // Un refus de règles (403) ou un quota dépassé (429) renvoient une
-        // RÉPONSE, pas une erreur : `catch` ne se déclenche pas. Sans ce
-        // contrôle, le pire cas — plus aucune commande n'arrive dans l'app —
-        // est parfaitement silencieux.
         if(!r || !r.ok) rate();
       }).catch(function(){ rate(); });
     }catch(e){ rate(); }
   }
 
-  /* Un dépôt raté se compte, dans une AUTRE collection que celle qui vient
-     d'échouer. Ce que ça couvre : une règle, un champ ou un quota qui bloque
-     `entrantes` seule — le cas le plus probable, et aujourd'hui invisible.
-     Ce que ça ne couvre pas, et c'est assumé : une panne totale de Firestore,
-     où ce compteur échoue aussi. Aucun compteur écrit dans la base ne peut
-     signaler que la base est fermée.
-
-     La commande n'est jamais perdue pour autant : elle part par WhatsApp, et
-     l'app sait recoller un message collé à la main. Ce qui manquait n'était
-     pas le rattrapage, c'était de SAVOIR qu'il fallait rattraper. */
   function rate(){ incrementer(['depotsRates']); }
 
-  /* ---------- la mesure ----------
-     Trois compteurs, un document par jour. AUCUNE donnée personnelle : pas
-     d'identifiant, pas de cookie, rien qui permette de reconnaître quelqu'un
-     ni de le suivre d'un site à l'autre. C'est pour cette raison qu'aucun
-     bandeau de consentement n'est nécessaire — et c'est une raison de fond,
-     pas une commodité : on ne mesure que des totaux.
-
-     Ce que ça répond, et que personne ne savait jusqu'ici : combien de
-     personnes arrivent, combien ouvrent un panier, combien commandent. Sans
-     ces trois nombres, décider d'un budget publicitaire revient à piloter à
-     l'aveugle — on ne saurait dire si une campagne a amené du monde qui n'a
-     pas commandé, ou personne du tout. Ce sont deux pannes opposées, et
-     elles se corrigent de façons opposées.
-
-     Un document par jour dont on incrémente les compteurs, plutôt qu'un
-     document par visite : trente lignes par mois à relire au lieu de
-     plusieurs milliers.
-
-     La mesure n'attend rien et ne bloque rien. Si elle échoue, la cliente ne
-     s'en aperçoit pas et sa commande suit exactement le même chemin. */
   var URL_MESURES = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents:commit", DOC_MESURES = "projects/petit-gateau-ab7de/databases/(default)/documents/mesures/";
   var dejaMesure = {};
 
-  // L'écriture nue : chaque appel compte pour un. C'est ce qu'il faut pour
-  // les échecs de dépôt — deux échecs dans la même visite sont deux échecs,
-  // et les fondre en un seul cacherait précisément ce qu'on cherche à voir.
   function incrementer(champs){
     if(typeof fetch !== 'function' || !URL_MESURES || !champs.length) return;
     try{
@@ -5512,9 +4209,6 @@
     }catch(e){}
   }
 
-  // Le même compteur, mais une seule fois par visite : une visite est une
-  // visite, pas un rechargement. Le drapeau survit à un F5 dans le même
-  // onglet et disparaît quand l'onglet se ferme.
   function mesurer(champs){
     if(!champs.length) return;
     if(dejaMesure[champs[0]]) return;
@@ -5523,55 +4217,26 @@
       var cle = 'pg-mesure-' + champs[0];
       if(sessionStorage.getItem(cle)) return;
       sessionStorage.setItem(cle, '1');
-    }catch(e){ /* navigation privée : on compte une fois par page, tant pis */ }
+    }catch(e){   }
     incrementer(champs);
-    // La même étape, comptée une seconde fois sous son origine — et dans une
-    // écriture À PART, exprès. Les règles Firestore refusent une écriture
-    // ENTIÈRE dès qu'un seul champ leur est inconnu : collé au compteur du
-    // dessus, un champ neuf pas encore publié aurait emporté les visites avec
-    // lui, sans un bruit. Séparé, le pire cas est de ne pas avoir l'origine.
     var o = origineCompteur();
     if(o && PAR_ORIGINE.indexOf(champs[0]) >= 0) incrementer([champs[0] + o]);
   }
 
-  /* ---------- d'où vient la visite, étape par étape (05/10/2026) ----------
-     Le 01/10/2026, quatre campagnes avaient amené 1 090 visites payées et
-     aucune commande par leur lien — et rien ne disait OÙ ces visites
-     s'arrêtaient : les compteurs ne portaient que des totaux par jour.
-
-     Deux origines, et deux seulement : le lien d'une PUBLICITÉ
-     (`utm_medium=paid`) et le lien de la BIO (`utm_medium=bio`). Ce sont les
-     mêmes mots que l'app lit sur une commande (`natureOrigine`,
-     publicites.js). Tout le reste — sans lien, un statut WhatsApp, un support
-     mal écrit — ne reçoit AUCUNE origine : on ne range pas une visite dans
-     une case qu'on aurait devinée.
-
-     Les noms sont fabriqués, « paniers » + « Pub » : `tests.mjs` les refabrique
-     depuis ces deux listes pour vérifier que les règles Firestore les
-     autorisent tous. Toujours des totaux, toujours aucun identifiant. */
   var PAR_ORIGINE = ['vues', 'paniers', 'feuilles', 'adresses', 'envois', 'commandes'];
   var ORIGINES = { paid: 'Pub', bio: 'Bio' };
   function origineCompteur(){
     return ORIGINES[String(UTM.utmMedium || '').toLowerCase()] || '';
   }
 
-  // La visite. La page arabe compte deux fois : dans le total et dans son
-  // propre compteur — c'est la seule façon de savoir si « l'arabe d'abord »
-  // se vérifie sur le trafic réel.
   mesurer(L() === 'ar' ? ['vues', 'vuesAr'] : ['vues']);
 
-  /* ---------- suggestions de ville ---------- */
-  // Le champ s'appuyait sur un <datalist> natif : rien ne s'affiche sur Safari
-  // iOS, le filtre ne portait que sur le début du mot, et la liste ne contenait
-  // que la langue de la page. Liste maison, identique sur tous les téléphones.
   (function(){
     var input = $('fCity'), list = $('cityList');
     if(!input || !list) return;
     var ix = L() === 'ar' ? 1 : 0, open = false;
 
-    var norm = normVille;   // la même mise au propre que pour la livraison
-    // La recherche porte sur n'importe quel morceau du nom, dans les deux
-    // langues : « khor » trouve « Al Khor », « lusail » trouve « لوسيل ».
+    var norm = normVille;
     function keys(c){ return [norm(c[0]), norm(c[1])]; }
 
     function hide(){
@@ -5579,8 +4244,6 @@
       input.setAttribute('aria-expanded', 'false');
     }
     function choose(name){
-      // Une valeur posée par le code ne déclenche aucun évènement « input » :
-      // c'est ici, et pas ailleurs, qu'on redemande à repeindre.
       input.value = name; hide();
       repeindre();
     }
@@ -5596,7 +4259,6 @@
         b.type = 'button'; b.className = 'sugg-i';
         b.setAttribute('role', 'option');
         b.textContent = c[ix];
-        // mousedown : on choisit avant que le champ ne perde le focus
         b.addEventListener('mousedown', function(e){ e.preventDefault(); choose(c[ix]); });
         b.addEventListener('click', function(){ choose(c[ix]); });
         list.appendChild(b);
@@ -5608,28 +4270,15 @@
     input.addEventListener('focus', function(){ show(input.value); });
     input.addEventListener('input', function(){ show(input.value); });
     input.addEventListener('blur',  function(){ setTimeout(hide, 150); });
-    // Échap referme la liste avant de refermer la feuille
     input.addEventListener('keydown', function(e){
       if(e.key === 'Escape' && open){ e.stopPropagation(); hide(); }
     });
   })();
 
-  /* ---------- le catalogue publié par l'app ---------- */
-  //
-  // Règle absolue : cette page doit continuer de fonctionner si rien ne
-  // répond. Le menu écrit en dur reste la vérité affichée ; ce qui suit ne
-  // fait que la CORRIGER — prix, disponibilité, délai de préparation. Panne
-  // de Google, connexion faible, bloqueur de publicité : on ne touche à rien
-  // et la commande reste possible.
-  //
-  // Le document lu est public et anonyme. Aucune commande, aucune cliente,
-  // aucun coût n'y figure — c'est l'app qui décide, champ par champ, de ce
-  // qui a le droit d'en sortir.
   (function(){
-    var URL_CATALOGUE = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents/vitrine/catalogue";   // injectée par build.py, guillemets compris
-    var URL_DISPOS    = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents/vitrine/disponibilites";      // idem
+    var URL_CATALOGUE = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents/vitrine/catalogue";
+    var URL_DISPOS    = "https://firestore.googleapis.com/v1/projects/petit-gateau-ab7de/databases/(default)/documents/vitrine/disponibilites";
 
-    // Firestore répond en JSON typé : { "prix": { "integerValue": "200" } }
     function valeur(v){
       if(!v || typeof v !== 'object') return null;
       if('stringValue'  in v) return v.stringValue;
@@ -5653,32 +4302,16 @@
         var p = row.querySelector('.qty-price');
         if(p) p.textContent = txt;
         var carte = row.closest('.menu-card');
-        // Le prix visible de la fiche, sur la ligne du nombre de pièces. La
-        // pastille sur la photo est partie le 04/09/2026 — et cette ligne-ci
-        // ne suivait pas l'app alors que c'est elle que la cliente lit.
         var note = carte && carte.querySelector('.qty-note-p');
         if(note) note.textContent = prix + '\u00a0' + T('qr');
       }
       var unit = document.querySelector('.pk-line[data-pk="' + id + '"] .pk-unit');
       if(unit) unit.textContent = prix + ' ' + T('qr') + ' ' + T('each') + (QTY(id) ? ' · ' + QTY(id) : '');
-      // Le coffret n'a pas de carte de menu : son grand prix vit dans son
-      // propre bloc. On le retrouve par la STRUCTURE et non par son nom de
-      // clé — ce qui vaudra pour le prochain coffret sans rien y changer.
       var bloc = row && row.closest('.spread-text');
       var gros = bloc && bloc.querySelector('.spread-price b');
       if(gros) gros.textContent = txt;
     }
 
-    // Renommer un produit dans l'app le renomme ici : titre de la carte, nom
-    // arabe, rail, sélecteur — et, par `NOMS`, le panier et le message
-    // WhatsApp. Sans ce dernier point, la cliente commanderait un nom et
-    // l'app en lirait un autre : la ligne redeviendrait « non reconnue ».
-    // Les allergènes descendent de l'app — déduits des recettes — depuis le
-    // 04/09/2026. Jamais écrits à la main ici : ce serait une seconde copie,
-    // et c'est la seconde qui devient fausse le jour où une recette change.
-    // Une liste vide laisse la ligne cachée : on n'affirme pas « sans
-    // allergène ». Un mot que le dictionnaire ne connaît pas n'est pas écrit
-    // brut : mieux vaut un allergène de moins affiché qu'une clé technique.
     function ecrireAllergenes(id, liste){
       var p = document.querySelector('.allergens[data-allergens="' + id + '"]');
       if(!p) return;
@@ -5698,12 +4331,6 @@
       if(!titre) return;
       NOMS[id] = titre;
 
-      // Les pastilles du choix de cookie portaient leur nom ÉCRIT EN DUR. Le
-      // 30/08/2026 la fiche produit affichait « Choco Chunk » — nom venu du
-      // catalogue — et la pastille, sur la même page, « Chamaral Chocolate
-      // Chunk ». Deux noms pour le même cookie, dont un que l'app ne
-      // connaissait plus. Elles portent maintenant la clé de site : le même
-      // mot que le catalogue et que la composition, donc plus d'annuaire.
       document.querySelectorAll('.offre-choix .chip[data-val="' + id + '"]')
         .forEach(function(pastille){ (pastille.querySelector('span') || pastille).textContent = titre; });
 
@@ -5711,20 +4338,12 @@
       if(h){
         h.textContent = titre;
         var carte = h.closest('.menu-card');
-        // Plus de seconde ligne dans « l'autre langue » sous le titre depuis le
-        // 04/09/2026 : la page anglaise ne montre que l'anglais, la page arabe
-        // que l'arabe. Le nom arabe ne sert donc qu'au titre de la page arabe.
         var img = carte && carte.querySelector('img');
         if(img) img.setAttribute('alt', titre);
       }
       var ligne = document.querySelector('.pk-line[data-pk="' + id + '"] .pk-name');
       if(ligne && ligne.firstChild) ligne.firstChild.nodeValue = titre;
 
-      // Le coffret, encore : son titre vit dans son bloc, sous une autre clé
-      // de traduction (`spread_title`). Sans cette ligne, `NOMS` renommerait
-      // le panier et le message WhatsApp pendant que la page continuerait
-      // d'annoncer l'ancien nom — le défaut corrigé le 30/08 sur les
-      // pastilles de choix du cookie, exactement.
       var rangee = document.querySelector('.qty-row[data-item="' + id + '"]');
       var propre = rangee && rangee.closest('.spread-text');
       var grandTitre = propre && propre.querySelector('h2[data-i18n]');
@@ -5738,8 +4357,6 @@
       if(row){
         row.querySelectorAll('.qty-btn').forEach(function(b){ b.disabled = true; });
         var v = row.querySelector('.qty-val'); if(v) v.textContent = '0';
-        // Le coffret n'a pas de carte de menu : son bloc à lui fait office
-        // de carte, sinon il resterait désactivé sans que rien ne le dise.
         var carte = row.closest('.menu-card') || row.closest('.spread-text');
         if(carte && !carte.querySelector('.soldout')){
           carte.classList.add('is-soldout');
@@ -5753,50 +4370,19 @@
         ligne.classList.add('is-soldout');
         ligne.querySelectorAll('button').forEach(function(b){ b.disabled = true; });
       }
-      // Tous les boutons « + » ou « Add » du produit, rail et premier écran compris.
       document.querySelectorAll('[data-add="' + id + '"]').forEach(function(b){ b.disabled = true; });
-      // Un cookie épuisé ne peut plus être choisi dans une offre — et il peut
-      // apparaître sur PLUSIEURS rangées, dans PLUSIEURS cartes : les geler
-      // toutes, pas seulement la première trouvée. Repeindre retire ensuite
-      // le choix gelé des rangées qui le portaient.
       document.querySelectorAll('.offre-choix .chip[data-val="' + id + '"]')
         .forEach(function(chip){ chip.disabled = true; chip.classList.add('frozen'); });
       reparerRangees();
       syncContenuPartout();
     }
 
-    /**
-     * Réécrit ce que contient une offre avec ce que dit l'APP.
-     *
-     * La liste vivait cuite dans la page (`SPREAD_CONTENU`, strings.py) alors
-     * que l'app tenait la vraie composition — celle qui décompte le stock. Le
-     * 03/09/2026 le peach cake est sorti du coffret dans l'app et la page a
-     * continué de le promettre : deux copies d'une même donnée, et c'est la
-     * seconde qui est devenue fausse en silence.
-     *
-     * Ce qui descend de l'app n'est que des CLÉS et des quantités. Les noms et
-     * les nombres de pièces, la page les a déjà : chaque composant est un
-     * produit du même catalogue. On ne recopie pas un nom, on le désigne.
-     *
-     * L'ORDRE des emplacements au choix est porteur : l'app répartit les
-     * choix un par emplacement, dans cet ordre (`assignerVariantes`). Les
-     * intervertir ferait sortir le mauvais cookie de la cuisine. Des
-     * emplacements qui se suivent avec les MÊMES possibilités (le même
-     * ensemble, dans n'importe quel ordre) deviennent une seule rangée à
-     * compter — le premier de la rangée garde le rang du premier emplacement
-     * et l'ordre de ses pastilles, et `clesChoisies` rend les clés dans l'ordre.
-     */
     function ecrireComposition(cle, compo){
       var carte = carteDe(cle);
       var ul = carte && carte.querySelector('.offre-contenu');
       var host = carte && carte.querySelector('.offre-choix');
       if(!ul || !host || !compo || !compo.length) return;
 
-      // Ce que la cliente avait déjà choisi, pour ne pas le lui reprendre si
-      // le catalogue arrive après son premier clic. Mais SEULEMENT si elle a
-      // cliqué : sans le drapeau de `brancherChoix`, ce qui est coché est le
-      // repli cuit dans la page, et il présélectionnait Nutella pendant que
-      // l'app disait Chocolate Chip (03/09/2026, vu sur petit-gateau.com).
       var deja = host.dataset.choisi ? clesChoisies(carte) : [];
 
       var lignes = '', groupes = [], slot = 0;
@@ -5807,13 +4393,8 @@
         var choix = (c.auChoix && c.auChoix.length > 1) ? c.auChoix.map(String) : null;
         var marque = '';
         if(choix){
-          // Ce que la cliente avait déjà coché sur cet emplacement survit à la
-          // réécriture, s'il fait toujours partie des possibilités.
           var garde = deja[slot];
           var retenu = (garde && choix.indexOf(garde) >= 0) ? garde : ligneCle;
-          // Les MÊMES possibilités, quel que soit l'ordre où l'app les a
-          // écrites : Samer a saisi « chip, chunk, nutella » sur un cookie et
-          // « chunk, chip, nutella » sur l'autre — c'est un seul choix à deux.
           var dernier = groupes[groupes.length - 1];
           var cleDuGroupe = choix.slice().sort().join();
           if(dernier && dernier.ensemble === cleDuGroupe){ dernier.k += 1; dernier.picks.push(retenu); }
@@ -5837,31 +4418,18 @@
             }).join('')
           + '</div></div>';
       }).join('');
-      // Une offre sans choix ne montre pas une rangée vide, ni son étiquette.
       host.hidden = groupes.length === 0;
       rangeesDeChoix(carte).forEach(peindreRangee);
-      syncContenu(carte);   // c'est elle qui remet aussi le sélecteur d'accord
+      syncContenu(carte);
     }
 
     function appliquer(produits){
       if(!produits || !produits.length) return;
-      // Le nombre de pièces d'abord, pour TOUS les produits : la composition
-      // du coffret s'en sert pour dire « 12 cookies » là où l'app dit « une
-      // boîte de cookies ». Lire dans le même passage ferait dépendre le
-      // résultat de l'ordre des produits dans le document.
       produits.forEach(function(p){
         if(p && p.cle && Number(p.pieces) > 0) PIECES[String(p.cle)] = Number(p.pieces);
       });
       produits.forEach(function(p){
         var id = p && p.cle;
-        /* Le coffret COMPRIS, depuis le 03/09/2026. Son prix vivait ici en dur
-           (`SP` dans build2.py) ET sur le produit dans l'app : deux nombres pour
-           une seule vérité, que rien ne comparait. Le jour où l'un bougeait
-           seul, le site vendait à un prix et la vente s'enregistrait à un autre,
-           sans que personne ne le voie. C'est l'app qui dit le prix, le nom et
-           la disponibilité — le nombre cuit dans la page n'est plus qu'un repli,
-           celui qu'on voit si le catalogue est illisible, et
-           `verifier-en-ligne.mjs` compare désormais les deux. */
         if(!id || !Object.prototype.hasOwnProperty.call(PRICES, id)) return;
         if(p.nom || p.nomAr) ecrireNom(id, String(p.nom || ''), String(p.nomAr || ''));
         if(Array.isArray(p.allergenes)) ecrireAllergenes(id, p.allergenes);
@@ -5871,18 +4439,12 @@
         if(delai > 0) CFG.lead[id] = delai; else delete CFG.lead[id];
         if(p.disponible === false) retirerDeLaVente(id);
       });
-      // Après les noms, jamais avant : les pastilles et la liste sont écrites
-      // avec les noms du catalogue, et une pastille sans nom n'apprend rien.
       produits.forEach(function(p){
         if(p && p.cle && p.composition) ecrireComposition(String(p.cle), p.composition);
       });
-      // Les produits composés ne reçoivent pas le geste d'un code privé.
       produits.forEach(function(p){
         if(p && p.cle && p.composition) COMPOSES[String(p.cle)] = true;
       });
-      // Un cookie retiré de la vente avant que les rangées existent doit être
-      // gelé sur celles qui viennent d'être écrites, sinon il redevient
-      // choisissable en silence.
       Object.keys(INDISPONIBLES).forEach(function(id){
         document.querySelectorAll('.offre-choix .chip[data-val="' + id + '"]')
           .forEach(function(chip){ chip.disabled = true; chip.classList.add('frozen'); });
@@ -5893,49 +4455,26 @@
       if($('dateRail') && $('dateRail').children.length) syncDates();
     }
 
-    /* L'ORDRE DU MENU ne vient plus de l'app (05/11/2026). Du 02/09 au 05/11, le
-       catalogue réordonnait les fiches par leur champ `ordre`, saisi produit par
-       produit dans l'app — et le meilleur vendeur avait fini huitième. Le conseil
-       des cinq a choisi un ordre, écrit dans strings.py (`ORDRE_DU_MENU`) et posé
-       par build2.py ; le champ est retiré de l'app (Samer : « pas besoin, si j'ai
-       besoin on le fera ensemble »). La page écrite est donc dans le bon ordre
-       dès le premier dessin, et rien ne la déplace ensuite : plus de
-       `rangerParOrdre`, plus de `rangerLeMenu`, et `marquerLaSeule` est partie
-       avec eux — la fiche seule est marquée une fois, par build2.py, et ne
-       change plus de place. */
 
-    // Le carnet ne dit que des « non » : telle date est prise, tel produit
-    // l'est ce jour-là, telle heure est fermée. Aucun compte n'y figure —
-    // savoir combien de commandes ils ont ce jeudi ne regarde pas une page
-    // publique — et aucune raison non plus.
     function appliquerDispos(jours){
       QUOTAS = {};
       (jours || []).forEach(function(j){
         if(!j || !j.date) return;
         var produits = {};
         (j.produits || []).forEach(function(c){ if(c) produits[c] = true; });
-        // `restantes` n'existe QUE sur les journées tendues : l'app ne le
-        // publie pas au-dessus de 3. Son absence ne veut donc pas dire
-        // « plein », elle veut dire « il reste de la place ».
         var q = { complet: j.complet === true, produits: produits };
         if(typeof j.restantes === 'number' && j.restantes > 0) q.restantes = j.restantes;
-        // Les heures fermées à la main depuis l'app (05/09/2026) : des
-        // nombres, ceux que la page propose ; le reste ne ferme rien.
         var heures = {};
         (j.heures || []).forEach(function(h){
           var n = Number(h);
           if(CFG.slots.indexOf(n) !== -1) heures[n] = true;
         });
         q.heures = heures;
-        // Ouverte tard ce soir-là (20/11/2026) : seulement la valeur que la page
-        // connaît (`tard`, strings.py). Une autre heure n'ouvre rien.
         if(Number(j.jusqua) === CFG.horaires.tard) q.jusqua = CFG.horaires.tard;
         QUOTAS[j.date] = q;
       });
-      // Un soir tardif change les JOURS proposés, pas seulement les heures : à 20h30,
-      // aujourd'hui doit revenir dans le carrousel s'il était déjà dessiné sans lui.
       if($('dateRail') && $('dateRail').children.length) buildDates();
-      refresh();   // appelle paint(), qui resynchronise déjà le carrousel
+      refresh();
       peindreRarete();
     }
 
@@ -5948,8 +4487,8 @@
           if(!f) return;
           appliquerDispos(valeur(f.jours));
         })
-        .catch(function(){ /* carnet illisible : on n'ouvre ni ne ferme rien */ });
-    }catch(e){ /* carnet illisible : on n'ouvre ni ne ferme rien */ }
+        .catch(function(){   });
+    }catch(e){   }
     try{
       fetch(URL_CATALOGUE, { cache: 'no-store' })
         .then(function(r){ return r && r.ok ? r.json() : null; })
@@ -5958,22 +4497,16 @@
           if(!f) return;
           GESTE.catalogue = true;
           appliquer(valeur(f.produits));
-          // `appliquer` ne repeint rien sur un catalogue vide : le geste,
-          // lui, attendait seulement d'avoir lu la liste des coffrets.
           if(GESTE.code) refresh();
         })
-        .catch(function(){ /* le menu de la page fait foi */ });
-    }catch(e){ /* le menu de la page fait foi */ }
+        .catch(function(){   });
+    }catch(e){   }
   })();
 
   
-  /* ---------- les boutons « + » du rail et « Add the box » du premier écran ----------
-     Le même geste partout : un produit au panier, la barre qui apparaît, et
-     le bouton qui confirme une seconde avant de reprendre son mot. */
   document.querySelectorAll('[data-add]').forEach(function(b){
     b.addEventListener('click', function(){
       if(b.disabled) return;
-      // Un coffret ne s'ajoute plus d'un coup : on choisit d'abord (24/09/2026).
       if(b.closest('.hero-box')){ ouvrirBox(b.getAttribute('data-add'), true); return; }
       bump(b.getAttribute('data-add'), 1);
       var lbl = b.querySelector('span'), avant = lbl.textContent;
@@ -5983,32 +4516,10 @@
     });
   });
 
-  /* ---------- cookies du coffret ----------
-     La liaison vivait ici, posée bouton par bouton, et le choix par défaut
-     était « aucun ». Les deux ont changé le 03/09/2026 : le coffret contient
-     autant de cookies au choix que l'app en déclare, et `appliquer` réécrit
-     les rangées à la lecture du catalogue. Une liaison posée sur les boutons
-     serait partie avec les anciens — voir `brancherChoix`. */
   brancherChoix();
-  // Les rangées cuites dans la page portent leurs choix par défaut : les
-  // repeindre normalise `data-picks` et pose « ×1 » sur les rangées à
-  // compter. La liste, elle, garde ses mots de repli (« 12 cookies ») jusqu'au
-  // premier appui ou au catalogue : la réécrire ici mêlait sur une même carte
-  // les noms du dictionnaire et les mots cuits (vu le 06/09/2026 au soir).
   reparerRangees();
-  // Le résumé des cartes (24/09/2026) dit la liste TELLE QU'ELLE EST, dès le
-  // chargement : sans lui, tant que le catalogue n'arrive pas — réseau lent ou
-  // coupé —, « You choose what goes in » restait suivi d'une ligne vide.
   cartes().forEach(function(c){ var r = c.querySelector('[data-resume]'); if(r) r.textContent = QTY(c.getAttribute('data-offre')); });
 
-  /* ---------- les quatre boîtes : le défilement ----------
-     Le coffret et les trois Majlis se suivent sur une piste qui défile à
-     l'horizontale (style.css, « LES QUATRE BOÎTES »). Elle avance seule
-     toutes les trois secondes, et s'arrête POUR DE BON quand la cliente AGIT
-     dessus : à partir de là, c'est elle qui décide. Rien ne bouge non plus
-     pour qui a demandé moins de mouvement, ni tant que l'onglet est caché.
-     Demande de Samer, 06/09/2026 ; la règle de l'arrêt réécrite le soir même
-     (voir plus bas). */
   (function(){
     var piste = document.getElementById('heroTrack');
     var boite = piste && piste.closest('.hero-boxes');
@@ -6018,8 +4529,6 @@
     if(cartes.length < 2) return;
     var TOUTES_LES = 3000, minuterie = null, arrete = false;
 
-    // La carte à l'écran : celle dont le bord de départ est le plus près du
-    // bord de la piste — vrai de gauche à droite comme de droite à gauche.
     function courante(){
       var bord = piste.getBoundingClientRect().left, meilleure = 0, dist = Infinity;
       cartes.forEach(function(c, i){
@@ -6032,8 +4541,6 @@
       points.forEach(function(p, j){ p.setAttribute('aria-current', j === i ? 'true' : 'false'); });
       boite.setAttribute('data-carte', String(i));
     }
-    // Aller à une carte : un déplacement RELATIF, mesuré à l'écran, pour ne
-    // pas raisonner sur le signe de scrollLeft sur la page arabe.
     function aller(i, doux){
       var c = cartes[i];
       if(!c) return;
@@ -6057,30 +4564,9 @@
       if(!arrete) boite.setAttribute('data-auto', 'pause');
     }
 
-    /* ── Ce qui arrête le défilement, et ce qui ne l'arrête pas ──
-       Il s'arrêtait au premier contact : `touchstart`, `pointermove`, la
-       molette. Samer, le 06/09/2026 au soir : « quand on touche pour
-       descendre plus bas ça s'arrête, et je ne veux pas que ça s'arrête à ce
-       moment-là ; c'est quand on clique sur quelque chose de la carte qu'on
-       arrête. » Poser le doigt sur une carte pour faire défiler la PAGE n'est
-       pas une intention sur le carrousel — il continue.
-
-       Ce qui l'arrête, c'est d'agir sur lui :
-       — CLIQUER quelque chose dans la boîte (une pastille, « Add the box »,
-         un point, le fond d'une carte). `click` est la mesure exacte de « on
-         a touché quelque chose » : le navigateur l'annule dès que le doigt
-         glisse, donc un défilement de page n'en produit jamais ;
-       — BALAYER les cartes de côté. Sans ça, le minuteur reprendrait la main
-         trois secondes après, sur la carte qu'elle vient de choisir ;
-       — y ENTRER AU CLAVIER.
-       Une souris qui passe, elle, n'arrête plus rien : ce n'est pas une
-       intention non plus. */
     boite.addEventListener('click', arreter);
     ['keydown', 'focusin'].forEach(function(ev){ boite.addEventListener(ev, arreter, { passive: true }); });
 
-    // Le balayage : horizontal, il prend la main sur les cartes ; vertical,
-    // c'est la page qui descend et le carrousel n'en sait rien. 12 px, c'est
-    // au-dessus du tremblement d'un doigt posé et en dessous d'un vrai geste.
     var depart = null;
     piste.addEventListener('touchstart', function(e){
       var t = e.touches && e.touches[0];
@@ -6093,15 +4579,11 @@
       if(dx > 12 && dx > dy){ depart = null; arreter(); }
     }, { passive: true });
     piste.addEventListener('touchend', function(){ depart = null; }, { passive: true });
-    // La molette : de côté, c'est le même geste que le balayage ; de haut en
-    // bas, c'est la page qui descend.
     piste.addEventListener('wheel', function(e){
       if(Math.abs(e.deltaX) > Math.abs(e.deltaY)) arreter();
     }, { passive: true });
 
     points.forEach(function(p, i){ p.addEventListener('click', function(){ arreter(); aller(i, true); }); });
-    // Le doigt qui fait défiler la piste sans passer par un point : les
-    // points suivent.
     var attente = null;
     piste.addEventListener('scroll', function(){
       if(attente) return;
@@ -6114,7 +4596,6 @@
     lancer();
   })();
 
-  /* ---------- consentement ---------- */
   (function(){
     var b = document.getElementById('optinBtn');
     b.addEventListener('click', function(){
@@ -6123,18 +4604,9 @@
     });
   })();
 
-  /* Plus d'apparitions au défilement depuis le 04/09/2026 : tout est là au
-     chargement. Sur un téléphone moyen, les blocs qui se révélaient en fondu
-     flou donnaient une page en retard, et un défilement rapide montrait des
-     trous. */
 
-  /* ---------- repli si WhatsApp ne s'ouvre pas ---------- */
   function sendTo(msg){
     var win = null;
-    // Sans `noopener` dans les options : avec lui, window.open rend TOUJOURS null
-    // (norme HTML), et la carte de secours s'ouvrait après chaque commande, même
-    // quand WhatsApp s'était ouvert (audit du 28/11/2026 ; l'app avait le même
-    // défaut, réglé le 03/11/2026). Le lien vers la page est coupé à la main.
     try {
       win = window.open('https://wa.me/' + CFG.wa + '?text=' + encodeURIComponent(msg), '_blank');
       if (win) { try { win.opener = null; } catch(e){} }
@@ -6159,7 +4631,6 @@
 
   refresh();
 
-  // ---------- fin du module de commande (ancre de build.py) ----------
 })();
 </script>
 
