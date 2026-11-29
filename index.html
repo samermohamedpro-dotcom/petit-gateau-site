@@ -2,7 +2,7 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
-<meta name="pg-build" content="20261129-0036">
+<meta name="pg-build" content="20261129-0433">
 <meta name="pg-features" content="carnet,depot,catalogue,jour-meme,heures-fermees,panier-haut">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -4325,9 +4325,14 @@
       p.hidden = false;
     }
 
+    var LETTRE_ARABE = /[\u0600-\u06FF]/;
     function ecrireNom(id, nom, nomAr){
       var page = document.documentElement.lang === 'ar' ? 'ar' : 'en';
-      var titre = page === 'ar' ? (nomAr || nom) : nom;
+      var deLaPage = T(id + '_name');
+      var titre = page !== 'ar' ? nom
+        : LETTRE_ARABE.test(nomAr) ? nomAr
+        : LETTRE_ARABE.test(deLaPage) ? deLaPage
+        : (nomAr || nom);
       if(!titre) return;
       NOMS[id] = titre;
 
